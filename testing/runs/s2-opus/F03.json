@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:47:41.229Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, and I'm right here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you with the right next step: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "its pouring rain, is recess inside? what do i even do with them for 15 min"
+    },
+    {
+      "role": "ben",
+      "text": "Good question. My notes say recess is outside unless the wind chill is colder than minus 20, and they don't say anything about rain. The office announces indoor recess, so listen for that before 10:15. If you're not sure, dial 0 and ask.\n\nIf it's announced, students stay in their own room. What to do with them for those 15 minutes isn't in my notes, so ask Jyn Ward in 118 (dial 118). If you can't reach her, knock on 114.\n\nIf it's outside, you're on duty on the east field. Grab an orange vest from the hook by the east doors."
+    }
+  ]
+}

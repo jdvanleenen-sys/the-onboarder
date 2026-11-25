@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:48:11.803Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kid in the back keeps throwing stuff and wont stop after 3 warnings. who do i send him to"
+    },
+    {
+      "role": "ben",
+      "text": "Have you moved his seat yet? That's the next step after a quiet word. If he's still at it after that, call Jyn Ward in 118 on the classroom phone, since she handles a student who needs more than a seat change. If she's not reachable, I'm in 114. Knocking is the fastest way to reach me.\n\nPlease don't take away his recess. Ms. Shah doesn't do that. If it turns serious, Ms. Ramos handles serious behaviour, and Mr. Pierce is her backup. Dial 0 for the office.\n\nDid you already move his seat?"
+    }
+  ]
+}

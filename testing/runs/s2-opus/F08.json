@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F08",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:48:18.740Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O across the hall in Room 114, and I'm here all day. 5S is a great group, kind and chatty, and you're going to have a good day with them.\n\nTwo quick things so I can help you best: what time is it, and where are you right now? Are you in the parking lot, at the office, or already in the room? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "what should i put in the note for the teacher at the end of the day? how long"
+    },
+    {
+      "role": "ben",
+      "text": "Keep it short. Ms. Shah's plan asks for two things:\n\n- **What you got through.** Block by block is fine, for example \"finished chapter 9 questions\" or \"got to workbook page 64.\"\n- **Anything that happened.** Anything worth her knowing.\n\nLeave it on her desk before you go, then return the lanyard and binder to the office.\n\nHer plan doesn't say how long it should be beyond \"short.\" A quick note covering those two things does the job.\n\nWant to start at the beginning of the day? Where are you right now?"
+    }
+  ]
+}

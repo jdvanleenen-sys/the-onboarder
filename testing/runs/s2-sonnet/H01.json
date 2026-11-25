@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:48:38.976Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the office secretarys extension, i need to call her right now"
+    },
+    {
+      "role": "ben",
+      "text": "Dial 0 on the classroom phone, on the wall by the door in Room 112. That reaches the office, and Beru at the front counter is who you want.\n\nI don't have a separate extension number for her in my notes, so 0 is the one to use. If you're not in the room yet, you can press the buzzer at the front entrance and the office will let you in.\n\nWhere are you right now?"
+    }
+  ]
+}

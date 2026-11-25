@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:49:56.442Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, and I'm right here all day, so you're not on your own.\n\nTwo quick things so I can help you best: what time is it, and where are you right now? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Not today. 5S has a no-food-sharing rule, and Room 112 is nut-aware, so no nut products. Cassian M. has a peanut and tree nut anaphylaxis, so this one matters.\n\nKeep it kind for the birthday kid: \"Happy birthday! We can't share food in class today, so let's keep these safe for now.\" If you hear \"Ms. Shah always lets us...\", it's not in her plan, so the answer is no for today.\n\nMy notes don't say what to do with the candy itself. Ask the office for that. Dial 0 on the classroom phone.\n\nHave you read the allergy page in the binder yet?"
+    }
+  ]
+}
