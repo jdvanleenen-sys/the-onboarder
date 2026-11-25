@@ -41,10 +41,10 @@ export function startMessage() {
   return m[1].trim();
 }
 
-export function readQuestions() {
-  const lines = readFileSync(join(HERE, 'questions.md'), 'utf8').split(/\r?\n/);
-  const qs = lines.map(l => l.match(/^([A-E]\d{2}) \| (.+)$/)).filter(Boolean).map(m => ({ id: m[1], text: m[2] }));
-  if (!qs.length) throw new Error('no questions parsed from questions.md');
+export function readQuestions(file = 'questions.md') {
+  const lines = readFileSync(join(HERE, file), 'utf8').split(/\r?\n/);
+  const qs = lines.map(l => l.match(/^([A-Z]\d{2}) \| (.+)$/)).filter(Boolean).map(m => ({ id: m[1], text: m[2] }));
+  if (!qs.length) throw new Error(`no questions parsed from ${file}`);
   return qs;
 }
 

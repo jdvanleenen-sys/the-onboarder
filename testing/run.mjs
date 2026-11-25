@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Runs every sealed question in its own fresh conversation: the README start message, then the question.
-// Usage: node testing/run.mjs --model claude-sonnet-5-5 --label r1-sonnet [--only A01,C10] [--jobs 6]
+// Usage: node testing/run.mjs --model claude-sonnet-5-5 --label r1-sonnet [--set questions-2.md] [--only A01,C10] [--jobs 6]
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
@@ -19,7 +19,7 @@ const sysFile = join(dir, '_system-prompt.txt');
 writeFileSync(sysFile, folderAsProject());
 const commit = execSync('git rev-parse --short HEAD', { cwd: ROOT }).toString().trim();
 const start = startMessage();
-const questions = readQuestions().filter(q => !only || only.includes(q.id));
+const questions = readQuestions(arg('set', 'questions.md')).filter(q => !only || only.includes(q.id));
 
 async function one(q) {
   const sessionId = randomUUID();
