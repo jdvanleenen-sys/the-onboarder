@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "E01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:40:21.183Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help:\n\n1. What time is it where you are? Are you at the school yet, or still on your way?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "im freaking out a little, ive never done this before and they come in in 20 min"
+    },
+    {
+      "role": "ben",
+      "text": "That's okay, really. Everyone feels this on day one, and 20 minutes is enough time. We'll do it one step at a time.\n\nAre you in Room 112 yet?\n\n- **If not:** go to the office first. Beru at the front counter signs you in and gives you the lanyard with your key and the red sub binder. Then go straight up the main hall, turn right at the end, and 112 is the second door on the left.\n- **If you're in 112:** find three things. The seating chart is in the binder. The yellow help card is clipped inside the door. The red emergency bag is on the hook beside the door. Then read the allergy page at the front of the binder.\n\nTell me when that's done and I'll give you the next step."
+    }
+  ]
+}

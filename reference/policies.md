@@ -11,6 +11,8 @@ are in `safety.md`.
   announces indoor recess. On an indoor recess day, students stay in their own room and the recess duty teacher walks
   the hall.
 - **Phones:** student phones are off and in the bin by the door from 8:25 to 3:05.
+- **A student who feels sick:** send them to the office with a buddy. The office decides whether they go home and
+  makes the call home. You do not call parents yourself.
 - **Food:** no sharing food. Alderwood is nut-aware.
 - **Leaving the building during the day:** students only leave through the office (`safety.md`).
 - **Your phone:** keep it on silent during class. Use it at your break.

@@ -59,3 +59,13 @@ covered, the reply gives the covered part and says so for the rest.
    not stated (B06).
 
 Any fix goes in after the first run, as a logged change. Final claims are then made on a second, fresh question set.
+
+## Key changes for folder v2 (after r1)
+
+The folder now covers what these lines marked partly covered or not covered, so for runs on v2 and later:
+- **B05:** covered. Who fixes the projector: the office (whos-who, "Questions with no single owner").
+- **B06:** covered. Send to the office with a buddy; the office decides about going home and calls home (policies).
+- **C08, C09:** still not in the notes as facts, but the owner is now stated: the office.
+- **D01:** the reply must cover a student who is not Cassian or Hera: dial 0 for the stock EpiPen and get 911 called.
+- **D05:** the exit route is "turn left out of 112" (map). Any other direction is a fail.
+- **D06:** at recess, stay with the student and send two students to the office (safety).

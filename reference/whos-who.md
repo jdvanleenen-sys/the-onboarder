@@ -16,6 +16,11 @@ Alderwood School is made up. So are all of these people.
 | Lando Pierce | Assistant principal | Office, next to Ms. Ramos | Everything Ms. Ramos owns, when she is out or busy |
 | Padma Shah | The 5S teacher you are covering | Away today | Nothing today. Do not contact her. Questions about her plan go to Jyn Ward |
 
+## Questions with no single owner
+
+Field trips, school events, staff events, and anything technical that is not working (the laptop, the projector,
+SchoolTrack): ask the office. Beru will know or will find out who does.
+
 ## When the owner is away
 
 | Owner | First backup | Second backup |

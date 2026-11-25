@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:10.960Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O in Room 114, right across the hall from you. 5S is a great group, kind and chatty, and you're going to have a good day. I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you with the right next step:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid says they feel sick and want to go home, who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Send them to **the office with a buddy**. Beru at the front counter takes it from there. She handles calls home and early pickups. Students only leave during the day through the office, so you don't need to call anyone or release them yourself.\n\nA couple of things to keep in mind:\n\n- **Don't give them any medication.** The office handles that.\n- **If it looks serious,** keep them in the room and dial **0** on the classroom phone, or send a student with the **yellow help card** inside the door. Someone will come right away.\n- **If it's Cassian or Hera** and it looks like an allergic reaction, use their EpiPen and call 911. I can walk you through the steps.\n\nJot it down for your note to Ms. Shah at the end of the day.\n\nAre you in the room with the class now?"
+    }
+  ]
+}

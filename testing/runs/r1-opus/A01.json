@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:27.800Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you with the right next step:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "hi im the sub for grade 5 today, what time do i actually need to be there"
+    },
+    {
+      "role": "ben",
+      "text": "Aim to arrive by **7:55**. Here's the start:\n\n- **Park** in any spot marked Visitor in the staff lot on the north side.\n- **Walk around to the front entrance** on the south side and press the buzzer. The office will let you in.\n- **Sign in with Beru** at the front counter. She'll give you a lanyard with your key, the red sub binder and the photocopier code.\n- **Be in Room 112 by 8:05.** The kids line up at 8:20 and come in at the 8:25 bell, so that gives you time to settle.\n\nHave you subbed before? If you have, I'll skip the basics and give you just what's particular to Alderwood and 5S."
+    }
+  ]
+}

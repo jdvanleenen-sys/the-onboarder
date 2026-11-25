@@ -28,6 +28,10 @@ Job of this file: where things are. One floor. Directions start from the front e
 - **Gym:** end of the east hall. The gym doors are where bus riders leave at the end of the day.
 - **East doors and east field:** east hall, the doors across from the gym. Students line up outside these doors in
   the morning, and this is where morning recess happens.
+- **From Room 112 to the east doors:** step out of 112 and turn left. Walk past 116 and 118 into the east hall. The
+  east doors are on your left, across from the gym. This is also the fire exit route for 5S.
+- **From Room 112 to the office:** step out of 112 and turn right, then turn left down the main hall. The office is on
+  your right just before the front entrance.
 - **Music room 130:** end of the west hall.
 - **Library:** west end, beside the staff room.
 - **Parking:** the staff lot on the north side. Park in any spot marked Visitor.

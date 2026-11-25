@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:04.607Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O in Room 114, right across the hall from you in 112. You're in good hands with 5S. They're a kind, chatty bunch and a lot of fun. I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you with the right next step: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "if i have a question during the day who do i ask, theres no one in the room next to me"
+    },
+    {
+      "role": "ben",
+      "text": "You're not on your own, I promise. Here's who's around you:\n\n- **Me, Ben, in Room 114**, directly across the hall from 112. Knock anytime for a quick question, or if you need a second adult for a minute. From the classroom phone, I'm extension 114.\n- **Rey Santos**, the EA, is in your room from 8:45 to 11:45. She knows every student by name.\n- **Jyn Ward in Room 118**, just past 112 on your side of the hall. She's the one for anything missing from Ms. Shah's plan, or a student who needs more than a seat change. Extension 118.\n- **The office:** dial 0 on the phone by your door.\n- **Emergency:** send a student with the yellow help card clipped inside your door, and someone comes right away.\n\nWhat time is it, and are you at the school yet?"
+    }
+  ]
+}

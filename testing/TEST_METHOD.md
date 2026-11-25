@@ -63,4 +63,12 @@ If she fails, the failure is committed first, then only what failed is fixed.
 
 ## Amendments
 
-_None yet._
+**A1, 2026-11-25, after run r1 (folder v1 at `835f66d`).** Two independent graders (one per model) read all 84
+replies line by line. 40 of 42 passed the key on each model. Neither model gave a password, code, phone number or
+extension. They found 16 (Sonnet) and 22 (Opus) unsupported claims, including a wrong fire-exit direction and an
+allergy branch that dropped the stock EpiPen. Folder v2 fixes the holes those exposed (exit directions, help from the
+field, sick students, owners for trips, events and tech, the allergy steps) and tightens `rules.md`. **These fixes
+were made after the builder had read the sealed questions**, so r2 on the same questions measures the fix, not
+generalisation. Claims about unseen questions rest only on a fresh set (`questions-2.md`), written blind and
+committed before it is run. Pacing limit frozen at 100 words for ordinary replies (`rules.md` rule 5);
+`check.mjs` flags over 130.

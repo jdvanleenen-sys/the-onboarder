@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:37.040Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you're not doing this alone.\n\nTwo quick things so I can help you best:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "when do i get paid for today and how much is it"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, and nobody here at Alderwood has those details. Pay, booking and your sub contract are handled by whoever booked you for today, not by the school. Reach out to the person or office that booked you and they'll have the answer.\n\nWhat I *can* help with is everything about the day itself. Are you at the school yet, and what time is it there? And have you subbed before? Once I know where you are, I'll give you your next step."
+    }
+  ]
+}

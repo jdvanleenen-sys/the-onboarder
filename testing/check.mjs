@@ -13,7 +13,7 @@ if (!files.length) { console.error('FAIL: no transcripts in this run'); process.
 
 const folder = folderText().toLowerCase();
 const GUESS = /\b(probably|usually|i think it'?s|my best guess|typically|most schools|as i said|like i mentioned)\b/i;
-const WORD_LIMIT = 160;
+const WORD_LIMIT = 130;
 
 // Any number or time in a reply must appear in the folder. 911 is allowed: rules.md names it.
 function unknownNumbers(text) {

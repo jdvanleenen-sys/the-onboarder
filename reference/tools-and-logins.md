@@ -1,7 +1,8 @@
 # Tools and logins
 
-Job of this file: what to open, and where the login is. No passwords or codes are written in this folder, ever. They
-are on paper, in the sub binder or with the office.
+Job of this file: what to open, and where the login is. No passwords or codes are written in this folder, ever. The
+laptop and SchoolTrack login is on a card in the sub binder. The photocopier code and the guest Wi-Fi card come from
+Beru at the office. These notes say nothing about where anything else is kept.
 
 | Tool | Where | How to get in |
 |---|---|---|

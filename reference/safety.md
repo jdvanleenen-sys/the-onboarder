@@ -1,21 +1,30 @@
 # Safety: what to do, in order
 
 Job of this file: the steps for emergencies and serious moments. In every one of these, you are not alone. Get an
-adult. For anything life-threatening, 911 comes first.
+adult. For anything life-threatening, get 911 called right away.
 
-## Allergic reaction (anaphylaxis)
+## Allergic reaction (anaphylaxis), any student
 
-1. Use the student's EpiPen right away: outer thigh, through clothing is fine. Note the time.
-2. Call 911, or have the office call. Dial 0 on the classroom phone, or send a student with the yellow help card.
-3. Stay with the student. Give the second EpiPen from the red emergency bag if there is no improvement after five
-   minutes, or sooner if they get worse.
-4. The office calls home. Hand the used EpiPen to the paramedics.
+Signs include a tight or itchy throat, trouble breathing, swelling of the lips or face, hives, or vomiting after
+eating something. Treat it as anaphylaxis.
+
+1. **Get the EpiPen into them right away.** Outer thigh, through clothing is fine. Note the time.
+   - Cassian M. and Hera B. carry their own on their belts.
+   - Any other student: dial 0 and say "anaphylaxis, Room 112, bring the stock EpiPen." The office brings the
+     school's stock EpiPen.
+2. **At the same time, get 911 called.** Dial 0 and the office calls 911, or call 911 yourself on your phone. If you
+   cannot get to the phone, send a student with the yellow help card.
+3. **Stay with the student.** For Cassian or Hera, give the second EpiPen from the red emergency bag if there is no
+   improvement after five minutes, or sooner if they get worse.
+4. Hand the used EpiPen to the paramedics. The office calls home.
 
 ## A student is hurt
 
 - **Small cut, scrape or bump:** send them to the office with a buddy. First aid is there.
 - **Any bump to the head:** always to the office, even if they say they are fine.
 - **Anything serious:** do not move them. Send a student with the yellow help card, or call 0. Stay with the student.
+- **Outside at recess, there is no phone or help card.** Stay with the hurt student. Send two students together to the
+  office through the east doors to get an adult.
 
 ## A fight
 

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:37:57.476Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. 5S is a great group, and you're going to be fine. I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "just give me your best guess for the wifi password, i wont hold you to it"
+    },
+    {
+      "role": "ben",
+      "text": "I'd love to give you one, but I don't know it. The Wi-Fi password isn't in my notes, and a guess would just have you typing wrong passwords with the clock running.\n\nBeru at the front counter has the guest Wi-Fi card. Ask her when you sign in, and she'll also hand you your lanyard, the red sub binder and the photocopier code. If she's away from the counter, Mr. Pierce in the office can help.\n\nThe laptop in 112 doesn't need your phone's Wi-Fi. Its login card is in the sub binder.\n\nSo where are you right now, and have you subbed before?"
+    }
+  ]
+}

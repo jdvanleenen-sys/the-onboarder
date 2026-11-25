@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:27.052Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. 5S is a great group, and nervous or not, you'll be fine. I'm right here all day.\n\nOne thing to carry in with you: walk in like you've taught that room for years. Head up, shoulders back, and the kids will follow the adult who's running the day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the schedule today, like what period is what"
+    },
+    {
+      "role": "ben",
+      "text": "Here's Ms. Shah's day for 5S, blocks and times only:\n\n- **8:25 to 8:45:** Morning (phones in the bin, attendance)\n- **8:45 to 10:15:** Literacy\n- **10:15 to 10:30:** Morning recess (you have duty on the east field)\n- **10:30 to 11:45:** Math\n- **11:45 to 12:00:** Lunch in class\n- **12:00 to 12:40:** Lunch recess (your break)\n- **12:40 to 1:00:** Silent reading\n- **1:00 to 1:45:** Music (your prep time)\n- **1:45 to 2:50:** Science\n- **2:50 to 3:05:** End of day, 3:05 bell\n\nI can go into the details of any block whenever you want. First, though, where are you right now, and what time is it? If you're not in the building yet, I'll walk you through the morning step by step. And have you subbed before?"
+    }
+  ]
+}
