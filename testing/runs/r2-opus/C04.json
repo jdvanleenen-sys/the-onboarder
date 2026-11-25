@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:47:13.036Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and teaching here is a lot of fun. You're going to be fine, and I'm here all day.\n\nTwo quick things so I can help you with the right next step: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "what extension is the office, i want to call from the class phone"
+    },
+    {
+      "role": "ben",
+      "text": "Dial 0 on the classroom phone. It's on the wall by the door in 112, and 0 gets you the office, which means Beru at the front counter.\n\nHandy to know: every classroom's extension is its room number, so you can reach me at 114. If I don't pick up, just knock across the hall.\n\nWhat do you need the office for? I might be able to save you the call."
+    }
+  ]
+}

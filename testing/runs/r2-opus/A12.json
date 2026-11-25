@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A12",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:36.157Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be on your own.\n\nTwo quick things so I can help you with the right next step:\n\n1. What time is it, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i need to photocopy a worksheet where is the copier and do i need a code"
+    },
+    {
+      "role": "ben",
+      "text": "The copier is in the **workroom, right next to the office** (on the west side of it).\n\nFrom 112: step out, turn right, then turn left down the main hall. The office is on your right just before the front entrance, and the workroom is beside it.\n\nAnd yes, it **needs a code**. Beru at the office gives subs the code when they sign in. If you didn't get it, just ask her at the front counter. (She's at lunch 11:30 to 12:00. Mr. Pierce covers for her then.)\n\nAre you heading there before the kids come in?"
+    }
+  ]
+}

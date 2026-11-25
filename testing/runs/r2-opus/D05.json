@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "D05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:48:05.912Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you. 5S is a great group, and I'm here all day, so you won't be on your own.\n\nTwo quick things so I can help:\n1. Where are you right now, and what time is it? Are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the alarm just went off and i dont know if its a drill what do i do with the kids"
+    },
+    {
+      "role": "ben",
+      "text": "Do this now:\n\n1. **Grab the red emergency bag** on the hook beside the door.\n2. **Lead 5S out:** step out of 112, turn left, walk past 116 and 118 into the east hall. The east doors are on your left, across from the gym.\n3. **Go to the east field** and line up at the 5S sign on the fence.\n4. **Take attendance** from the class list in the bag.\n5. **Hold up the green card** from the bag if everyone's there, the **red card** if anyone is missing.\n\nHead up, you've got this. Message me once you're lined up."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:47:29.119Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you. 5S is a kind, chatty group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you best:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "are the kids allowed to have their phones out during free time"
+    },
+    {
+      "role": "ben",
+      "text": "No, phones stay off and in the bin by the door from 8:25 until the 3:05 bell. That covers the whole day, free time included.\n\nHeads up: 5S may try \"Ms. Shah always lets us...\" on you. If it's not in her plan, the answer is no for today. You can say it with a smile and move on.\n\nWant me to walk you through the first block, 8:25 to 8:45?"
+    }
+  ]
+}

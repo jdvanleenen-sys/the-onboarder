@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:54.658Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. You're in good hands with 5S. They're a kind, chatty group, and I'm right here all day if you need me.\n\nTwo quick things so I can help you best: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is being really disruptive and wont listen who do i send them to"
+    },
+    {
+      "role": "ben",
+      "text": "You don't send them anywhere on their own. Here's Ms. Shah's order:\n\n1. **A quiet word first**, close by, not in front of the class.\n2. **Move their seat.**\n3. **Still not working? Get help.** Knock on 114 for me, or go to Jyn Ward in 118. Jyn handles a student who needs more than a seat change.\n\nFor serious behaviour, that's Ms. Ramos, or Mr. Pierce if she's out. Dial 0 for the office.\n\nOne thing: Ms. Shah doesn't take away recess, so please don't. If it turns into a fight or anyone's unsafe, tell me right away.\n\nWhere are you at, quiet word or seat change?"
+    }
+  ]
+}

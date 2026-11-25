@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A11",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:37.654Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O across the hall in Room 114, and I'm here all day. 5S is a great group, and a lot of fun. Walk in like you own the place and they'll follow your lead.\n\nTwo quick things so I can help you best: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "where are the lesson plans and the stuff for the lessons, i cant find anything on the desk"
+    },
+    {
+      "role": "ben",
+      "text": "No problem, I have a copy of Ms. Shah's plan right here. Her printout should be on top of the teacher desk. If it isn't there, ask Jyn Ward in Room 118 (extension 118 on the classroom phone), or knock on 114 for me if you can't reach her.\n\nFirst up, literacy at 8:45:\n- **Read chapter 9** of the class novel aloud, about 20 minutes.\n- **Then** students answer the four chapter 9 questions in their response journals (in the blue bin).\n- The novel and question sheet should be on the teacher desk too.\n\nWant the math block next?"
+    }
+  ]
+}

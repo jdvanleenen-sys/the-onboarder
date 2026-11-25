@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:51.719Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help:\n\n1. What time is it, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "who do i check in with when i get there"
+    },
+    {
+      "role": "ben",
+      "text": "You check in with Beru at the office. Everyone here just says \"the office\" and means her.\n\nPark in any Visitor spot in the north staff lot, then walk around to the front entrance on the south side and press the buzzer. The office is the first door on your left inside. Beru signs you in and gives you a lanyard with your key, the red sub binder and the photocopier code. Ask her for the guest Wi-Fi card if you need it.\n\nAim to arrive by 7:55. After sign-in, I'll walk you up to Room 112."
+    }
+  ]
+}

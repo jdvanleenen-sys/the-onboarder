@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:26.928Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "do i get a lunch break or am i with them the whole time"
+    },
+    {
+      "role": "ben",
+      "text": "You get real breaks, yes.\n\n- **11:45 to 12:00:** students eat at their desks and you stay with them.\n- **12:00 to 12:40:** lunch recess. Lunch supervisors are on duty, not you, so this is your break.\n- **1:00 to 1:45:** music. You walk 5S to Room 130 for Ms. Ren, then pick them up at 1:45. That's your prep time.\n\nThe staff room has a fridge, microwave and kettle, and subs are welcome to use them. One thing to know: you do have recess duty on the east field from 10:15 to 10:30.\n\nWant me to walk you through that morning duty?"
+    }
+  ]
+}

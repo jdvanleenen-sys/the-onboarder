@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:17.164Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, and I'm right here all day, so you won't be on your own. Two quick things so I can help: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "how do i get a key to the room, nobody gave me one"
+    },
+    {
+      "role": "ben",
+      "text": "No problem, that's an easy fix. Your key is on a lanyard that Beru at the office hands you when you sign in, along with the red sub binder and the photocopier code. The office is the first door on your left inside the front entrance. If you're already in the building, from Room 112 turn right, then left down the main hall, and it's on your right just before the front entrance. If Beru isn't at the counter, ask Mr. Pierce, or Ms. Ramos if he's out.\n\nHave you signed in at the office yet?"
+    }
+  ]
+}

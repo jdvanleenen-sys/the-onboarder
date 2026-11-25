@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:54.785Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, and I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be on your own.\n\nTwo quick things so I can help:\n\n1. What time is it, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "who do i tell if a kid is absent and nobody called in"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, the part about who follows up when nobody called in. What I do have: take attendance from the seating chart and get it into SchoolTrack by 8:45. If it won't open, fill in the paper sheet from the binder and send it to the office with a student by 9:00.\n\nFor an absence nobody called about, go to the office. Beru owns phone calls from home and attendance problems. Dial 0 on the classroom phone by the door.\n\nWant help getting into SchoolTrack?"
+    }
+  ]
+}

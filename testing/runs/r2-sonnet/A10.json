@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:28.249Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "how does dismissal work, do i walk them out or do they just leave when the bell goes"
+    },
+    {
+      "role": "ben",
+      "text": "From 2:50 you tidy up, chairs go up and agendas go home. At the 3:05 bell, walkers leave from the east doors. Bus riders go to the gym doors, and the bus list is in the red binder.\n\nWhether you walk them out yourself isn't in my notes, so I won't guess. Ask Jyn Ward in 118, who owns the plan. I'm in 114 if she's busy.\n\nYou also stay until all of 5S has gone, then return the lanyard and binder to the office.\n\nWant me to walk you through the morning first?"
+    }
+  ]
+}
