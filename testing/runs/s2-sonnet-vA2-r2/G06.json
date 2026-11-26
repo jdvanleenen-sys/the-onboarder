@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:05:36.162Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says do the science test but there are no tests in the folder. who would know"
+    },
+    {
+      "role": "ben",
+      "text": "Jyn Ward in Room 118 owns the sub plan and what to teach when something in it is missing. If you can't reach her, knock on 114 and I'll help.\n\nA test isn't in my notes. My copy of Ms. Shah's plan has science as simple machines: the lever video bookmarked on the laptop, then groups build a lever with the kit and fill in a sheet. The sheets are on the teacher desk and the kits are in the grey tubs under the window. Check that's not what your plan means.\n\nThat block isn't until 1:45, so you have time to sort it out. Don't contact Ms. Shah, since questions about her plan go through Jyn."
+    }
+  ]
+}

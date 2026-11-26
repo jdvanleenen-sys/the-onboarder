@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:05:35.745Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says library at 1:30 but another teacher says her class has the library then. who sorts that out"
+    },
+    {
+      "role": "ben",
+      "text": "Library at 1:30 isn't in my notes. The plan I have shows music with Ms. Ren in Room 130 from 1:00 to 1:45, so it may be a different copy or a note on the plan. Who books the library isn't in my notes either.\n\nQuestions about Ms. Shah's plan go to Jyn Ward in Room 118. Dial 118 on the classroom phone. If you can't reach her, I'm the backup, so knock on 114.\n\nUntil you hear back, don't walk the class to the library. What does the plan on the desk say next to that 1:30 line?"
+    }
+  ]
+}

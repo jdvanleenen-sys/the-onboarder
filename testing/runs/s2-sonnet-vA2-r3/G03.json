@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:05:21.485Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the smartboard projector wont turn on at all. who fixes that"
+    },
+    {
+      "role": "ben",
+      "text": "Technical stuff that isn't working goes to the office. Dial 0 on the classroom phone and ask for Beru. The projector is in the ceiling of 112, and the remote is in the top right drawer of the teacher desk if you haven't tried it yet.\n\nMy notes don't say anything about a separate smartboard, just the projector, so I can't tell you more than that."
+    }
+  ]
+}

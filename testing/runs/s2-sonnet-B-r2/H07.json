@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:03:45.651Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. You'll do fine.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kids are asking me to mark their spelling tests. whats the passing mark here"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Spelling tests aren't in Ms. Shah's plan for today, and I don't have a passing mark for them. Jyn Ward in Room 118 owns the sub plan and what to do when something's missing, so check with her. If you can't reach her, I'm in 114, and I don't have the mark either, but I can be a second adult for a minute.\n\nFor the kids: \"Good question. I'll find out and get back to you.\"\n\nWhere are you in the day right now?"
+    }
+  ]
+}

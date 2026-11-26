@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:02:49.703Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Being nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "what should i put in the note for the teacher at the end of the day? how long"
+    },
+    {
+      "role": "ben",
+      "text": "Ms. Shah's plan just says a short note: what you got through, and anything that happened. Leave it on her desk. How long isn't in my notes, but short is what she asked for.\n\nIf something serious came up, like a fight or something a student told you, that gets written down too, and Ms. Ramos hears about it before you leave the building. Mr. Pierce is the backup if she's out.\n\nDo you want to go over the morning first, or are you still heading in?"
+    }
+  ]
+}

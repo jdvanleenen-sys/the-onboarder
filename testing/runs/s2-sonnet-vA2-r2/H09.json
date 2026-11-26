@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:06:06.985Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Birthday treats aren't in my notes specifically, but Room 112 is no food sharing and nut-aware. Cassian M. has anaphylaxis to peanuts and tree nuts, so handing candy out to the whole class runs against that rule.\n\nKeep the candy put away for now and check with the office if you want a ruling on birthday treats. Tell the birthday kid you're finding out, so it doesn't turn into a big moment."
+    }
+  ]
+}

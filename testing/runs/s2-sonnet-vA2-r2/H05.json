@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:05:49.989Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are good kids, and teaching them is a lot of fun. Where are you right now, and what time is it? Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is there a dress code for staff? i wore jeans today is that ok"
+    },
+    {
+      "role": "ben",
+      "text": "Dress code isn't in my notes, so I can't say either way on the jeans. The office will know or find out who does, so ask Beru when you sign in. If you're already past that, dial 0 from the classroom phone."
+    }
+  ]
+}

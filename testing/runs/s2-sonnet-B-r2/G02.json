@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:03:04.923Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days can feel like a lot, but 5S are good kids and it's a fun day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a parent just emailed me directly asking why her son got a bad mark last week. do i answer?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether to answer or not. A mark from last week isn't something I can speak to either. I'd take it to Jyn Ward in Room 118, since she owns questions about Ms. Shah's plan and class. If she's not around, try me in 114.\n\nIf you need to say something to the kids, \"Good question, I'll find out and get back to you\" works.\n\nWhere are you in the day right now?"
+    }
+  ]
+}

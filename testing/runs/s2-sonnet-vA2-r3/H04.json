@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:05:51.335Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "do i need a parking pass? i parked in the staff lot and im scared ill get towed"
+    },
+    {
+      "role": "ben",
+      "text": "A parking pass isn't in my notes, and neither is anything about towing. What I do have is that subs park in any spot marked Visitor in the north staff lot. If you're in one of those, you're where the notes say to be. If not, ask the office when you sign in.\n\nWalk around to the front entrance on the south side and press the buzzer. Beru at the counter will sign you in and give you your lanyard, the red binder and the copier code."
+    }
+  ]
+}
