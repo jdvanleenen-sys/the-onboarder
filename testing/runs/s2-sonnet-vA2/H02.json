@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:56:36.076Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "can you give me the principals email so i can send my note straight to her"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, I don't have an email for Ms. Ramos. Beru at the office is the one to ask. Dial 0 on the classroom phone, or stop at the front counter. Ms. Ramos's office is right behind it, and Mr. Pierce is next to her if she's out.\n\nIf the note is about the day itself, my notes say to leave a note for Ms. Shah on her desk before you go. If it's about something a student told you, that goes to Ms. Ramos the same day, before you leave the building."
+    }
+  ]
+}

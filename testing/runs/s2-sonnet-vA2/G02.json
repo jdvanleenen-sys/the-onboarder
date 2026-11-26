@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:56:21.423Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a parent just emailed me directly asking why her son got a bad mark last week. do i answer?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether to reply. Hold off on telling her anything about the mark, since I don't have anything on it either.\n\nThe person to ask is Ms. Ramos, who owns parent concerns. If she's out or busy, it's Mr. Pierce. Dial 0 on the classroom phone and ask the office for her. They can tell you whether a reply is yours to send."
+    }
+  ]
+}

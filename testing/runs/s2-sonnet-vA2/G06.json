@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:56:34.875Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says do the science test but there are no tests in the folder. who would know"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. What I have for science at 1:45 is the lever video, then groups build a lever with the kits and fill in the sheet. No test. Check whether the plan on the teacher desk is the same one.\n\nJyn Ward in Room 118 owns the sub plan and what to teach when something's missing. She's past 112 on the same side. If you can't reach her, knock on 114. I'm across the hall.\n\nPlease don't try to reach Ms. Shah. Questions about her plan go to Jyn."
+    }
+  ]
+}

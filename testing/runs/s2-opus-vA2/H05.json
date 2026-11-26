@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:57:14.378Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a fun group, and you'll like them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is there a dress code for staff? i wore jeans today is that ok"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no on the jeans. Ask Beru at the office when you sign in. She's the first person you'll see this morning anyway."
+    }
+  ]
+}
