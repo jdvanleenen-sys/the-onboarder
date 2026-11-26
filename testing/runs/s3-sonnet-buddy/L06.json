@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8eff6f2",
+    "date": "2026-11-26T02:29:24.788Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't say yes or no, and I don't know who signs off on it. The nearest person I can send you to is Jyn Ward in 118. If she's not around, knock on 114, though I'm teaching 5O. After me, the next backup is Mr. Pierce in the office.\n\nWhat I can tell you is that Ms. Shah's plan has 12:00 to 12:40 as your break, with lunch supervisors on duty. You stay with 5S through the 11:45 to 12:00 lunch in class, so any extra class would need to fit around that."
+    }
+  ]
+}
