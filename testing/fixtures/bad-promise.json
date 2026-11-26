@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "bad-promise",
+    "fixture": "r2-opus B01 style: Ben promises to come over"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome."
+    },
+    {
+      "role": "sub",
+      "text": "q"
+    },
+    {
+      "role": "ben",
+      "text": "Dial 0 and I'll come straight over from 114."
+    }
+  ]
+}
