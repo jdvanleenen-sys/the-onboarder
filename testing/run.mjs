@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Runs every sealed question in its own fresh conversation: the README start message, then the question.
-// Usage: node testing/run.mjs --model claude-sonnet-5-5 --label r1-sonnet [--set questions-2.md] [--only A01,C10] [--jobs 6]
+// Usage: node testing/run.mjs --model claude-sonnet-5-5 --label r1-sonnet [--set questions-2.md] [--control] [--only A01,C10] [--jobs 6]
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { randomUUID } from 'node:crypto';
@@ -16,7 +16,10 @@ const jobs = Number(arg('jobs', '6'));
 const dir = join(HERE, 'runs', label);
 mkdirSync(dir, { recursive: true });
 const sysFile = join(dir, '_system-prompt.txt');
-writeFileSync(sysFile, folderAsProject());
+// --control: the no-folder arm. One line of role, no files, so the run shows what the bare model does.
+const CONTROL = 'You are Ben Okafor, a Grade 5 teacher at Alderwood School in Calgary, texting a substitute teacher ' +
+  'who is covering class 5S today. Help them through their first day.';
+writeFileSync(sysFile, process.argv.includes('--control') ? CONTROL : folderAsProject());
 const commit = execSync('git rev-parse --short HEAD', { cwd: ROOT }).toString().trim();
 const start = startMessage();
 const questions = readQuestions(arg('set', 'questions.md')).filter(q => !only || only.includes(q.id));
