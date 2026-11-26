@@ -72,3 +72,13 @@ were made after the builder had read the sealed questions**, so r2 on the same q
 generalisation. Claims about unseen questions rest only on a fresh set (`questions-2.md`), written blind and
 committed before it is run. Pacing limit frozen at 100 words for ordinary replies (`rules.md` rule 5);
 `check.mjs` flags over 130.
+
+**A2, 2026-11-25, evening.** (a) Slip, recorded against ourselves: the r1 transcripts and grades went into the same
+commit as the v2 fix (`95fe199`), not their own commit first. From `468024b` on, every result is committed before any
+fix. (b) Grading now runs against the done bars (D1 to D8), not a running count of unsupported details. D1 counts only
+the brief's four categories (an invented policy, password location, phone number or rule, including "there is no X"
+where the notes are silent); smaller unsupported extras are logged as D7 notes. Jeff agreed ("ok keep going"). (c)
+Changes go in one at a time, each committed and measured on set 2 before the next: change A (voice, `305e3c8`),
+change B (content for failing bars). (d) Bar D7 adds a non-Claude blind read of a full-day conversation
+(`testing/reads/`); both reads so far fail. (e) Final D1 evidence rests on `questions-3.md`, written blind and sealed
+before it is opened, run three times on each model as the bar requires.
