@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:01.919Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a great bunch, and you won't be on your own today. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kid in the back keeps throwing stuff and wont stop after 3 warnings. who do i send him to"
+    },
+    {
+      "role": "ben",
+      "text": "Next step is moving his seat, away from whoever he's throwing at, if you haven't already. If that doesn't stop it, get help from Jyn Ward in 118 (dial 118 on the room phone) or knock on my door in 114. My notes don't say anywhere to send him on his own. If it turns into serious behaviour, that's Ms. Ramos, or Mr. Pierce if she's out, through 0. One thing from Ms. Shah: don't take away his recess."
+    }
+  ]
+}

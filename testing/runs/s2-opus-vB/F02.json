@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:50:44.778Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. You're going to have a good day, 5S are a kind bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is asking to call his mom bc he forgot his gym strip. am i allowed to let him use the class phone??"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no on that one. Dial 0 on the classroom phone and ask the office, Beru handles phone calls with home. For what it's worth, Ms. Shah's plan for today has music at 1:00 and no gym block. If you'd rather send him down to ask himself, send a buddy with him."
+    }
+  ]
+}

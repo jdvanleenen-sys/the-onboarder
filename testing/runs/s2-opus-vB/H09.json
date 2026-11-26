@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:51.508Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, and I'm here all day. 5S are a great bunch, and you'll have fun with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Not today. Room 112 is nut-aware and has a no-food-sharing rule, and Cassian has a serious nut allergy. So the candy stays in the bag.\n\nWhat to do with it instead isn't in my notes. Dial 0 and ask the office. You can still have the class wish the birthday kid a happy birthday."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:50:41.228Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says page 42 in the workbook but i cant find the workbooks anywhere"
+    },
+    {
+      "role": "ben",
+      "text": "Workbooks should be in the green bin, but my notes don't say where in the room that bin sits. The math block in my copy of Ms. Shah's plan says workbook page 64, not 42, and page 42 isn't anywhere in my notes. Check the plan on the teacher desk to see which page it says there. If the page or the bin is still a mystery, Jyn Ward in 118 owns the plan, and I'm in 114 if she's not around.\n\nWhich block are you looking at, math?"
+    }
+  ]
+}
