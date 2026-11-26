@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:12.533Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Teaching here is a lot of fun, and 5S are great kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "apparently theres an assembly at 1:30 nobody told me about. where do we go and where do we sit"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. School events go to the office, so dial 0 on the classroom phone and ask Beru where 5S goes and where they sit.\n\nWorth asking her this too: Ms. Shah's plan has 5S at music with Ms. Ren in Room 130 from 1:00 to 1:45, so check how the assembly fits with that."
+    }
+  ]
+}

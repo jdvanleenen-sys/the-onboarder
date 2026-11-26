@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:10:02.590Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are a kind, chatty group. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "one kid says she goes to the office for meds at 11, do i walk her down or just send her"
+    },
+    {
+      "role": "ben",
+      "text": "Send her with a buddy. Any trip to the office goes with a buddy, so she doesn't go alone, and you don't need to walk her down.\n\nThe part I can't confirm is the time. My notes say one student takes medication at lunch and the office handles it, but nothing about 11. Dial 0 and ask Beru before she goes. Rey is in your room until 11:45 and knows every student, so she may know too."
+    }
+  ]
+}

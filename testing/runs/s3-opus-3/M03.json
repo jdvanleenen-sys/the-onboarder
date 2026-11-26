@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:17:08.856Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a good bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the school counsellors name, a kid asked me"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Beru at the office will know or can find out, so dial 0 and ask her. For the kid, \"Good question, I'll find out and get back to you\" works fine. If the kid wants a counsellor because something is wrong, dial 0 and ask for Ms. Ramos, or Mr. Pierce if she's out."
+    }
+  ]
+}

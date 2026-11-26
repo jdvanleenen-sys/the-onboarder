@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K07",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:27.510Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a great bunch, and you'll always know your next step today. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "half the class has chromebooks at 20% and the cart is locked. how do i get them charged"
+    },
+    {
+      "role": "ben",
+      "text": "Chromebooks and the cart aren't in my notes. For anything technical, or a key you don't have, ask the office: dial 0 on the classroom phone and Beru will know or find out who does. If it's between 11:30 and 12:00 she's at lunch, so ask for Mr. Pierce.\n\nMs. Shah's plan doesn't list Chromebooks for any block today, so it can wait while you get the answer."
+    }
+  ]
+}

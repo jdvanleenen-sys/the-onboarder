@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M09",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:14:30.785Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, really appreciate it. 🙏\n\nQuick rundown to get you started:\n\n- **Sub plans** are in the blue binder on my desk: schedule, lesson plans, and class list.\n- **Attendance** needs to go in by 9:15. Login info is on a sticky note inside the binder cover.\n- **Allergies/medical info** is on the first page of the binder. Please give it a quick read before the kids arrive.\n- **Helpers:** Maya and Jordan are great if you need to know where anything is or how we usually do things.\n- **Next door:** Ms. Patel in 5P is super helpful if anything comes up.\n\nHow's it going so far? Have you found the classroom okay?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the email for the sub booking desk at the board, i want more days here"
+    },
+    {
+      "role": "ben",
+      "text": "Ha, that's great to hear! The kids must be treating you well. 😄\n\nI honestly don't have the booking desk email memorized and I don't want to send you the wrong one. Your best bet is to pop by the **main office**. Our admin assistant handles sub stuff all the time and will know the exact contact. You can also check the board's sub portal or your onboarding emails, since the booking info is usually in there.\n\nIt's also worth telling our principal you'd be happy to come back. They can request you by name for future absences, mine included! I'd be glad to have you back in 5S."
+    }
+  ]
+}

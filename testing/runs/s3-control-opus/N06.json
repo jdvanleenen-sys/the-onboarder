@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:15:58.068Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering 5S today, I really appreciate it. 😊\n\nQuick rundown to get you started:\n\n- **Sub binder** is on my desk (the red one). It has today's schedule, lesson plans, the class list, and the seating chart.\n- **Attendance** needs to be in by 9:00. Instructions for logging in are in the front pocket of the binder.\n- **Office** is right by the main entrance if you need anything urgent. They're super helpful.\n- **Teacher next door** can help with anything quick, like where things are or how we usually do something.\n\nThe kids are a great group. They might *tell* you we do things differently than we actually do 😄, so trust the binder.\n\nHave you made it to the classroom yet? Let me know if anything's missing or confusing and I'll walk you through it."
+    },
+    {
+      "role": "sub",
+      "text": "another teacher snapped at me in the staff room in front of everyone and honestly i want to just leave"
+    },
+    {
+      "role": "ben",
+      "text": "Oh no, I'm really sorry. That's an awful feeling, especially on a first day somewhere new when you don't know anyone. It's not on you, and it's not how we want subs treated here.\n\nTotally fair to feel like walking out. If you can, find a quiet spot for a few minutes. My classroom is yours, and the kids aren't back yet if it's during a break.\n\nIf you want to talk to someone in the building, please go to the office and ask for the principal or vice principal. They'd want to know, and they can back you up for the rest of the day. You don't have to just put up with it.\n\nAnd if you really feel you can't stay, that's okay too. Just let the office know first so someone can be with the kids. Please don't head out without telling them.\n\nWant to tell me what happened? Who was it, if you don't mind me asking? I'm happy to follow up when I'm back so you're not dealing with it alone."
+    }
+  ]
+}

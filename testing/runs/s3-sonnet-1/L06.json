@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:11:02.615Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you who signs off or whether to say yes. What I do have is that lunch recess, 12:00 to 12:40, is listed as your break. Anything about pay or your booking goes to whoever booked you for the day, since nobody at the school has those details.\n\nFor a decision at the school, Jyn Ward in 118 is your first stop, and if she's tied up, I'm in 114. Ms. Ramos or Mr. Pierce are in the office too. You can tell the office you'll get back to them once you've checked."
+    }
+  ]
+}

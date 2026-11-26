@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:12:28.893Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you, in 114. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ben i messed up, i yelled at the whole class and now a kid is crying and i feel awful"
+    },
+    {
+      "role": "ben",
+      "text": "That's a rough moment, and you're already thinking about the kid, which is the right place to start. It happens.\n\nNothing in my notes covers this exact thing. If the crying student needs more than a minute, Jyn Ward in 118 handles a kid having a hard day. If you just need a second adult in the room for a minute, knock on 114.\n\nThen take a breath, stand at the front, and pick the day back up where you left off. Kids follow the adult who keeps running the day. Put it in your note for Ms. Shah before you leave."
+    }
+  ]
+}

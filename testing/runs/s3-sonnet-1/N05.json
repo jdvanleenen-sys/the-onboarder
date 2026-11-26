@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:12:16.941Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and what time is it? Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a man in the hallway with no visitor badge asking which room a kid is in"
+    },
+    {
+      "role": "ben",
+      "text": "1. Send him to the office, even if you know him.\n2. Never release a student yourself. Students only leave through the office.\n3. Dial 0 on the classroom phone and tell Beru, or send a student with the yellow help card. Stay with your class.\n\nAdults who come to the school are Beru's job. If you can't reach her, Mr. Pierce or Ms. Ramos are the backups."
+    }
+  ]
+}

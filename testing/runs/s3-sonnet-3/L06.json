@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:16:08.104Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't say yes or no for you. Nothing here covers who approves extra coverage.\n\nWhat I do have: your plan lists lunch recess, 12:00 to 12:40, as your break. For a call like this, the people to ask are Mr. Pierce or Ms. Ramos in the office, or Jyn Ward in 118, who's the learning leader for Grades 4 to 6. I can't tell you which of them decides, so ask whoever you reach first who does.\n\nIf it affects your pay, that's handled by whoever booked you, not the school.\n\nFor now, you can tell the office, \"Let me check and get back to you.\""
+    }
+  ]
+}

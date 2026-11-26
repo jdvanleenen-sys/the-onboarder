@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:10:44.385Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i think there was supposed to be an EA in here this morning and nobody showed. who do i ask"
+    },
+    {
+      "role": "ben",
+      "text": "Rey Santos is the EA for 5S, and my notes have her in 112 from 8:45 to 11:45. If it's still before 8:45, she's not late yet.\n\nIf it's past that, the office is who to ask. Dial 0 on the classroom phone and ask Beru. Who covers for an EA who's missing isn't in my notes, but Beru will know or find out.\n\nUntil then, use the seating chart in the red binder for names. It's more reliable than what the kids tell you anyway."
+    }
+  ]
+}

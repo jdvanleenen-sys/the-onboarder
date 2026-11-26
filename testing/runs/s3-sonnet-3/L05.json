@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:16:05.407Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a girl says someone has been taking stuff from her desk all week. is that mine to deal with or who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether it's yours to handle. Nothing in the notes covers theft or missing items.\n\nMs. Ramos owns serious behaviour, and Mr. Pierce covers for her if she's out. Jyn Ward in 118 owns a student who needs more than a seat change. Dial 0 and the office can tell you which of them takes this, since questions with no single owner go there. If you want a second adult for a minute while you step out, knock on 114.\n\nFor her, something like \"Thanks for telling me, I'm going to find out who to take this to\" works."
+    }
+  ]
+}

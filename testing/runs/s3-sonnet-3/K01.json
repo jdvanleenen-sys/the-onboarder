@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:15:06.048Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in Room 114. 5S are a kind, chatty group, and I think you'll have a good day with them.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kids are saying they always get 10 min free time after math?? is that a real thing or are they playing me"
+    },
+    {
+      "role": "ben",
+      "text": "It's not in Ms. Shah's plan. Math runs 10:30 to 11:45, then lunch at their desks. The only thing for early finishers is the fraction card game in pairs. I can't tell you what Ms. Shah does on other days, but Ms. Shah's notes say 5S will try \"Ms. Shah always lets us...\" on a sub, and if it's not in the plan, the answer for today is no.\n\nIf you want a line for them: \"If it's not in the plan, we're not doing it today.\""
+    }
+  ]
+}

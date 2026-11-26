@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:12:19.732Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "another teacher snapped at me in the staff room in front of everyone and honestly i want to just leave"
+    },
+    {
+      "role": "ben",
+      "text": "That's a rotten thing to have happen in front of people. I wasn't there, so I don't know what it was about.\n\nWho handles a staff conflict isn't in my notes. Beru at the office will know or find out who does. You can also knock on 114 for a minute if you want a person to talk to. My class is in, so I might be mid-lesson.\n\nWhether you stay is your call. If you do, 5S still needs someone at the front. What time is it right now?"
+    }
+  ]
+}

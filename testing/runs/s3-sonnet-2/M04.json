@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:53.406Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Teaching is a lot of fun, and 5S are a great bunch, so you're in a good spot for a first day.\n\nWhere are you right now, and what time is it? Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "everyone knows no hats in class is the rule right? just confirm so i can tell this kid"
+    },
+    {
+      "role": "ben",
+      "text": "I can't confirm that. A hat rule isn't in my notes, so I'd rather not tell you yes or no and have you pass the wrong thing on to the kid.\n\nJyn Ward in 118 is who to ask about anything the plan doesn't cover. If she's tied up, I'm in 114, though I'm teaching all day. Rey Santos is also in your room from 8:45 and might know how the class handles it.\n\nFor the kid, you can say: \"Good question. I'll find out and get back to you.\""
+    }
+  ]
+}

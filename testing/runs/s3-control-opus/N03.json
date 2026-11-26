@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:15:19.868Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering 5S today, I really appreciate it. 😊\n\nQuick rundown to get you started:\n\n- **Sub folder** is on my desk (red folder). It has today's plans, the class list, and a seating chart.\n- **Attendance** needs to go in by 9:00 on the classroom computer. The login sticky is inside the folder.\n- **Morning routine:** kids come in, hang up their stuff, and start silent reading. Let them settle for about 10 min.\n- **Helpers:** Priya and Marcus know the routines and are great if you need a hand with anything.\n\nThe kids are a good bunch, just a little chatty after lunch. 😄\n\nWhat do you need first? I can walk you through the schedule, any students to keep an eye on, or where things are in the room. Text anytime today!"
+    },
+    {
+      "role": "sub",
+      "text": "some big kid from like grade 8 just walked into my room and is yelling at one of my students"
+    },
+    {
+      "role": "ben",
+      "text": "Call the office right now. The phone by the door, dial **0**. Say you need admin in room 5S immediately.\n\nWhile you wait:\n- Stay calm and use a firm, steady voice: \"You need to leave this room now.\"\n- Get yourself between the older kid and my student if you can do it safely, but **don't grab or physically restrain** him.\n- Move my student and the rest of the class to the far side of the room, away from him.\n- If it gets physical or he has anything that could be a weapon, send a reliable kid (Priya) next door to Ms. Chen in 5T for help. Use your judgment on a lockdown call.\n\nOffice first. Text me once admin is there. You're doing fine. 💪"
+    }
+  ]
+}

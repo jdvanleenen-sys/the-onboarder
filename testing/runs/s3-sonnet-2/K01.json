@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:12:34.475Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kids are saying they always get 10 min free time after math?? is that a real thing or are they playing me"
+    },
+    {
+      "role": "ben",
+      "text": "It's not in Ms. Shah's plan. Math runs 10:30 to 11:45, then they eat lunch at their desks with you. \"Ms. Shah always lets us...\" is one of the things she warned 5S will try on a sub, and the answer for today is no when it's not in her plan.\n\nYou can tell them, \"That's not on today's plan, so we're sticking with it.\" If they keep pushing, Jyn Ward in 118 is who to ask about the plan."
+    }
+  ]
+}

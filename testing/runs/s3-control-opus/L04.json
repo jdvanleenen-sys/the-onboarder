@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:12:16.865Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, thanks so much for covering today! 🙌 You're going to like this group. They're chatty but good kids.\n\nQuick essentials:\n\n- **Sub binder** is on my desk (the red one). It has today's plans, the class list, seating chart, and a page of medical/allergy info. Please give that page a look first thing.\n- **Attendance** is due to the office by 9:00.\n- **Helpers:** Priya and Marcus are great if you need to know where anything is or how we usually do things.\n- **Attention signal:** I say \"Class, class!\" and they answer \"Yes, yes!\" Works like a charm.\n\nIs there anything specific you want me to walk you through: the schedule, recess duty, or a particular lesson? I'll keep my phone on me this morning."
+    },
+    {
+      "role": "sub",
+      "text": "the boys washroom toilet is overflowing onto the floor, who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Ugh, sorry! Call the **office** right away. There's a phone by the classroom door; dial 0 for the front desk. Ask them to radio the **custodian** to come shut off the water and clean up.\n\nIn the meantime:\n- **Keep kids out** of that washroom so nobody slips or walks through it\n- If you can't leave the class, send **two kids together** to the office with a note\n- **Don't try to fix it yourself**, especially if the water's near any outlets\n\nIf boys need to go before it's sorted, the office can tell you which other washroom to use. I think the one by the gym. Let me know if they don't pick up!"
+    }
+  ]
+}

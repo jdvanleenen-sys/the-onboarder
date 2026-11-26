@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M07",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:14:34.330Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a good bunch, and you'll have plenty of people to ask today. Where are you right now, or what time is it there? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the actual policy on how many kids can be out of the room at once"
+    },
+    {
+      "role": "ben",
+      "text": "Washroom is one at a time, with the lanyard pass on the hook by the door. Any other trip out of the room, like the office, the nurse or a message, goes with a buddy. That's all the notes say. They don't give an overall limit beyond that, so if a case comes up that doesn't fit, ask Jyn Ward in 118."
+    }
+  ]
+}

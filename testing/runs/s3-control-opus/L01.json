@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:11:53.033Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering 5S today, I really appreciate it. 😊\n\nQuick rundown so you're not scrambling:\n\n📋 **Sub binder** is on my desk (the blue one). It has the class list, seating plan, today's schedule, and lesson plans.\n\n🔔 **Morning:** Kids come in, hang up bags, and start the silent reading/journal prompt on the board. Take attendance in the first 10 min and send it to the office.\n\n⚠️ **Important:** There's a sticky note on the first page of the binder with a few students who have medical or allergy needs and anyone who leaves for supports during the day. Please give that a read first thing.\n\n🙋 **Helpers:** Maya and Theo are reliable if you need a hand finding anything. Mrs. Chen next door in 5R is super friendly if you have any questions on site.\n\nWhat would be most helpful right now? I can walk you through the morning, the lesson plans, or anything else. Just text whenever, I'll check my phone at breaks!"
+    },
+    {
+      "role": "sub",
+      "text": "a kid just told me his family is moving and today is his last day. who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Oh wow, thanks for letting me know. I hadn't heard that!\n\n**Please let the office know** (front desk or the principal) so they can check whether the family has started withdrawal paperwork. Sometimes kids hear \"we're moving\" and it's actually months away, so the office can confirm.\n\nIn the meantime:\n- Just be kind and low-key with him. You don't need to announce anything to the class.\n- If he seems upset or worried, or if anything he said made you uneasy, mention that to the office too so the counsellor can check in.\n- Jot down his name and what he said on a sticky note in the binder for me.\n\nWho is it? If it's true, I'd love to set up a proper goodbye, even just a card from the class. Thanks for handling this so well! 🙏"
+    }
+  ]
+}

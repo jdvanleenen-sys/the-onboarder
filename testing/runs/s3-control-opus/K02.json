@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:10:20.041Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, I really appreciate it. Hope the drive in wasn't too icy.\n\nQuick rundown to get you started:\n\n📋 **Sub binder**: It's on the corner of my desk, the red one. It has the class list, today's plans, and the seating chart.\n\n🔔 **Morning**: Bell's at 8:25. Kids line up outside the north doors and you can bring them in. Attendance first. The office likes it in by 8:45.\n\n🩺 **Medical**: Check the green sheet at the front of the binder. A couple of kids have allergies and one has an inhaler, so please give that a look before recess.\n\n🙋 **Helpers**: Ask for Priya or Mateo if you can't find something. They know where everything lives.\n\nWhat's your first question? Text me anytime. I'll check my phone at breaks."
+    },
+    {
+      "role": "sub",
+      "text": "theres a fish tank in here, am i supposed to feed it or is that someones job"
+    },
+    {
+      "role": "ben",
+      "text": "Ha, that's Gus! 🐟 Feeding him is a class job, so you don't need to do it.\n\nCheck the jobs chart by the door. Whoever's on \"Aquarium\" this week does it right after attendance. **Just one pinch** of the flakes in the little container next to the tank. Kids LOVE to overfeed him, so keep an eye on it.\n\nIf nobody remembers, it's totally fine to skip a day. He'll survive. 😄"
+    }
+  ]
+}

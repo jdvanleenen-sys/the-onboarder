@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:14:03.195Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a great group, kind and chatty, and they settle fast once they see you're running the day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether to say yes. Here's what Ms. Shah's plan says: from 11:45 to 12:00 you stay with 5S while they eat at their desks, and 12:00 to 12:40 is your break, with lunch supervisors on duty.\n\nFor questions with no single owner, the notes say ask the office. Beru will know or will find out who does. If the question is about your booking or pay, that goes to whoever booked you."
+    }
+  ]
+}

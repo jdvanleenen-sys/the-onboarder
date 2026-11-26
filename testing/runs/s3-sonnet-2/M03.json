@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:47.974Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the school counsellors name, a kid asked me"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you if there's a counsellor or who it is. Beru at the office will know, so dial 0 on the classroom phone and ask her. If you want something for the kid in the meantime: \"Good question. I'll find out and get back to you.\"\n\nIf the kid is asking because something is wrong, tell me and we'll deal with that first."
+    }
+  ]
+}
