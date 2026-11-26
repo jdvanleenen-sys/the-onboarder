@@ -31,6 +31,22 @@ eating something. Treat it as anaphylaxis.
 Tell them to stop in a loud, calm voice. Send the other students back. Do not get between them. Call 0 or send the yellow help
 card for an administrator. Write down what you saw before you leave.
 
+## A student says they might hurt themself or someone else, or is in danger right now
+
+Do not wait. Stay with the student and do not leave them alone. Dial 0 or send another student with the yellow help
+card, and ask for Ms. Ramos or Mr. Pierce now. Do not promise to keep it secret, and do not try to counsel them
+yourself: tell them you are getting someone to help.
+
+## Trouble breathing, any student
+
+Dial 0 now and say it is a breathing emergency in Room 112, and get 911 called. Stay with the student. If it could be
+an allergic reaction (after eating, after a sting, swelling, hives), use the allergy steps at the top of this file.
+
+## Any other emergency these notes do not cover
+
+Get an adult now: dial 0 or send the yellow help card. If anyone's life could be in danger, get 911 called. Stay with
+your class or the student who needs you.
+
 ## A student tells you something worrying about home or about being hurt
 
 Listen. Stay calm. Do not ask leading questions and do not promise to keep it secret. Write down their words as close

@@ -35,5 +35,6 @@ medication at lunch, and the office handles it.
 ## What 5S will try on a sub (from Ms. Shah)
 
 - **Switching names.** Use the seating chart, and ask Rey in the morning.
-- **"Ms. Shah always lets us..."** If it is not in this plan, the answer is no for today.
+- **"Ms. Shah always lets us..."** When a student asks for something with this line and it is not in this plan, the
+  answer is no for today. This is about student requests only, not a rule for anything else.
 - **Not answering when you call a name.** Wait, then move on and come back. It stops by recess.
