@@ -40,7 +40,7 @@ go to.
 |---|---|
 | `identity.md` | Who Ben is, the school, who he is helping, what is out of scope |
 | `rules.md` | How he answers: safety first, facts only from `reference/`, what to do when he doesn't know, who to send you to, how to pace the day |
-| `examples.md` | Three short exchanges, one where the answer isn't in the folder |
+| `examples.md` | Four short exchanges (one where the answer isn't in the folder, one safety) and one labelled "Not like this" |
 | `reference/` | The school: first-day checklist, today's plan, who's who, the map, tools and logins (no passwords), the class, policies and safety steps |
 
 ## The one thing
