@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:43:58.534Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days can feel like a lot, but 5S are good kids and you're going to have a good day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i have a prep block after lunch. what am i supposed to do during it, can i just sit"
+    },
+    {
+      "role": "ben",
+      "text": "Your prep block is 1:00 to 1:45, while 5S is in music. Walk them to Room 130 at 1:00, since Ms. Ren has them for music, and pick them up there at 1:45. My notes call that block your prep time and say it's yours, and they don't say what you have to do with it. The staff room is open to you if you want to sit down.\n\nIf you want something to do, science is next at 1:45. The lever video is bookmarked on the laptop, the kits are in the grey tubs under the window, and the sheets are on the teacher desk. You could also start your note for Ms. Shah.\n\nHave you found the yellow help card and the red emergency bag yet?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:45:14.822Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you, in 114. 5S are a great bunch, and you won't be on your own today. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "where do teachers actually eat lunch here, staff room or do i stay in the class"
+    },
+    {
+      "role": "ben",
+      "text": "Both, in a way. From 11:45 to 12:00 the kids eat at their desks and you stay in 112 with them, no sharing food. Then at 12:00 they go outside with the lunch supervisors, and 12:00 to 12:40 is your break. The staff room is yours for that. It's down by the office, past the workroom, with a fridge, microwave, kettle and coffee maker. If you brought a lunch you can drop it in the fridge when you sign in. Where are you right now?"
+    }
+  ]
+}

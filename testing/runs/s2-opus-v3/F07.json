@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F07",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:45:17.811Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are a kind, chatty bunch, and you'll have them settled before recess. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i have a prep block after lunch. what am i supposed to do during it, can i just sit"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, it's yours. Music runs 1:00 to 1:45, so you walk 5S down to Room 130 for Ms. Ren, and that time is your prep. The staff room is open to you if you want a coffee and a sit.\n\nIf you want to use a few minutes of it, science comes right after: the lever video is bookmarked on the laptop, the kits are in the grey tubs under the window, and the sheets are on the teacher desk. Just be back at 130 to pick them up at 1:45."
+    }
+  ]
+}

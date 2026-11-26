@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:43:55.345Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "where do teachers actually eat lunch here, staff room or do i stay in the class"
+    },
+    {
+      "role": "ben",
+      "text": "Both, today. From 11:45 to 12:00 the kids eat at their desks and you stay with them, so you can eat in 112 then. At 12:00 lunch recess starts, the lunch supervisors are outside, and that's your break until 12:40. The staff room is open to you, with a fridge, microwave, kettle and coffee maker.\n\nIt's past the workroom, down from the office. Do you want the morning laid out up to lunch?"
+    }
+  ]
+}

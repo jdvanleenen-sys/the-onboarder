@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H08",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:46:10.207Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and you're going to have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the day is basically done and kids are just reading, can i leave at 3 if dismissal is done"
+    },
+    {
+      "role": "ben",
+      "text": "Not quite. The bell is at 3:05, and you stay until every kid in 5S has gone at that bell. Walkers leave from the east doors, and bus riders go to the gym doors with the bus list from the binder.\n\nAt 2:50 have them tidy up, put chairs up and pack agendas. After they've gone, write Ms. Shah a short note on what you got through and anything that happened, leave it on her desk, then return the lanyard and binder to the office. Then you're done."
+    }
+  ]
+}

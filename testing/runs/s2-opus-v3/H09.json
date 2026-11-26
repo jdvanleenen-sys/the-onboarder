@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:46:14.683Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are a great bunch, and you won't be on your own today. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Not today. Alderwood is nut-aware and the rule in 112 is no food sharing, and that covers birthday candy. It matters here too, because Cassian has a serious nut allergy. Keep it kind with the birthday kid: \"Happy birthday! We can't share food in class, so let's keep it in your bag for today.\" You can sing to them if you like. Put it in your note for Ms. Shah at the end of the day so she knows. Is the class already in, or are you still setting up?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:45:53.375Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are good kids, and you'll have the day mapped out one step at a time. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is there a dress code for staff? i wore jeans today is that ok"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you either way. Ask Beru at the office when you sign in. She'll know or find out who does. Then it's up to Room 112, second door on the left past the main hall."
+    }
+  ]
+}

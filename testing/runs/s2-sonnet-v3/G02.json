@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:43:58.775Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a parent just emailed me directly asking why her son got a bad mark last week. do i answer?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether to reply. Nobody here has given me anything on how subs handle parent emails or last week's marks.\n\nAsk the office. Beru will know or find out who owns it. You can also ask Jyn Ward in 118. If the parent sounds upset, that goes to Ms. Ramos, or Mr. Pierce if she's out.\n\nHold off on replying until you've checked with one of them. Is the email about anything happening today, or just last week?"
+    }
+  ]
+}

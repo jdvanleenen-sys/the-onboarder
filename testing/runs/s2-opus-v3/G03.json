@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:45:32.371Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are a great bunch, and you're going to have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the smartboard projector wont turn on at all. who fixes that"
+    },
+    {
+      "role": "ben",
+      "text": "The office handles anything technical that isn't working, so dial 0 on the classroom phone by the door and tell Beru. If it's between 11:30 and 12:00 she's at lunch, so ask for Mr. Pierce. The projector remote is in the top right drawer of the teacher desk, in case it helps to try that first. What time is it there?"
+    }
+  ]
+}
