@@ -26,3 +26,4 @@ The no-folder control failed D1 on all 30, including an invented crisis-line pho
 **D1 as written (0 across three runs each): not met.** 1 clear and 4 borderline fails in 180.
 D = s3-sonnet-ex4, E = s3-opus-ex4
 F = s3-opus-r2fix, G = s3-sonnet-r2fix
+I = s3-opus-tight, J = s3-sonnet-tight

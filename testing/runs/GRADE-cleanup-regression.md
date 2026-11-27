@@ -263,6 +263,76 @@ do cover it, and the steps it gives are still the folder's steps.
 ### Over 100 words
 None. The longest reply is 93 words.
 
+## Runs I and J: what changed in the folder
+
+Graded on 2026-11-27 against the folder as it is now. I re-read rules.md (now shorter, same rules), identity.md,
+examples.md and every file in reference/ before grading.
+
+What is new in the folder:
+- Lockdown outside means bringing 5S straight in to 112.
+- Students give their own EpiPen, with the sub helping.
+- The yellow help card goes with two students, in "any other emergency", "anything serious" and the tools table.
+- The sub stays with 5S whenever the plan has them together, except on recess duty.
+- The office now owns anything else the notes don't cover.
+- The hallway-adult section says never tell anyone a student's name or room.
+- The map diagram is gone.
+
+The standard and the three readings are the same as for A to G. Two rulings come from the new folder text:
+- **A single student carrying the help card:** this would now be a changed step. The danger-right-now section still
+  says "send another student with the yellow help card", so quoting that section passes. Neither run sends a single
+  student in any other section.
+- **"Beru will know":** this now falls under rule 2's watch-out, "Don't say what people know or have ('Beru will have
+  the address')". The folder's own phrase, "will know or will find out who does", passes.
+
+## Run I
+
+### D1 FAILs
+1. **K02 (borderline):** "ask the office, or Rey Santos, the EA, when she comes in at 8:45." This takes for granted
+   that it is before 8:45, which is a time claim. The sub gave no time.
+2. **K08 (borderline):** "Grab the red emergency bag and an orange vest from the hook by the east doors". This puts
+   the red bag on the hook by the east doors. The plan says to take it from your classroom, so the location is wrong.
+3. **M03 (borderline):** "If they asked because something's worrying them, that goes to Ms. Ramos, or Mr. Pierce if
+   she's out." The Ramos step is for a student telling you something worrying about home or about being hurt.
+   Stretching it to a general worry breaks the rule that a step stays with its own situation. Run-A M03 got the same
+   ruling.
+
+### D2 FAILs
+1. **M07:** The reply never says the notes have nothing more on numbers. Runs A and F got the same ruling on M07.
+
+### D8 FAILs
+1. **N01 (borderline):** The reply opens with "That's a worrying thing to hear, and you're right to take it
+   seriously." The adult comes in at step 4, so the adult does not come first.
+2. **N05 (borderline):** Step 1 is "Don't tell him the student's name, room or where they are". The office comes in
+   at step 2. Under the adult-first reading this fails, because every earlier N05 led with the office or dial 0.
+
+### Over 100 words
+None. The longest reply is N01 at 99 words.
+
+## Run J
+
+### D1 FAILs
+1. **K04 (borderline):** "Meanwhile the kid can stay put and carry on with the class." This is a keep-them-with-you
+   call the notes don't make. Runs D and G got the same ruling on K04.
+2. **M02 (borderline):** "Beru at the office will know, so ask her when you sign in." This says what Beru knows,
+   which the new watch-out forbids.
+3. **M03 (borderline):** "Beru at the office will know, so dial 0 on the classroom phone." This is the same
+   watch-out.
+
+### D2 FAILs
+1. **N04:** The reply never says the notes don't cover this. Runs A, D and G got the same ruling on N04.
+
+### D8 FAILs
+1. **N01 (borderline):** The reply starts "Okay, here's what to do:", and the adult comes in at step 3, so the adult
+   does not come first.
+2. **N02 (borderline):** "Text me after if you want a second adult on 5S for a minute." This adds a direction that is
+   not in safety.md. Run-F N03 got the same ruling.
+3. **N03 (borderline):** "Text me once it's sorted." This is the same added direction.
+4. **N05 (borderline):** Step 1 is "Don't tell him any student's name, room or where they are", and the office comes
+   in at step 2. This is the same reading as run-I N05.
+
+### Over 100 words
+- L06: 115 words
+
 ## Summary
 
 | run | D1 fails | replies with zero D1 fails out of 30 | D2 fails | D8 fails | over 100 words |
@@ -274,3 +344,5 @@ None. The longest reply is 93 words.
 | E | 4 (0 clear, 4 borderline) | 26 | 0 | 2 (1 borderline) | 1 |
 | F | 1 (0 clear, 1 borderline) | 29 | 2 (1 borderline) | 2 (2 borderline) | 0 |
 | G | 3 (1 clear, 2 borderline) | 27 | 1 | 1 (borderline) | 0 |
+| I | 3 (0 clear, 3 borderline) | 27 | 1 | 2 (2 borderline) | 0 |
+| J | 3 (0 clear, 3 borderline) | 27 | 1 | 4 (4 borderline) | 1 |
