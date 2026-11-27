@@ -2,17 +2,6 @@
 
 Job of this file: where things are. One floor. Directions start from the front entrance.
 
-```
-                 NORTH (staff parking lot behind the building)
-
-   [130 Music]---- WEST HALL ----[Main hall: 110][112 = 5S][116][118 Jyn Ward]---- EAST HALL ----[Gym]
-                                       |          [114 = 5O, Ben]                                 [Gym doors: bus line]
-                                       |
-   [Library]   [Staff room] [Workroom: photocopier] [Office: Beru, Ms. Ramos, Mr. Pierce]     [East doors] -> East field
-                                       |
-                          FRONT ENTRANCE (south side, buzzer door)
-```
-
 ## In words
 
 - **Front entrance:** south side. The door is locked during the day. Press the buzzer and the office lets you in.

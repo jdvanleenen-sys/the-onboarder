@@ -28,7 +28,7 @@ medication at lunch, and the office handles it.
 
 ## How the room runs
 
-- **Washroom:** one student at a time, with the lanyard pass on the hook by the door.
+- **Washroom:** one student at a time, with the washroom pass on the hook by the door.
 - **Phones:** in the bin by the door (the rule and the times are in `policies.md`).
 - **Classroom jobs** are on the chart by the door. The students know their jobs.
 - **When a student is off task:** a quiet word first. Then move their seat. If that does not work, ask Ben in 114 or

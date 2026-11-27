@@ -67,8 +67,15 @@ the office checks it.
 Keep the class together and stay with them. Do not send any student back into the building.
 - **Fire alarm:** line 5S up at the 5S sign on the fence and count them. The red emergency bag is with you on recess
   duty.
+- **An allergic reaction:** use the allergy steps above, but call 911 on your own phone and send two students
+  together to the office instead of the help card.
 - **Lockdown or hold and secure:** keep 5S together, away from the building. If you see danger, call 911 on your own
   phone. Wait there until an administrator or the police come to you.
+
+## If 5S is with another adult when an alarm or lockdown happens
+
+During music or lunch recess, the adult with 5S follows the steps with them. Follow the steps for where you are.
+After a fire alarm, go to the 5S sign on the fence and take attendance from the class list in the red bag.
 
 ## Lockdown (announced as "Lockdown, lockdown")
 
