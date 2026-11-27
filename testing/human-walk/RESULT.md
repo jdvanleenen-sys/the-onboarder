@@ -1,7 +1,7 @@
 # Human cold walk: result
 
 Recorded 2026-11-27, 12:25 PM MT, before any change made because of it. Method: `METHOD.md` (with amendments W1 to
-W4). The walker is not a teacher and had not seen the folder. Her name is left out of this public file.
+W4). The walker is a colleague of Jeff's who isn't a teacher, and had not seen the folder. Her name is left out of this public file.
 
 ## What happened, in order
 
