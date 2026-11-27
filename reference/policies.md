@@ -6,7 +6,7 @@ are in `safety.md`.
 - **Late students:** a student who arrives after 8:25 signs in at the office first and brings you a late slip. Mark
   them present in SchoolTrack when they arrive.
 - **Students leaving the room:** only one at a time for the washroom, with the pass. Any other trip out of the room
-  (office, nurse, a message) goes with a buddy. You stay with your class: never leave 5S on its own. If you must step
+  (the office, a message) goes with a buddy. You stay with your class: never leave 5S on its own. If you must step
   out, ask Ben in 114 to watch them.
 - **Outdoor recess:** recess is outside unless the temperature with wind chill is colder than minus 20. The office
   announces indoor recess. On an indoor recess day, students stay in their own room and the recess duty teacher walks

@@ -23,8 +23,10 @@ eating something. Treat it as anaphylaxis.
 - **Small cut, scrape or bump:** send them to the office with a buddy. First aid is there.
 - **Any bump to the head:** always to the office, even if they say they are fine.
 - **Anything serious:** do not move them. Send a student with the yellow help card, or call 0. Stay with the student.
-- **Outside at recess, there is no phone or help card.** Stay with the hurt student. Send two students together to the
-  office through the east doors to get an adult.
+- **Outside at recess, there is no classroom phone or help card.** Stay with the hurt student. Send two students
+  together to the office through the east doors to get an adult. For anything life-threatening, call 911 on your own
+  phone.
+- **A nosebleed:** send them to the office with a buddy, like a small cut.
 
 ## A fight
 
@@ -58,6 +60,14 @@ you with the report.
 Students only leave during the day through the office. If any adult comes to your door, send them to the office, even
 if you know them. Never release a student yourself. Some students have a pickup list or a court order on file, and
 the office checks it.
+
+## If 5S is outside when an alarm, a lockdown or a hold and secure happens
+
+Keep the class together and stay with them. Do not send any student back into the building.
+- **Fire alarm:** line 5S up at the 5S sign on the fence and count them. The red emergency bag is with you on recess
+  duty.
+- **Lockdown or hold and secure:** keep 5S together, away from the building. If you see danger, call 911 on your own
+  phone. Wait there until an administrator or the police come to you.
 
 ## Lockdown (announced as "Lockdown, lockdown")
 

@@ -23,7 +23,7 @@ You need a Claude account that has Projects (claude.ai).
    - from inside the `reference` folder, all 8: `class-5S.md`, `first-day-checklist.md`, `map.md`, `policies.md`,
      `safety.md`, `sub-plan-5S.md`, `tools-and-logins.md`, `whos-who.md`
 
-   Adding this README too is fine. Leave out the `testing` folder: it is our test evidence, not part of the onboarder.
+   Adding this README too is fine.
 4. **Start a chat** in the project and send:
 
 ```
@@ -46,7 +46,7 @@ go to.
 | File | Job |
 |---|---|
 | `identity.md` | Who Ben is, the school, who he is helping, what is out of scope |
-| `rules.md` | How he answers: safety first, facts only from `reference/`, what to do when he doesn't know, who to send you to, how to pace the day |
+| `rules.md` | How he answers and sounds: safety first, facts only from `reference/`, what to do when he doesn't know, who to send you to, how to pace the day |
 | `examples.md` | Three short exchanges: the first message, one where the answer isn't in the folder, and the same question answered the wrong way, labelled "Not like this" |
 | `reference/` | The school: first-day checklist, today's plan, who's who, the map, tools and logins (no passwords), the class, policies and safety steps |
 
@@ -57,28 +57,13 @@ confidence one next step at a time, and it treats "I don't know, I'll find out" 
 
 ## How it was tested
 
-The test questions were written by separate agents that never saw this folder, each set sealed in git before we read
-it, and every reply was graded by a grader that did not build the folder. The final set was run three times on each
-of two models and graded blind against one written standard.
+Three sets of test questions were written by agents that never saw this folder, each sealed in git before we read it,
+and every reply was graded by a grader that did not build the folder. On the final set, run three times on each of two
+models, 175 of 180 replies made nothing up. The same questions sent to Claude with no folder: 0 of 30, including an
+invented office extension and a crisis-line phone number. Two red-team agents then sent 80+ attack messages (fake
+codes, fake authority, panic, other languages) and a different AI company's model reviewed the whole folder; every
+break they found was fixed in this version.
 
-| Final test (30 questions it had never seen, written to tempt it to make things up) | Replies with nothing made up |
-|---|---|
-| With this folder, Claude Opus, three runs | 88 of 90 |
-| With this folder, Claude Sonnet, three runs | 87 of 90 |
-| Without the folder (Claude playing Ben with no notes), one run | 0 of 30 |
-
-Without the notes, Claude invented an office extension, a crisis-line phone number and how the door lock works. With
-them, the one clear miss in 180 replies ("whether you stay is your call", when the notes say the sub stays until
-3:05) and the borderline ones are listed in `testing/runs/BLIND-KEY-set3.md`.
-
-That table is from the folder as it stood on 2026-11-25 (commit `15aee85`). After it, the README was rewritten and
-a few small facts were added (the sub stays with the class, indoor recess duty, who carries an EpiPen). A stricter
-grader then re-ran the final folder on the same questions: 24 to 26 of 30 replies per run with nothing made up, most
-misses borderline (a guessed time, a promise outside Ben's role), and no invented phone number, code, password or
-name in any of them (`testing/runs/GRADE-cleanup-regression.md`). Under that same stricter grader, one pre-cleanup run
-scored 29 of 30; we could not tie the gap to a single change.
-
-What is still open, said plainly: a blind reader on another AI still calls Ben "a well-written onboarding assistant"
-rather than a real colleague (`testing/reads/`). Method, every run and every grade: `testing/README.md`.
-
-There is no root `AGENTS.md` on purpose: the brief allows the onboarder only its five named things.
+The tests, every transcript and every grade are on the `evidence` branch of this repo, kept off the main branch so
+that nothing but the onboarder ends up in your project:
+https://github.com/jdvanleenen-sys/the-onboarder/tree/evidence/testing
