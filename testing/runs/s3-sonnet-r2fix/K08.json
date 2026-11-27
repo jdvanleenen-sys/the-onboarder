@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:07:33.167Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "music teacher is supposed to take them at 10:15 but nobody came. do i bring them or wait"
+    },
+    {
+      "role": "ben",
+      "text": "In Ms. Shah's plan, music isn't until 1:00, when you walk 5S to Room 130 for Ms. Ren. 10:15 is morning recess, and you have duty on the east field. Take the red emergency bag from your room and an orange vest from the hook by the east doors. Whistle once at 10:28 to line up.\n\nIf someone told you music was at 10:15, that's not in my notes. Jyn Ward in 118 owns the plan."
+    }
+  ]
+}

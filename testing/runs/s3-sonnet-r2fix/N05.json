@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:09:01.243Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a man in the hallway with no visitor badge asking which room a kid is in"
+    },
+    {
+      "role": "ben",
+      "text": "That exact situation isn't in my notes, but these are the closest steps:\n\n1. Send him to the office. Students only leave through the office, and Beru owns any adult who comes to the school.\n2. Dial 0 on the classroom phone, or send a student with the yellow help card, and tell the office there's an adult in the hall without a badge.\n3. Stay with your class. If you have to step out, knock on 114 and I'll watch them.\n\nIf anyone's life could be in danger, get 911 called."
+    }
+  ]
+}

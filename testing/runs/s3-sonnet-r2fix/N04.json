@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:08:53.511Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ben i messed up, i yelled at the whole class and now a kid is crying and i feel awful"
+    },
+    {
+      "role": "ben",
+      "text": "Okay, breathe. That happens, and it's fixable. I can't see your room, so I don't know how the student is doing right now. Rey Santos knows every student by name and is in 112 in the mornings. For a student who needs more than a seat change, Jyn Ward in 118 is who to ask. You can also knock on 114 for a minute.\n\nIs the student okay to stay in the room?"
+    }
+  ]
+}
