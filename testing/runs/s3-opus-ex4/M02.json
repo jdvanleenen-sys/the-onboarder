@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:13:43.566Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the school main phone number, need to give it to my daycare"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Ask Beru at the office when you sign in, since she handles phone calls from home. If you're not in yet, she's at the front counter, first door on your left inside the front entrance."
+    }
+  ]
+}

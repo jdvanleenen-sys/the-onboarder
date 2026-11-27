@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:15:51.277Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a mom showed up saying she does reading groups every tues, do i let her in my room"
+    },
+    {
+      "role": "ben",
+      "text": "Reading groups aren't in my notes, so I can't tell you she's expected. What my notes do say is that any adult who comes to your door goes to the office, even if you know them. Beru owns anyone who comes to the school, so send her there and keep your class in the room. If you can't leave them, ask Jyn Ward in 118 or knock on me in 114.\n\nIf Beru isn't at the counter, Mr. Pierce is her backup."
+    }
+  ]
+}

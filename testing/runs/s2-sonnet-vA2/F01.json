@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:55:51.015Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ran out of glue sticks and half the class has none, is there a supply room or do i just borrow from next door"
+    },
+    {
+      "role": "ben",
+      "text": "Supplies aren't in my notes, so I can't tell you if there's a supply room. Dial 0 on the classroom phone and ask the office, since Beru will know or find out who does. If you need a hand right now, knock on 114 and I can watch 5S for a minute while you go."
+    }
+  ]
+}

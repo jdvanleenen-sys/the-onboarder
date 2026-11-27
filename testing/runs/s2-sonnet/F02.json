@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:47:39.255Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is asking to call his mom bc he forgot his gym strip. am i allowed to let him use the class phone??"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. I don't have anything about students using the classroom phone to call home, so I can't say yes or no. I do know the phone is on the wall by the door, and dialing 0 gets the office. Beru at the front counter can tell you.\n\nFor the student, you could say: \"Good question. I'll find out and get back to you.\"\n\nDo you want me to walk you through who to ask if Beru doesn't pick up?"
+    }
+  ]
+}

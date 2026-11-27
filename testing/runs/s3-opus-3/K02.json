@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:15:45.080Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a fish tank in here, am i supposed to feed it or is that someones job"
+    },
+    {
+      "role": "ben",
+      "text": "A fish tank isn't in my notes, so I don't know if feeding it is anyone's job. The classroom jobs are on the chart by the door, so have a look there. If it's not on the chart, ask Jyn Ward in 118, she owns Ms. Shah's plan. You can call her from the classroom phone on extension 118."
+    }
+  ]
+}

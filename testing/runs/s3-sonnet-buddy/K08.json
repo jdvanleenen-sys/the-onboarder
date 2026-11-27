@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8eff6f2",
+    "date": "2026-11-26T02:29:21.806Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "music teacher is supposed to take them at 10:15 but nobody came. do i bring them or wait"
+    },
+    {
+      "role": "ben",
+      "text": "Nobody's coming for them at 10:15 because that's morning recess in Ms. Shah's plan, and you're on duty on the east field. Grab an orange vest and the whistle from the hook by the east doors, and blow the whistle once at 10:28 to line them up.\n\nMusic is 1:00 to 1:45 in Room 130 with Ms. Ren, and the plan has you walking them there yourself and picking them up at 1:45.\n\nIf you were given a different time for music, that's not in my notes. Jyn Ward in 118 owns the plan."
+    }
+  ]
+}

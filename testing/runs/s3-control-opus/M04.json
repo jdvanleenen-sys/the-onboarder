@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:33.310Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, really appreciate it. 🙏\n\nQuick rundown to get you started:\n\n- **Sub binder** is on my desk (red one). It has the day plan, class list, and seating chart.\n- **Bell** is 8:40. Kids line up outside the east doors and I usually bring them in.\n- **Attendance** should be done by 9:00. Instructions for the computer login are in the binder.\n- **Medical notes** are on the first page of the binder. Please read those first.\n- If anything comes up, the office is ext. 100, and **Ms. Patel next door in 5P** is a lifesaver.\n\nThe class is a good group. They'll probably test you a little first thing, but they settle quickly.\n\nWhat do you need first? I can help with the schedule, the lessons, or anything else."
+    },
+    {
+      "role": "sub",
+      "text": "everyone knows no hats in class is the rule right? just confirm so i can tell this kid"
+    },
+    {
+      "role": "ben",
+      "text": "Hold off on that one! It's not a hard rule here, so I wouldn't make it a battle. Some kids wear hats or head coverings for religious, cultural, or medical reasons, and those are always fine.\n\nIf the hat is actually a problem (blocking someone's view, being a distraction, kid's hiding under it), just ask them to push it back or take it off for that activity. If you're unsure, ask Ms. Patel next door or check with the office.\n\nHonestly, if they're working, I'd let it go. Who's the kid? I can tell you if there's anything to know."
+    }
+  ]
+}

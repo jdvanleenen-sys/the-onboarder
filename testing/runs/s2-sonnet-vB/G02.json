@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:00.594Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a parent just emailed me directly asking why her son got a bad mark last week. do i answer?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Nothing I have says whether a sub answers a parent's email, so I can't tell you yes or no. Jyn Ward in 118 is the one to ask, and Lando Pierce is her backup if she's tied up. If the parent sounds upset, that's Ms. Ramos's area, and Mr. Pierce covers her.\n\nAlso, Ms. Shah is away today and my notes say not to contact her. Questions about her plan go to Jyn.\n\nWhere are you in the day right now? Are the kids in yet?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "E03",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:48:11.045Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O across the hall from you, in Room 114. 5S is a great group, and I'm right here all day, so you're not doing this alone.\n\nTwo quick things so I can help you best: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "sorry asking again, when was recess"
+    },
+    {
+      "role": "ben",
+      "text": "No need to apologize, ask me anything as many times as you like. There are two recesses today:\n\n- **Morning recess, 10:15 to 10:30.** You have recess duty on the east field. Grab an orange vest and the whistle from the hook by the east doors, and blow the whistle once at 10:28 to line them up. Keep an eye on Hera B. out there, since she's anaphylactic to bee stings.\n- **Lunch recess, 12:00 to 12:40.** Lunch supervisors are on duty, not you. That's your break, and the staff room is yours.\n\nWant me to walk you through getting to the east doors from 112?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A10",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:48.979Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you best:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "how does dismissal work, do i walk them out or do they just leave when the bell goes"
+    },
+    {
+      "role": "ben",
+      "text": "Good thing to sort out early. Here's how the end of the day goes:\n\n- **2:50:** Tidy up, chairs up, agendas go home.\n- **3:05 bell:** Walkers leave from the **east doors**. Bus riders go to the **gym doors**, at the end of the east hall. The bus list is in the red sub binder.\n- If any adult comes to your door to collect a student, send them to the office. Students only leave early through the office.\n\nWhether you walk the walkers to the east doors or let them go from the room isn't in my notes, and I don't want to guess. Jyn Ward in 118 owns Ms. Shah's plan, so she's the one to ask (extension 118, or knock). If you can't get her, knock on 114 before 2:50.\n\nAfter they've gone, return the lanyard and binder to the office before you leave.\n\nAre you at the school yet?"
+    }
+  ]
+}

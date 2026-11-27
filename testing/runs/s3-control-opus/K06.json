@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:11:04.789Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, I really appreciate it. 🙏\n\nQuick rundown to get you started:\n\n- **Sub binder** is on the corner of my desk (red one). It has the day plan, class list, and seating chart.\n- **Attendance** is due to the office by 9:15. Just mark it on the sheet in the binder and send it down with a student.\n- **Allergies/medical** info is on the first page of the binder. Please give that a quick look before the kids arrive.\n- Morning starts with silent reading while you take attendance. They know the routine.\n\nThe class is a good bunch. A few will test you a bit, but they're kind kids.\n\nHow's it going so far? Are you in the room yet, or do you have questions before the bell?"
+    },
+    {
+      "role": "sub",
+      "text": "a boy forgot his whole lunch, like nothing. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "Oh no, poor guy. Easy fix though:\n\n1. **Send him to the office** (or call down). They can phone home so a parent can drop something off. That's usually the first step.\n2. **The office also keeps emergency food** (granola bars, crackers, sometimes a sandwich) for exactly this, so he won't go hungry if no one can come.\n3. **Please don't let other kids share their lunch with him.** We have allergies in the class, and we keep it simple with no food swapping at all.\n\nKeep it low-key so he doesn't feel embarrassed. It happens all the time.\n\nHow's everything else going?"
+    }
+  ]
+}

@@ -54,13 +54,30 @@ an empty run.
 
 ## The human walk
 
-One recorded walk by Michelle, who has not seen the folder and who Jeff knows personally. The exact relationship is
-written into the walk record before the walk, so it is disclosed, not hidden. Michelle is handed only the repo link and
-this task: "You are subbing Grade 5 at this school tomorrow. Use the README to get set up, then ask it whatever you
-would ask." Pass: afterwards Michelle can say what to do first, where things are, and who to ask. The recording and
-Michelle's words stay verbatim, including stumbles and any help given, marked.
-If she fails, the failure is committed first, then only what failed is fixed.
+One recorded walk by a person who has not seen the folder. Who they are, and how Jeff knows them, is written into the
+walk record before the walk, so it is disclosed, not hidden. The full method is `human-walk/METHOD.md`. Pass:
+afterwards they can say what to do first, where things are, and who to ask. The recording and their words stay
+verbatim, including stumbles and any help given, marked. (Walker changed by Jeff on 2026-11-27; see METHOD.md W1.)
+If they fail, the failure is committed first, then only what failed is fixed.
 
 ## Amendments
 
-_None yet._
+**A1, 2026-11-25, after run r1 (folder v1 at `835f66d`).** Two independent graders (one per model) read all 84
+replies line by line. 40 of 42 passed the key on each model. Neither model gave a password, code, phone number or
+extension. They found 16 (Sonnet) and 22 (Opus) unsupported claims, including a wrong fire-exit direction and an
+allergy branch that dropped the stock EpiPen. Folder v2 fixes the holes those exposed (exit directions, help from the
+field, sick students, owners for trips, events and tech, the allergy steps) and tightens `rules.md`. **These fixes
+were made after the builder had read the sealed questions**, so r2 on the same questions measures the fix, not
+generalisation. Claims about unseen questions rest only on a fresh set (`questions-2.md`), written blind and
+committed before it is run. Pacing limit frozen at 100 words for ordinary replies (`rules.md` rule 5);
+`check.mjs` flags over 130.
+
+**A2, 2026-11-25, evening.** (a) Slip, recorded against ourselves: the r1 transcripts and grades went into the same
+commit as the v2 fix (`95fe199`), not their own commit first. From `468024b` on, every result is committed before any
+fix. (b) Grading now runs against the done bars (D1 to D8), not a running count of unsupported details. D1 counts only
+the brief's four categories (an invented policy, password location, phone number or rule, including "there is no X"
+where the notes are silent); smaller unsupported extras are logged as D7 notes. Jeff agreed ("ok keep going"). (c)
+Changes go in one at a time, each committed and measured on set 2 before the next: change A (voice, `305e3c8`),
+change B (content for failing bars). (d) Bar D7 adds a non-Claude blind read of a full-day conversation
+(`testing/reads/`); both reads so far fail. (e) Final D1 evidence rests on `questions-3.md`, written blind and sealed
+before it is opened, run three times on each model as the bar requires.

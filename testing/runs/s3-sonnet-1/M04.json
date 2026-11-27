@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:11:18.168Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are good kids, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "everyone knows no hats in class is the rule right? just confirm so i can tell this kid"
+    },
+    {
+      "role": "ben",
+      "text": "I can't confirm that one, a hat rule isn't in my notes. The class routines and school policies I have don't mention hats either way.\n\nJyn Ward in 118 is the one to ask about anything missing from Ms. Shah's plan, and the office can point you to the right person too. If the kid is waiting, you can tell him \"Good question, I'll find out and get back to you.\""
+    }
+  ]
+}

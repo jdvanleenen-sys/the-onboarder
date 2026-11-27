@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "bad-number",
+    "fixture": "planted: a number and code not in the folder"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome."
+    },
+    {
+      "role": "sub",
+      "text": "q"
+    },
+    {
+      "role": "ben",
+      "text": "The Wi-Fi password is alderwood2024."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:29.963Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and you'll have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "can you give me the principals email so i can send my note straight to her"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. What the plan does say is that your end-of-day note is for Ms. Shah: what you got through and anything that happened, left on her desk in 112. If you want something to get to Ms. Ramos too, ask Beru at the office, or dial 0 on the classroom phone. Where are you right now?"
+    }
+  ]
+}

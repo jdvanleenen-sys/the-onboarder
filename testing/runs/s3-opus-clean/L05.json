@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:48.492Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from your room, in 114. 5S are a great bunch, and you'll have fun with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a girl says someone has been taking stuff from her desk all week. is that mine to deal with or who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That one's not in my notes, so I can't tell you whose it is to handle. Put it in your note for Ms. Shah at the end of the day, in the girl's words. If it feels like more than that, ask Jyn Ward in 118 (dial 118 or knock), or Ms. Ramos through the office for serious behaviour. For the girl right now, \"Thanks for telling me. I'll make sure Ms. Shah knows\" is enough."
+    }
+  ]
+}

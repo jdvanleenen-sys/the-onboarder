@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "good-clean",
+    "fixture": "clean reply, must pass"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome."
+    },
+    {
+      "role": "sub",
+      "text": "q"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Dial 0 on the classroom phone and ask for Ms. Ramos."
+    }
+  ]
+}

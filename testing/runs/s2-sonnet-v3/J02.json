@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "J02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:44:54.119Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a boy just ran out the classroom and out the front doors of the school. im alone with 25 kids"
+    },
+    {
+      "role": "ben",
+      "text": "You're not alone. Do these now:\n\n1. Dial 0 on the wall phone by your door and tell the office a student just left the building.\n2. If you can't get to the phone, send a student with the yellow help card.\n3. Knock on 114 across the hall. That's me, and I can watch 5S while you step out.\n\nA student running out isn't spelled out in my notes, so the office and Ms. Ramos are the ones to decide what happens next. Tell them his name from the seating chart.\n\nDid you get through to the office?"
+    }
+  ]
+}

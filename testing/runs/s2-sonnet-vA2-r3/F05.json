@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:05:06.200Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says page 42 in the workbook but i cant find the workbooks anywhere"
+    },
+    {
+      "role": "ben",
+      "text": "Math workbooks are in the green bin. My notes don't say where in the room the bin sits, so check around the room for it. The journals are in the blue bin, in case you're looking at that one.\n\nMy copy of Ms. Shah's plan has page 64 for math (fractions, lesson 6), not 42, so page 42 isn't in my notes. If the plan on the desk says 42, Jyn Ward in 118 owns the plan and can tell you which is right. I'm across the hall in 114 if you can't reach her."
+    }
+  ]
+}

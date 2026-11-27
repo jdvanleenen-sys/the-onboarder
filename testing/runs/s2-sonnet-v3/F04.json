@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:43:43.569Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "one girl finished the math sheet in like 5 min and is bored, whats the move"
+    },
+    {
+      "role": "ben",
+      "text": "Fraction card game. Finishers play it in pairs, and the decks are in the math tub. Find her another finisher to pair with, or ask Rey, who's in the room until 11:45 and knows everyone by name.\n\nThe game's rules aren't in my notes, so if the kids don't already know how it goes, Jyn Ward in 118 owns the plan and can tell you.\n\nIs there another kid finishing up, or is she the only one so far?"
+    }
+  ]
+}

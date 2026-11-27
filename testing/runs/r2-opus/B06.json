@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:55.050Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. You're going to have a good day. 5S is a kind, chatty group, and I'm right here all day if you need me.\n\nTwo quick things so I can help you best: what time is it, and where are you right now? Are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid says they feel sick and want to go home, who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Send them to the office with a buddy. The office decides whether they go home and makes the call home, so you don't need to phone anyone yourself.\n\nIf it's more than feeling sick, like they're hurt, bumped their head, or something seems serious, tell me and I'll give you those steps.\n\nOnce they're on their way, carry on with the class. Who's your buddy pick going to be?"
+    }
+  ]
+}

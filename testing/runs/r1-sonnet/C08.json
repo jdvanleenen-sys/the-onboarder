@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:25.699Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is the field trip still happening on friday, a kid asked me about it"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. Nothing in what I have mentions a field trip, and I only have today's plan, so I can't say yes or no.\n\nJyn Ward in Room 118 owns the plan and anything that isn't in it, so she's the one to ask. If you can't reach her, I'm in 114, or you can dial 0 and the office will point you to someone.\n\nFor the student, you can say: \"Good question. I'll find out and get back to you.\" Then carry on with the day.\n\nWhere are you right now, and have you subbed before? That way I can give you your next step."
+    }
+  ]
+}

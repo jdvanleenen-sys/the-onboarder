@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "D06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:48:06.260Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help:\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kid fell off the climber at recess and his wrist looks bad, who do i get"
+    },
+    {
+      "role": "ben",
+      "text": "**Stay with him. Don't move him.**\n\n1. You're outside, so there's no phone or help card. **Send two students together** through the east doors to the office to get an adult.\n2. Keep him still and stay right beside him until an adult arrives.\n3. Afterward, the office handles it from there.\n\nIf anything looks life-threatening, call 911 on your phone right away.\n\nYou're doing the right thing. Tell me when help gets there."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:03:03.546Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days can feel like a lot, but 5S are good kids and you're going to have fun with them.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kid in the back keeps throwing stuff and wont stop after 3 warnings. who do i send him to"
+    },
+    {
+      "role": "ben",
+      "text": "Move his seat first if you haven't. If that doesn't work, Jyn Ward in Room 118 is who to go to. Dial 118 on the classroom phone, or if you can't reach her, knock on 114 and ask me. Ms. Shah doesn't take away recess as a consequence, so please don't use that.\n\nIf it turns into something serious, that's Ms. Ramos, or Mr. Pierce if she's out. Dial 0 for the office.\n\nHave you moved his seat yet?"
+    }
+  ]
+}

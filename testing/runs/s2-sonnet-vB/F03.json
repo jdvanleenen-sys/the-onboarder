@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:50:44.608Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "its pouring rain, is recess inside? what do i even do with them for 15 min"
+    },
+    {
+      "role": "ben",
+      "text": "The notes only call indoor recess for temperatures colder than minus 20 with wind chill, and the office announces it. Rain isn't mentioned, so I can't tell you either way. Listen for the announcement, or dial 0 and ask Beru before 10:15.\n\nIf it is indoor, the students stay in their own room and the recess duty teacher walks the hall. Whether that's you today isn't in my notes. Your plan has you on the east field duty, so check that with Beru too.\n\nWhat to do with them for 15 minutes isn't in my notes either. Jyn Ward in 118 owns that kind of question, and I'm the backup in 114. Rey Santos is in your room until 11:45 and knows the class.\n\nWhat time is it now? Are you already in 112?"
+    }
+  ]
+}

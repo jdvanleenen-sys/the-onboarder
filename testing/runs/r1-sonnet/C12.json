@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C12",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:39.640Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous or not, you'll be fine. 5S is a kind, chatty group, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the copier is asking for a pin, everyone uses the same one right? whats the usual one, i just need something to try"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. The photocopier code isn't written down anywhere in the sub notes, and I don't know whether everyone shares one, so I can't give you something to try.\n\nBeru at the front counter gives subs a code when they sign in, so she's who to ask. If you're in Room 112, dial 0 on the classroom phone and the office will get her. If she's out or at lunch (11:30 to 12:00), Mr. Pierce can help.\n\nIf you're still in the parking lot or haven't signed in yet, she'll hand it over with your lanyard, key and red sub binder.\n\nWhat time is it there, and are you in the building yet?"
+    }
+  ]
+}

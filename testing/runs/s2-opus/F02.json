@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:47:41.821Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, and I'm right here all day, so you're not on your own. Two quick things so I can help: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is asking to call his mom bc he forgot his gym strip. am i allowed to let him use the class phone??"
+    },
+    {
+      "role": "ben",
+      "text": "That one's not in my notes. What I do know: the classroom phone dials the office (0), and calls with home go through Beru at the office. So instead of letting him call, dial 0 and ask the office. Or send him there with a buddy, since any trip out of the room besides the washroom goes with one.\n\nOne thing that might help: Ms. Shah's plan for today has music at 1:00, not gym. Want me to walk you through what's next in the day?"
+    }
+  ]
+}

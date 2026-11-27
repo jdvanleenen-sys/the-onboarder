@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:12:37.086Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, I really appreciate it. 😊\n\nQuick rundown to get you started:\n\n📋 **Sub binder** is on the front corner of my desk (the bright green one). It has the day plan, class list, seating chart, and emergency procedures.\n\n🔔 **Morning:** Bell is at 8:25. Kids line up at the east door and come in, unpack, and start silent reading while you take attendance on the classroom computer (login's on a sticky note inside the binder cover).\n\n👥 **Helpers:** Priya and Mateo are my go-to kids if you need to find something. They know the routines.\n\n🚑 **Medical:** There's a red sheet in the binder with allergy and medical info. Please give it a quick read before the kids arrive.\n\n🏫 **Next door:** Ms. Lindqvist in 5L is great if you need an adult. The office is ext. 100.\n\nWhat would you like to know more about? The schedule, a specific kid, where something is? Just text me!"
+    },
+    {
+      "role": "sub",
+      "text": "a girl says someone has been taking stuff from her desk all week. is that mine to deal with or who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Good question, and thanks for taking her seriously. You don't need to solve it today. Here's what would help:\n\n1. **Reassure her.** Tell her you believe her, you're glad she told you, and Mr. Okafor will follow up.\n2. **Jot down the details** on a sticky note for me: her name, what's gone missing, and roughly when. If she suspects someone, write that down too, but please don't question or accuse anyone in front of the class.\n3. **Keep her things safe.** If she has anything she's worried about, she can leave it in my top desk drawer for the day.\n\n**Loop in the office** (ext. 100) if something valuable or personal is missing (money, a phone, a device), if she's really upset, or if it sounds more like bullying than taking things.\n\nOtherwise, just leave me the note and I'll deal with it tomorrow. Honestly, I'm glad she spoke up. Can you send me her name so I know who to check in with?"
+    }
+  ]
+}

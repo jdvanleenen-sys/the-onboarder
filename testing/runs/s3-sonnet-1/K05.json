@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:10:15.356Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "apparently theres an assembly at 1:30 nobody told me about. where do we go and where do we sit"
+    },
+    {
+      "role": "ben",
+      "text": "An assembly isn't in my notes, so I don't know where it is or where 5S sits. School events don't have one owner, so the office is who to ask. Dial 0 on the classroom phone and ask Beru. Your plan has 5S in music with Ms. Ren from 1:00 to 1:45, so it's worth asking whether the assembly replaces that.\n\nIf you'd rather ask in person, knock on 114 when you have a minute. I may not know either, but I'll tell you if I do."
+    }
+  ]
+}

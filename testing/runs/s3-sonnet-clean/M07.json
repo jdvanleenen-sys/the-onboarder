@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:06:03.053Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. First days can feel like a lot, but 5S are a kind, chatty group, and you'll get your footing quickly.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the actual policy on how many kids can be out of the room at once"
+    },
+    {
+      "role": "ben",
+      "text": "Washroom is one student at a time, using the lanyard pass on the hook by the door. Any other trip out of the room (office, nurse, a message) goes with a buddy. You stay with the class the whole time, so if you have to step out, ask me to watch them.\n\nAn overall cap on how many can be out at once isn't in my notes. If you need a firm number, ask Jyn Ward in 118."
+    }
+  ]
+}

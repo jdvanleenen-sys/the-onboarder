@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "6b1496f",
+    "date": "2026-11-26T01:04:49.052Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and teaching is a lot of fun. 5S are good kids.\n\nWhere are you right now, and what time is it? Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is asking to call his mom bc he forgot his gym strip. am i allowed to let him use the class phone??"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no. Dial 0 on the classroom phone and ask the office. Beru handles phone calls from home, and she'll know who decides. If she's away from the counter, Mr. Pierce is her backup.\n\nFor the kid, you can say \"Good question, I'll find out and get back to you.\""
+    }
+  ]
+}

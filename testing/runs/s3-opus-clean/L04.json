@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:49.545Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and you'll have fun with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the boys washroom toilet is overflowing onto the floor, who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That's one for Wedge Bauer, our custodian. You reach him through the office, so dial 0 on the classroom phone by your door and tell them it's the boys' washroom in the east hall.\n\nStay with 5S while you call. If you need to step out for any reason, knock on 114 and I'll watch them."
+    }
+  ]
+}

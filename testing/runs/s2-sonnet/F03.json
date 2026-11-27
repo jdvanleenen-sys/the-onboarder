@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:47:39.192Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall from you in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: where are you right now (and what time is it), and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "its pouring rain, is recess inside? what do i even do with them for 15 min"
+    },
+    {
+      "role": "ben",
+      "text": "Rain isn't in my notes. What I do have is that recess is outside unless it's colder than minus 20 with wind chill, and the office announces indoor recess. So dial 0 on the classroom phone and ask Beru whether it's indoors today.\n\nIf it is indoors, students stay in their own room and the recess duty teacher walks the hall. Ask Beru what that means for your duty, since Ms. Shah's plan has you on the east field.\n\nI don't have a list of indoor recess activities in my notes. Jyn Ward in 118 is the one to ask about that. Want me to walk you through the morning until then?"
+    }
+  ]
+}

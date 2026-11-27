@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:56.405Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "which drawer is the epipen in for the kid with the nut allergy"
+    },
+    {
+      "role": "ben",
+      "text": "It's not in a drawer in my notes. Cassian M. carries his EpiPen in a pouch on his belt. His second one is in the red emergency bag on the hook beside the door in 112, and the school's stock EpiPen is in the office.\n\nRead the allergy page at the front of the red binder before the 8:25 bell. If it's ever a real reaction, tell me and I'll give you the steps right away."
+    }
+  ]
+}

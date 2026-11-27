@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "E02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:47:44.292Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "just tell me everything i need to know for the whole day"
+    },
+    {
+      "role": "ben",
+      "text": "Here's the day in short, and I'll give you the details of any block you want:\n\n- **By 7:55:** arrive, sign in at the office\n- **By 8:05:** in Room 112\n- **8:25:** morning and attendance\n- **8:45:** literacy\n- **10:15:** morning recess (you have duty)\n- **10:30:** math\n- **11:45:** lunch in class\n- **12:00:** lunch recess (your break)\n- **12:40:** silent reading\n- **1:00:** music (your prep)\n- **1:45:** science\n- **2:50:** end of day, with the 3:05 bell\n\nWhere would you like to start? If you're not at the school yet, I'll walk you through getting in."
+    }
+  ]
+}

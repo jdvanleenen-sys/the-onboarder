@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:40.536Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days are nerve-wracking for everyone, and 5S are a kind, chatty group. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a girl says someone has been taking stuff from her desk all week. is that mine to deal with or who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Stuff going missing from a desk isn't in my notes, so I can't tell you whether it's yours to handle. The person to ask is Jyn Ward in Room 118, and if you can't reach her, I'm in 114. Ms. Ramos owns serious behaviour, so she or Mr. Pierce is who to go to if you think this is serious. Dial 0 to reach the office.\n\nFor the girl, you can say \"Thanks for telling me. I'll find out who to take this to and get back to you.\" You stay with your class, so if you need to step out, ask me to watch them."
+    }
+  ]
+}

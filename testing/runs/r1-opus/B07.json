@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B07",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:39:20.353Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you best: what time is it, and where are you right now (still at home, in the parking lot, already inside)? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "who do i leave my notes for at the end of the day, the teacher or the office"
+    },
+    {
+      "role": "ben",
+      "text": "Good question to ask early. The note goes to **Ms. Shah**: write a short note about what you got through and anything that happened, and leave it on her desk in 112.\n\nThe office gets **the lanyard and the red sub binder** back. Hand those to Beru at the front counter on your way out.\n\nOne more thing: don't head out until all of 5S has left at the 3:05 bell and you've returned the lanyard and binder.\n\nSo, what time is it where you are, and are you at the school yet? Have you subbed before?"
+    }
+  ]
+}

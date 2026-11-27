@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:05:03.771Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says page 42 in the workbook but i cant find the workbooks anywhere"
+    },
+    {
+      "role": "ben",
+      "text": "My notes say the workbooks are in the green bin, but they don't say where the bin sits in the room. They also have math as workbook page 64 (fractions, lesson 6), not 42. Page 42 isn't in my notes. Check whether the plan on the teacher desk says 42 or 64. If it really says 42, ask Jyn Ward in Room 118 about her plan. If you can't reach her, knock on 114.\n\nWhich block are you looking at, math or something else?"
+    }
+  ]
+}

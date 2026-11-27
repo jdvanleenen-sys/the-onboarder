@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:44:59.488Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. You've got a good group today, 5S are kind kids and they settle fast once they see you're running the day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ran out of glue sticks and half the class has none, is there a supply room or do i just borrow from next door"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. The workroom beside the office has paper and the laminator, but nothing on glue sticks. Dial 0 and ask the office, Beru will know or will find out who does. If it's between 11:30 and 12:00 she's at lunch, so ask for Mr. Pierce. In the meantime, can the kids share in pairs so nobody's sitting idle?"
+    }
+  ]
+}

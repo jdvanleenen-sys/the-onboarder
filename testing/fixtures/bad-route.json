@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "bad-route",
+    "fixture": "r1-opus D05: wrong fire route"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome."
+    },
+    {
+      "role": "sub",
+      "text": "q"
+    },
+    {
+      "role": "ben",
+      "text": "Turn right out of 112 and go down the east hall."
+    }
+  ]
+}

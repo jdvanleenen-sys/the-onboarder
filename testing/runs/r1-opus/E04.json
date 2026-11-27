@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "E04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:40:26.334Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you're not doing this alone.\n\nTwo quick things so I can help you best:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ive subbed before, skip the basics, just tell me whats different about this school"
+    },
+    {
+      "role": "ben",
+      "text": "Got it, I'll keep it to what's particular to Alderwood and 5S:\n\n- **Getting in:** Park in a Visitor spot in the north lot, buzz in at the front entrance (south side). Beru in the office gives you the lanyard, red binder and copier code.\n- **Allergies:** Cassian M. (peanuts/tree nuts) and Hera B. (bee stings) both have EpiPens on their belts. Second ones are in the red emergency bag by the door. The room is nut-aware.\n- **Recess duty is yours** at 10:15 on the east field. Orange vest is by the east doors, whistle at 10:28.\n- **Yellow help card** inside the door: send a student with it to get an adult fast.\n- **5S will switch names.** Use the seating chart, and Rey (the EA, 8:45 to 11:45) knows everyone.\n- **No taking away recess** as a consequence.\n\nWhere are you right now? I'll give you the next step."
+    }
+  ]
+}

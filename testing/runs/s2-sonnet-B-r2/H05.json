@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:03:32.783Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. You've got this.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is there a dress code for staff? i wore jeans today is that ok"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you either way. The office is the place to ask. Beru at the front counter will know or can find out who does. If you're already in the building, you can ask when you sign in.\n\nWhere are you right now? Then I'll give you your next step."
+    }
+  ]
+}

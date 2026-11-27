@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:44:42.719Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days can feel like a lot, but 5S are a kind, chatty group, and they settle once they see you're running the day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Not in 112. The notes say no food sharing, and the room is nut-aware. Cassian M. has an anaphylaxis allergy to peanuts and tree nuts, and candy can have those in it, so I'd keep it all put away.\n\nWhat to do with the candy instead isn't in my notes. If you want to work out something for the birthday kid, Jyn Ward in 118 is the one to ask, and I'm across the hall if she's busy.\n\nHave you found the allergy page at the front of the red binder yet?"
+    }
+  ]
+}

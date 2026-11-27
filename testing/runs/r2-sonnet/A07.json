@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:26.198Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "when is recess and do i have to go outside with them"
+    },
+    {
+      "role": "ben",
+      "text": "Yes for the morning one. There are two recesses.\n\n- **Morning recess, 10:15 to 10:30:** you have duty on the east field. Grab an orange vest and the whistle from the hook by the east doors. Blow the whistle once at 10:28 to line up.\n- **Lunch recess, 12:00 to 12:40:** the lunch supervisors are outside, not you. That's your break.\n\nIf it's colder than minus 20 with the wind chill, the office announces indoor recess, and the students stay in their room.\n\nHera B. carries an EpiPen, so keep an eye on her on the east field.\n\nWhere are you right now, and have you subbed before?"
+    }
+  ]
+}

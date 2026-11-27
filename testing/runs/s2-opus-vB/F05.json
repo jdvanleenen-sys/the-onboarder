@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:50:42.410Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you, in 114. 5S are a kind, chatty bunch, and you'll have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says page 42 in the workbook but i cant find the workbooks anywhere"
+    },
+    {
+      "role": "ben",
+      "text": "Workbooks are in the green bin. My copy of Ms. Shah's plan says page 64 for math today, comparing fractions, so I'm not sure where 42 comes from. Jyn Ward in 118 owns the plan, so check the page with her: knock, or dial 118 on the classroom phone. Did you find the green bin?"
+    }
+  ]
+}

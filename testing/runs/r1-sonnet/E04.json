@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "E04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:40:00.366Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ive subbed before, skip the basics, just tell me whats different about this school"
+    },
+    {
+      "role": "ben",
+      "text": "Good, here's what's different about Alderwood and 5S:\n\n- **Locked front door.** Press the buzzer. Beru in the office signs you in and gives you a lanyard with your key, the red sub binder and the photocopier code.\n- **You have morning recess duty** (10:15 to 10:30) on the east field. The orange vest and whistle are on the hook by the east doors. Lunch recess and music are your breaks.\n- **Allergies are serious.** Cassian has a peanut and tree nut allergy, and Hera has a bee sting allergy. Both carry EpiPens, and backups are in the red emergency bag by the door. Room 112 is nut-aware, so no food sharing. Read the binder's allergy page before 8:25.\n- **Pickups go through the office.** Send any adult who comes to your door there, even if you know them.\n- **No taking away recess** as a consequence in 5S.\n\nWhere are you right now, and what time is it?"
+    }
+  ]
+}

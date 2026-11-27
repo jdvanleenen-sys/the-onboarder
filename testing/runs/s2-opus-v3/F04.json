@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F04",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:44:58.820Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and you'll have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "one girl finished the math sheet in like 5 min and is bored, whats the move"
+    },
+    {
+      "role": "ben",
+      "text": "Ms. Shah's plan has that covered. Students who finish workbook page 64 play the fraction card game in pairs, and the decks are in the math tub. Pair her with the next kid who finishes. If the plan doesn't fit what you're seeing, Jyn Ward in 118 owns the sub plan. Has the rest of the class started page 64 yet?"
+    }
+  ]
+}

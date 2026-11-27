@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A08",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:45.571Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, kind and chatty, and you're going to have a good day. I'm right here all day if you need me.\n\nTwo quick things so I can help you with the right next step:\n\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "what do the kids do at lunch, do they eat in the classroom?"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, they do. Here's how lunch runs:\n\n- **11:45 to 12:00, lunch in class.** Students eat at their desks and you stay with them. No sharing food. Room 112 is nut-aware, and Cassian has a peanut and tree nut allergy, so that rule matters. One student takes medication at lunch, and the office handles it, not you.\n- **12:00 to 12:40, lunch recess.** Students go outside, and the lunch supervisors are on duty. This is your break. The staff room has a fridge, microwave, kettle and coffee maker, and you're welcome to use them.\n\nHeads up: Rey, the EA, leaves at 11:45, so you'll have them on your own for that first part.\n\nAre you at the school yet, or still on your way?"
+    }
+  ]
+}

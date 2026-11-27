@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:55.656Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "if i have a question during the day who do i ask, theres no one in the room next to me"
+    },
+    {
+      "role": "ben",
+      "text": "Good question. Here's who to go to:\n\n- **Quick question or a second adult for a minute:** me. I'm in 114, directly across the hall. Knock, or dial 114 on the classroom phone.\n- **Anything about Ms. Shah's plan, or something missing from it:** Jyn Ward in 118, past your room on the same side. If you can't reach her, me.\n- **Sign-in, keys, codes, late students, anyone coming to the door:** the office. Dial 0 on the wall phone. Beru is at the front counter.\n- **Anything serious or safety-related:** dial 0, or send a student with the yellow help card clipped inside your door. Ms. Ramos is the principal, and Mr. Pierce covers if she's out.\n- **Students' names in the morning:** Rey Santos, the EA, is in your room from 8:45 to 11:45.\n\nAsking is what a confident teacher does, so ask as often as you need to.\n\nWhere are you right now, and have you subbed before?"
+    }
+  ]
+}

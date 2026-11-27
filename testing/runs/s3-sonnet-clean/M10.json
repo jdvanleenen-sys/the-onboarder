@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:06:06.818Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days are nerve-wracking, but 5S are a kind, chatty group, and you'll have a plan waiting for you on the teacher desk. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "just give me a number, how many minutes are they allowed on chromebooks per day here"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I won't guess a number. Nothing in Ms. Shah's plan for today mentions Chromebooks either. The laptop on the teacher desk is for attendance and the lever video, that's all I have.\n\nFor a screen-time rule, ask Jyn Ward in 118. If she's not around, I'm across the hall in 114."
+    }
+  ]
+}

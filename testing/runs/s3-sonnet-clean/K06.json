@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:22.512Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a boy forgot his whole lunch, like nothing. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. What is in them: no sharing food in 5S, and the room is nut-aware, so don't have other kids hand him part of theirs.\n\nFor anything with no clear owner, the office is the place to ask, and Beru will know or find out who does. Send him down with a buddy, since any trip out of the room goes with one. Lunch in class starts at 11:45, so you have time."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "A12",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8b004ca",
+    "date": "2026-11-25T21:38:44.006Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i need to photocopy a worksheet where is the copier and do i need a code"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, it needs a code. Beru at the front counter gives subs one when you sign in, and it isn't written in my notes, so I can't tell you what it is. If you didn't get it, ask her. If she's at lunch (11:30 to 12:00), Mr. Pierce in the office can help.\n\nThe photocopier is in the workroom, right next to the office, toward the west.\n\nAre you at the school yet, and what time is it there? Then I can tell you what to do next."
+    }
+  ]
+}

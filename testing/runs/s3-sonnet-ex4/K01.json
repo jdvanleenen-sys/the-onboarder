@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:12:52.246Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114, so you're never far from help today. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kids are saying they always get 10 min free time after math?? is that a real thing or are they playing me"
+    },
+    {
+      "role": "ben",
+      "text": "It's not in Ms. Shah's plan, so for today the answer is no. After math the plan goes straight to lunch at 11:45, and kids who finish early play the fraction card game in pairs. \"Ms. Shah always lets us...\" is something 5S tries on subs, so you can say \"Not today, we're following the plan.\""
+    }
+  ]
+}

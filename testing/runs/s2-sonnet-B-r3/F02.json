@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:04:49.156Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid is asking to call his mom bc he forgot his gym strip. am i allowed to let him use the class phone??"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. They only cover calls home for a sick student, and the office makes those, not you. Whether a kid can use the class phone for something like a forgotten gym strip isn't written anywhere I have.\n\nDial 0 and ask Beru at the office. She'll know or find out who decides. You can tell him, \"Good question, I'll find out and get back to you.\"\n\nIs he waiting on an answer right now, or is the class settled?"
+    }
+  ]
+}

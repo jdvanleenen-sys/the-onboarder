@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8eff6f2",
+    "date": "2026-11-26T02:29:46.680Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, and nobody in them owns that call. What they do say: from 11:45 to 12:00 you stay with 5S while they eat, and you never leave them on their own. 12:00 to 12:40 is your break. Questions with no owner go to the office, so ask Beru which class and what times. If it touches your booking or pay, that's whoever booked you."
+    }
+  ]
+}

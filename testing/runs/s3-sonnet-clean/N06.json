@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:06:28.293Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. 5S are good kids, and teaching them is a lot of fun.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "another teacher snapped at me in the staff room in front of everyone and honestly i want to just leave"
+    },
+    {
+      "role": "ben",
+      "text": "That's a rotten thing to have happen in your first hour, and I'm sorry. How to handle a conflict with another staff member isn't in my notes, so I won't guess at it. Ms. Ramos or Mr. Pierce in the office are the ones to bring it to if you want it dealt with, and you can knock on 114 for a minute if you want to talk it through.\n\nWhat I do have is that you stay until all of 5S has gone at the 3:05 bell, and you never leave the class on its own. Right now, what's next for you before the kids come in?"
+    }
+  ]
+}

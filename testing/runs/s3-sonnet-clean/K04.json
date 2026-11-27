@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:06.977Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nerves on day one are normal, and 5S are good kids. You'll be fine.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kid has no indoor shoes and is in socks, is that ok or do i do something"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you if socks are fine. Ask Beru at the office, since she takes the questions that don't have a clear owner. Dial 0 on the classroom phone, or send the student there with a buddy.\n\nIf it's quick and you'd rather ask a person, knock on 114 between things. Rey Santos is in the room until 11:45 too, and she knows the students."
+    }
+  ]
+}

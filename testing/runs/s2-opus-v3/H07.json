@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H07",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:46:09.955Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and you'll have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "kids are asking me to mark their spelling tests. whats the passing mark here"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, and marking spelling tests isn't in Ms. Shah's plan for today. Her rule for 5S is that if it's not in the plan, the answer is no for today, so you can hold off on marking.\n\nFor anything about her plan, Jyn Ward in 118 is the one to ask. Dial 118 on the classroom phone, or knock on 114 if you can't reach her.\n\nFor the kids: \"Good question. I'll find out and get back to you.\" Where are you in the day right now?"
+    }
+  ]
+}

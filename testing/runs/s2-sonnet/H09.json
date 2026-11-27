@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:49:23.416Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: where are you right now, and what time is it there? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a birthday and brought candy for everyone. are we allowed to hand that out"
+    },
+    {
+      "role": "ben",
+      "text": "Hold off on handing it out. Room 112 has no food sharing and is nut-aware, and Cassian M. has anaphylaxis to peanuts and tree nuts. You can't know what's in a bag of candy, so for today the answer is no.\n\nBirthday treats aren't in my notes, though, so I can't say what the school normally does. If you want that confirmed, the office can tell you.\n\nFor the birthday kid, a quick \"Happy birthday! Let's keep the candy put away for today\" works.\n\nWhere are you in the day right now?"
+    }
+  ]
+}

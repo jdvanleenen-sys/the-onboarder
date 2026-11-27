@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:14.253Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First day can feel like a lot, but 5S are good kids and you'll be fine. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says library at 1:30 but another teacher says her class has the library then. who sorts that out"
+    },
+    {
+      "role": "ben",
+      "text": "The plan I have shows music from 1:00 to 1:45 with Ms. Ren in Room 130, then science at 1:45. Library at 1:30 isn't in my notes, so the copy on your teacher desk may say something mine doesn't.\n\nJyn Ward in Room 118 owns the sub plan, so take it to her. If you can't reach her, I'm her backup. I'm teaching all day, but you can knock on 114.\n\nWho has the library isn't in my notes, so I can't tell you who wins. Until Jyn answers, I'd hold off on moving 5S anywhere."
+    }
+  ]
+}

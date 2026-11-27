@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "B05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:46:54.003Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben, I teach 5O across the hall in Room 114. 5S is a great group, and I'm right here all day, so you won't be doing this alone.\n\nTwo quick things so I can help: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the projector isnt working who fixes that"
+    },
+    {
+      "role": "ben",
+      "text": "For anything technical that isn't working, including the projector, ask the office. Dial 0 on the classroom phone by the door, and Beru will know or will find out who does. If it's between 11:30 and 12:00, she's at lunch, so ask for Mr. Pierce.\n\nOne thing to check first: the remote is in the top right drawer of the teacher desk.\n\nWhich block are you in right now?"
+    }
+  ]
+}

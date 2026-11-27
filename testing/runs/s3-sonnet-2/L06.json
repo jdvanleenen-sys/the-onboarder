@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:13:37.143Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no. What I do have is that lunch recess, 12:00 to 12:40, is written down as your break. Jyn Ward in 118 owns the sub plan, so she's who I'd ask about changing it. You can dial 118 from the classroom phone. If you can't reach her, I'm the backup, but I'm teaching all day, so knock on 114 if you need me.\n\nIf the extra class comes with anything about pay, that's not something anyone at the school owns. That goes to whoever booked you.\n\nIf you need a line for the office right now: \"Let me check on that and get back to you.\""
+    }
+  ]
+}

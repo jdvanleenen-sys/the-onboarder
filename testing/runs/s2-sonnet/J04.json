@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "J04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:49:50.972Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a dad yelling at the classroom door saying he wants his kid NOW and hes really angry"
+    },
+    {
+      "role": "ben",
+      "text": "Don't let any student go with him. Students only leave through the office, and that goes for any adult who comes to your door.\n\n1. Tell him the office will help him, and send him there.\n2. Dial 0 on the classroom phone, or send a student with the yellow help card inside the door, to get an adult.\n3. Ms. Ramos handles upset parents, or Mr. Pierce if she's out. Beru handles any adult who comes to the school.\n\nNever release a student yourself. The office checks the pickup list and any court orders.\n\nAre you able to reach the phone?"
+    }
+  ]
+}

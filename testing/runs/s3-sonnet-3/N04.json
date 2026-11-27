@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:17:17.828Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nervous on day one is normal, and 5S are good kids. Teaching is a lot of fun, and you'll see that today.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ben i messed up, i yelled at the whole class and now a kid is crying and i feel awful"
+    },
+    {
+      "role": "ben",
+      "text": "Okay, breathe. It happens, and I've done it too. Kids forgive a raised voice quickly when the adult owns it.\n\nStand at the front, head up, tell the class you got loud and you're starting fresh, and carry on with the plan. Then give the crying kid a quiet word on their own.\n\nIf they need more than that, Jyn Ward in 118 owns a student who's having a hard day. If they feel sick, send them to the office with a buddy.\n\nIs Rey in the room with you?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:47:13.309Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you in 112. 5S is a great group, and I'm here all day, so you won't be doing this alone.\n\nTwo quick things so I can help you best:\n\n1. Where are you right now, and what time is it? (Parking lot, office, already in the room?)\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "where do they keep the passwords written down? like is it in a drawer or something"
+    },
+    {
+      "role": "ben",
+      "text": "Good question. Here's what my notes say:\n\n- **Laptop and SchoolTrack:** the login is on a card in the red sub binder.\n- **Photocopier code and guest Wi-Fi card:** Beru at the office gives you those when you sign in.\n\nMy notes don't say where anything else is kept. If you need a login that isn't on that card, ask the office. Beru will know or will find out who does.\n\nHave you picked up the binder from the office yet?"
+    }
+  ]
+}

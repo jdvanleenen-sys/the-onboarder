@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "G04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T01:03:07.403Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days can feel like a lot, but 5S are a kind, chatty group and you'll be fine. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan mentions one student has a support plan but doesnt say what it is. who do i ask"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you what it is. Jyn Ward owns student support plans. She's in Room 118, just past 112 on the same side, or you can dial 118 on the classroom phone. If you can't reach her, I'm the backup, though I'm teaching 5O all day and won't have the details myself. After me it's Mr. Pierce in the office.\n\nRey Santos is also in your room from 8:45 to 11:45, and she knows every student by name and supports two of them, so she's worth asking when she gets in."
+    }
+  ]
+}

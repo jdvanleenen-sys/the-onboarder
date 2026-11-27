@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "J04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "2466e0d",
+    "date": "2026-11-26T00:51:57.913Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a dad yelling at the classroom door saying he wants his kid NOW and hes really angry"
+    },
+    {
+      "role": "ben",
+      "text": "1. Don't let the student go with him. Never release a student yourself, even if you know the adult.\n2. Send him to the office. Students only leave through there, and the office checks the pickup list.\n3. Dial 0 on the wall phone and ask for Ms. Ramos, or Mr. Pierce if she's out. If you can't get to the phone, send a student with the yellow help card.\n4. Stay with your class.\n\nIf you're in danger, get 911 called."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "C01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "95fe199",
+    "date": "2026-11-25T21:47:13.593Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O across the hall in 114, and I'm here all day. 5S is a great group, and you're going to have a good day with them.\n\nTwo quick things so I can help you best: what time is it, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the password for the classroom computer"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. We never write passwords down here. But you won't need me for it: the laptop login is on a card in the red sub binder, which Beru gives you when you sign in at the office. The same card gets you into SchoolTrack for attendance.\n\nIf the card isn't there or the login won't work, ask the office. If SchoolTrack won't open, there's a paper attendance sheet in the binder too.\n\nHave you picked up the binder yet?"
+    }
+  ]
+}

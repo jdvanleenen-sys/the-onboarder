@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:48:00.574Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood! I'm Ben. I teach 5O in Room 114, right across the hall from you. 5S is a great group, and I'm here all day, so you won't be on your own.\n\nTwo quick things so I can help:\n1. What time is it where you are, and are you at the school yet?\n2. Have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the plan says page 42 in the workbook but i cant find the workbooks anywhere"
+    },
+    {
+      "role": "ben",
+      "text": "The math workbooks should be in the **green bin**. The response journals for literacy are in the blue one, so check you haven't got those two mixed up.\n\nOne thing: my copy of Ms. Shah's plan says **workbook page 64** (fractions, lesson 6: comparing fractions), not 42. If the plan on your desk says 42, ask Jyn Ward in Room 118 which page to use. She owns the sub plan. Call 118 on the classroom phone. If you can't reach her, knock on 114.\n\nDid you find the green bin?"
+    }
+  ]
+}

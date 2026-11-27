@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:22.490Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "half the class has chromebooks at 20% and the cart is locked. how do i get them charged"
+    },
+    {
+      "role": "ben",
+      "text": "Chromebooks and that cart aren't in my notes, so I don't know who holds the cart key or where the chargers are. Dial 0 on the classroom phone and ask the office, since Beru handles anything technical that's not working and will know or find out who does.\n\nMs. Shah's plan doesn't mention Chromebooks anywhere. Literacy is journals, math is workbooks, and science uses the kits plus the lever video on the teacher laptop. So you may not need them today."
+    }
+  ]
+}

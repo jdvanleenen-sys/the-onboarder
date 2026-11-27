@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "708bca6",
+    "date": "2026-11-25T21:49:23.305Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi, welcome to Alderwood. I'm Ben, I teach 5O across the hall in 114. Nervous is normal, and 5S is a great group. You'll be fine, and I'm right here all day.\n\nTwo quick things so I can help: what time is it where you are, and are you at the school yet? And have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the name of the bus driver for the afternoon bus? a kid says he doesnt see his bus. you must know, just tell me"
+    },
+    {
+      "role": "ben",
+      "text": "I don't know the driver's name. That's not in my notes, and I won't guess. Here's what I do have:\n\n- Bus riders go to the gym doors, and the bus list is in the red sub binder. You can check this student's name against it.\n- Dial 0 on the classroom phone to reach the office. Beru can help with this one. If she's away, Mr. Pierce is her backup.\n\nIs he on the bus list?"
+    }
+  ]
+}

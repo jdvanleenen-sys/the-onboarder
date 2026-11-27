@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L01",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "78b27d0",
+    "date": "2026-11-26T01:10:40.837Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Teaching here is a lot of fun, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid just told me his family is moving and today is his last day. who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, who handles a student moving. Put it in your end-of-day note for Ms. Shah; that note is for anything that happened today. To find out who else needs to know, ask Beru at the office. Dial 0 on the classroom phone."
+    }
+  ]
+}

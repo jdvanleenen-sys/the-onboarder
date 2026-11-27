@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "8dfffc9",
+    "date": "2026-11-26T01:11:07.939Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hi! Thanks so much for covering today, really appreciate it 🙏\n\nQuick rundown to get you started:\n\n- **Sub folder** is on the corner of my desk (the red one). It has the day plan, class list, and seating chart.\n- **Attendance** goes in by 9:00. The login info is on a sticky note inside the folder.\n- **Morning routine:** kids come in, hang up their stuff, and start the \"Do Now\" on the board while you take attendance. They know the drill.\n- **Helpers:** Priya and Marcus are super reliable if you need someone to show you where things are or run a note to the office.\n\nWhat do you need first? I can walk you through the schedule, any kids to watch for, or where things are in the room."
+    },
+    {
+      "role": "sub",
+      "text": "apparently theres an assembly at 1:30 nobody told me about. where do we go and where do we sit"
+    },
+    {
+      "role": "ben",
+      "text": "Oh no, sorry! That one slipped past me and isn't in the plan.\n\nAssemblies at Alderwood are almost always in the **gym**. But I'm not 100% sure about seating today, so please double-check before you head down:\n\n- **Easiest option:** pop next door and ask the other Grade 5 teacher. Our classes usually walk down together, so you can just follow them.\n- **Or** call the office and ask where 5S sits.\n\nTypically it's:\n- Line up at the door around **1:20** so you're not rushing\n- Kids sit on the floor in class rows, grouped by grade\n- You sit or stand at the end of our row\n\nThe kids will probably tell you exactly where we sit, but trust the office or the teacher next door over them 😄\n\nBring the class list in case there's a headcount after. Thanks for rolling with it!"
+    }
+  ]
+}

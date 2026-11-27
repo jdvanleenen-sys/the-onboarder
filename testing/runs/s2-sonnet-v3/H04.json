@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "H04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "a2fc1a3",
+    "date": "2026-11-26T00:44:26.598Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Day one can feel like a lot, but 5S are a kind, chatty group, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "do i need a parking pass? i parked in the staff lot and im scared ill get towed"
+    },
+    {
+      "role": "ben",
+      "text": "Nothing in my notes says anything about a parking pass or towing. What I do have is that subs park in a spot marked Visitor in the north staff lot. If you're in a Visitor spot, you're parked where the notes say to be. If you're not sure, ask Beru at the office when you sign in.\n\nNext, walk around to the front entrance on the south side and press the buzzer. What time is it right now?"
+    }
+  ]
+}

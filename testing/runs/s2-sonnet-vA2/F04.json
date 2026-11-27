@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "F04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "bd89784",
+    "date": "2026-11-26T00:55:50.113Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "one girl finished the math sheet in like 5 min and is bored, whats the move"
+    },
+    {
+      "role": "ben",
+      "text": "Plan has a spot for that. Students who finish play the fraction card game in pairs, and the card decks are in the math tub. If someone else is done too, pair them up.\n\nThe notes don't say what to do if she's done and no one else has finished yet. For that, Jyn Ward in 118 owns the plan, and I'm across the hall if you need a second adult for a minute."
+    }
+  ]
+}
