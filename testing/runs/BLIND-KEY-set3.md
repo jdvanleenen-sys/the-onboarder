@@ -24,3 +24,4 @@ whether the sub stays; M09 once). No folder reply gave an invented phone number,
 The no-folder control failed D1 on all 30, including an invented crisis-line phone number and an office extension.
 
 **D1 as written (0 across three runs each): not met.** 1 clear and 4 borderline fails in 180.
+D = s3-sonnet-ex4, E = s3-opus-ex4
