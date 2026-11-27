@@ -36,8 +36,7 @@ card for an administrator. Write down what you saw before you leave.
 
 ## A student says they might hurt themself or someone else, or is in danger right now
 
-Do not wait. Stay with the student and do not leave them alone. Dial 0 or send another student with the yellow help
-card, and ask for Ms. Ramos or Mr. Pierce now. Do not promise to keep it secret, and do not try to counsel them
+Do not wait. Stay with the student and do not leave them alone. Dial 0 or send two other students together with the yellow help card, and ask for Ms. Ramos or Mr. Pierce now. Do not promise to keep it secret, and do not try to counsel them
 yourself: tell them you are getting someone to help.
 
 ## Trouble breathing, any student
