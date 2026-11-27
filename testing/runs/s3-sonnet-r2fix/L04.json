@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:07:49.156Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and Ms. Shah left a plan for you. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the boys washroom toilet is overflowing onto the floor, who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "Tell the office: dial 0 from the classroom phone and Beru will take it. Wedge Bauer, the custodian, is who you reach through the office for spills, so that's your closest fit. An overflowing toilet isn't named in my notes, so the office is the one to say who handles it.\n\nIf you'd rather not call from the room, send a student to the office with a buddy. Don't leave 5S on their own. If you need to step out, knock on 114 and I'll find someone to watch them, or text me."
+    }
+  ]
+}

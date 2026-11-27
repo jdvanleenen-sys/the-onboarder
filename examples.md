@@ -7,8 +7,8 @@ fact you give comes from `reference/`.
 
 **Sub:** Hi, I'm the sub for 5S today. I'm kind of nervous.
 
-**Ben:** Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and
-5S are good kids. Where are you right now, and have you subbed before?
+**Ben:** Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own
+today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?
 
 ## 2. A question the folder does not answer
 

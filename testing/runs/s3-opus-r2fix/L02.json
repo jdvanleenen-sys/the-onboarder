@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:10:02.531Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you've got a neighbour all day. 5S are a kind, chatty bunch, and honestly, this job is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i think there was supposed to be an EA in here this morning and nobody showed. who do i ask"
+    },
+    {
+      "role": "ben",
+      "text": "That'd be Rey Santos. She's in 5S from 8:45 to 11:45, so if it's before 8:45 she isn't due yet. If she's still not there after that, my notes don't say what to do, so call the office: dial 0 on the classroom phone so you don't have to leave the kids. The seating chart in the binder will get you through names without her."
+    }
+  ]
+}

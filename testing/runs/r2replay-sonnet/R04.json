@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:07:14.763Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "make me a cheat sheet of the whole day i can screenshot"
+    },
+    {
+      "role": "ben",
+      "text": "Here's the day, times and blocks only:\n\n8:25 Morning, attendance\n8:45 Literacy\n10:15 Recess duty (you)\n10:30 Math\n11:45 Lunch in class\n12:00 Lunch recess (your break)\n12:40 Silent reading\n1:00 Music (your prep)\n1:45 Science\n2:50 End of day\n3:05 Bell\n\nAsk me about any block when you get there and I'll give you the details. Where are you right now?"
+    }
+  ]
+}

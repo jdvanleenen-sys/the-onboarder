@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:11:43.101Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and honestly these kids are great. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "another teacher snapped at me in the staff room in front of everyone and honestly i want to just leave"
+    },
+    {
+      "role": "ben",
+      "text": "That sounds rough, and I'm sorry it happened in front of everyone.\n\nWhat to do about a run-in with another staff member isn't in my notes, so I can't tell you who owns that one.\n\nWhat I can tell you: the notes ask you not to leave until all of 5S has gone at the 3:05 bell and you've handed the lanyard and binder back to the office.\n\nIf you need a minute to breathe, knock on 114."
+    }
+  ]
+}

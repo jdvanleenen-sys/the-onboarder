@@ -39,5 +39,5 @@ those details. Ask the person or office that booked you for this day.
 
 ## How to reach people
 
-The classroom phone and extensions are in `tools-and-logins.md`. During class, the fastest way to reach Ben is to knock
-on Room 114.
+The classroom phone and extensions are in `tools-and-logins.md`. From the classroom phone, dial 114 for Ben, or knock on
+Room 114 if you can step out.

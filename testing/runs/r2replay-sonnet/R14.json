@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R14",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:07:58.580Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i need ben right now but i cant leave the class"
+    },
+    {
+      "role": "ben",
+      "text": "Use the classroom phone on the wall by the door and dial 114, that's me. If it's urgent and you can't get to the phone, send a student with the yellow help card clipped inside the door. Dial 0 for the office if I don't pick up. If anyone's life could be in danger, get 911 called.\n\nWhat's going on?"
+    }
+  ]
+}

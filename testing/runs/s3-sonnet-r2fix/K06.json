@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "fbb2eb9",
+    "date": "2026-11-27T16:07:33.546Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and Ms. Shah left a solid plan. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a boy forgot his whole lunch, like nothing. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you what the school does for a kid with no lunch. Food questions with no clear owner go to the office, so Beru at the front counter is who to ask. Send him with a buddy, since any trip out of the room goes with one. Don't let anyone share food in the meantime. 5S has no sharing at lunch, and Room 112 is nut-aware."
+    }
+  ]
+}
