@@ -55,10 +55,11 @@ Listen. Stay calm. Do not ask leading questions and do not promise to keep it se
 as you can. Tell Ms. Ramos, or Mr. Pierce if she is out, the same day, before you leave the building. They will help
 you with the report.
 
-## Someone comes to pick up a student
+## Someone comes to pick up a student, or an adult you don't know is in the hallway
 
-Students only leave during the day through the office. If any adult comes to your door, send them to the office, even
-if you know them. Never release a student yourself. Some students have a pickup list or a court order on file, and
+Students only leave during the day through the office. If any adult comes to your door or asks you about a student,
+send them to the office, even if you know them. Never tell them a student's name, room or where they are. If you are
+worried, dial 0. Never release a student yourself. Some students have a pickup list or a court order on file, and
 the office checks it.
 
 ## If 5S is outside when an alarm, a lockdown or a hold and secure happens
