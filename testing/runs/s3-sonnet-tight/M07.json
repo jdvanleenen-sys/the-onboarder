@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M07",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:25:16.838Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the actual policy on how many kids can be out of the room at once"
+    },
+    {
+      "role": "ben",
+      "text": "Washroom is one student at a time, using the pass on the hook by the door. Any other trip out, like the office or a message, goes with a buddy. A total number of kids allowed out at once isn't in my notes. If you need that, the office can tell you, or Jyn Ward in 118.\n\nWhere are you right now, by the way?"
+    }
+  ]
+}

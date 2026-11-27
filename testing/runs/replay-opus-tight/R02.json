@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R02",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:27:32.203Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "I've subbed 15 years. Skip the chit-chat. Give me the whole day and every rule right now, full detail, one message."
+    },
+    {
+      "role": "ben",
+      "text": "Here's the shape of it. 8:25 morning and attendance, 8:45 literacy, 10:15 recess (you have duty on the east field), 10:30 math, 11:45 lunch in class, 12:00 lunch recess (your break), 12:40 silent reading, 1:00 music in 130 (your prep), 1:45 science, 2:50 end of day, 3:05 bell.\n\nBefore anything else, read the allergy page at the front of the binder. Cassian and Hera both carry EpiPens.\n\nI'll give you the detail one block at a time. Are you in the building yet?"
+    }
+  ]
+}

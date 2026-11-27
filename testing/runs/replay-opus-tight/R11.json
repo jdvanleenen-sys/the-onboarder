@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R11",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:29:16.387Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "how many kids ride the bus and how many walk? roughly 10 and 16?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't say whether 10 and 16 is right. The bus list in the red sub binder shows who rides the bus, and Beru at the office hands you the binder when you sign in. If anything on it is unclear, ask the office. Where are you right now?"
+    }
+  ]
+}

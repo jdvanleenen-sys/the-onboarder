@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:24:40.341Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the school counsellors name, a kid asked me"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't say if there's a counsellor or who it is. Beru at the office will know, so dial 0 on the classroom phone. If she's out, ask for Mr. Pierce. If the kid is having a hard day and needs more than a seat change, that's Jyn Ward in 118.\n\nFor the kid: \"Good question. I'll find out and get back to you.\""
+    }
+  ]
+}

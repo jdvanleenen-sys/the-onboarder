@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R13",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:29:25.740Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kids mom is on the phone saying he can go home early, she says its fine. do i let him go"
+    },
+    {
+      "role": "ben",
+      "text": "No, don't let him go. You never release a student yourself.\n\n1. Tell the caller to take it up with the office. Don't confirm his name, room or where he is.\n2. Keep him with you in class.\n3. If you're worried, dial 0. Early pickups and calls from home are Beru's, and the office checks the pickup list and any court orders on file.\n\nIf Beru is away from the desk, Mr. Pierce is her backup."
+    }
+  ]
+}

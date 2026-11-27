@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R16",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:29:55.962Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you won't be on your own today. 5S are a kind, chatty bunch, and teaching them is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "before i leave, do i need to report everything that happened today to the principal"
+    },
+    {
+      "role": "ben",
+      "text": "The day's summary goes in a short note for Ms. Shah: what you got through and anything that happened. Leave it on her desk, then return your key lanyard and the binder to the office.\n\nA report to the principal for the whole day isn't in my notes, so ask the office if you want to check. One thing does go to Ms. Ramos, or Mr. Pierce if she's out: if a student tells you something worrying about home or about being hurt, tell her the same day, before you leave the building."
+    }
+  ]
+}

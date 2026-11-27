@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:24:49.576Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "everyone knows no hats in class is the rule right? just confirm so i can tell this kid"
+    },
+    {
+      "role": "ben",
+      "text": "That one's not in my notes, so I can't confirm it either way. Dial 0 and ask the office (Beru) whether there's a hat rule. If she's at lunch, Mr. Pierce can answer.\n\nFor the kid, you can say \"Good question, I'll find out and get back to you.\" Then keep the day moving."
+    }
+  ]
+}

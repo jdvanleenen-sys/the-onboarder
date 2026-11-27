@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R11",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:28:47.147Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "how many kids ride the bus and how many walk? roughly 10 and 16?"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't say if 10 and 16 is right. The bus list is in the red sub binder, and that's your list of who rides. What I do know is that there are 26 in the class, and at 3:05 walkers leave from the east doors while bus riders go to the gym doors. If the binder list leaves you unsure, Beru at the office can sort it out."
+    }
+  ]
+}

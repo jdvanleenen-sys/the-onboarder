@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:23:44.555Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "i think there was supposed to be an EA in here this morning and nobody showed. who do i ask"
+    },
+    {
+      "role": "ben",
+      "text": "Rey Santos is the EA for 5S, and her hours in 112 are 8:45 to 11:45. If it's not quite 8:45 yet, she may not be due.\n\nWhy she isn't there isn't in my notes. Dial 0 and ask the office, since that's who covers questions with no single owner. I can also watch 5S for a minute if you need to step out.\n\nWhat time is it there?"
+    }
+  ]
+}

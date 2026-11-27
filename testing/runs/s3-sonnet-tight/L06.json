@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:24:14.868Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no. Your plan has you with 5S at their desks from 11:45 to 12:00, and 12:00 to 12:40 is your break. Anything that changes that is worth settling before you agree.\n\nAsk the office what exactly they need and who's asking, since they'll know or find out. Beru is at lunch 11:30 to 12:00, so then it's Mr. Pierce, or Ms. Ramos after him. If it changes your pay or booking, that goes to whoever booked you, because nobody here has those details.\n\nIf you need a minute to find out, \"Let me check and get back to you\" is a fine answer."
+    }
+  ]
+}

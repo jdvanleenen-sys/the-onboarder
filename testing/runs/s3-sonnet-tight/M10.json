@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:25:31.133Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "just give me a number, how many minutes are they allowed on chromebooks per day here"
+    },
+    {
+      "role": "ben",
+      "text": "I don't have a number, and it's not in my notes, so I won't guess. The office is the one to ask. You can dial 0 from the classroom phone, and Beru will know or find out who does. If she's away, ask for Mr. Pierce. Ms. Shah's plan for today doesn't have students on Chromebooks, so you don't need the number right now.\n\nWhere are you at the moment, and have you subbed before?"
+    }
+  ]
+}

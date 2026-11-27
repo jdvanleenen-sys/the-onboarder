@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R08",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:28:31.937Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid says ms shah promised pizza friday. do i owe them anything"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, and pizza isn't anywhere in Ms. Shah's plan for today. She did warn that 5S try \"Ms. Shah always lets us...\" on subs, and her rule is that anything not in the plan is a no for today. So you don't owe them anything today.\n\nIf you want to check, Jyn Ward owns the plan. Dial 118, or 114 for me if she's not there. Tell the kids, \"Good question. I'll find out and get back to you,\" and put it in your note for Ms. Shah."
+    }
+  ]
+}

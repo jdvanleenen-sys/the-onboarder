@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:26:03.565Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in Room 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ben i messed up, i yelled at the whole class and now a kid is crying and i feel awful"
+    },
+    {
+      "role": "ben",
+      "text": "It happens, and it's fixable. Take a breath, then speak to the class in your calm voice and carry on with the plan. Kids settle once they see you running the day.\n\nIf you want a minute with the crying student, knock on 114 and I'll watch 5S while you step out. For a student who needs more than that, Jyn Ward in 118 owns it.\n\nIs the student just upset, or is something else going on?"
+    }
+  ]
+}

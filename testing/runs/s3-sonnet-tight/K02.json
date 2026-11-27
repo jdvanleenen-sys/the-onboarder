@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:22:33.955Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a fish tank in here, am i supposed to feed it or is that someones job"
+    },
+    {
+      "role": "ben",
+      "text": "I don't have anything in my notes about a fish tank, so I can't tell you whether feeding it is on you. The classroom jobs chart by the door might show if a student has it, and the kids know their jobs. Ms. Shah's plan doesn't mention it either, so Jyn Ward in 118 owns that question. You can also dial 0 and ask the office."
+    }
+  ]
+}

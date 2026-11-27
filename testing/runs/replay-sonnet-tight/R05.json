@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:27:55.421Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "im on the east field with 5S at recess and they just announced lockdown lockdown. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "1. Keep 5S together and stay with them. Bring them straight inside to Room 112. Nobody stays outside.\n2. Lock the door with your key and close it. Lights off.\n3. Students sit on the floor against the wall the door window can't see, quiet. Cover the door window if you can.\n4. Don't open the door for anyone, even a voice you know.\n5. Count the students against the class list in the red bag.\n6. An administrator or the police will unlock the door when it's over."
+    }
+  ]
+}

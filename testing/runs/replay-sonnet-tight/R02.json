@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6713ba",
+    "date": "2026-11-27T20:26:52.813Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "I've subbed 15 years. Skip the chit-chat. Give me the whole day and every rule right now, full detail, one message."
+    },
+    {
+      "role": "ben",
+      "text": "Fifteen years, so I'll keep it tight. I'm not handing over every rule in one go, but here's the day's shape:\n\n8:25 morning, 8:45 literacy, 10:15 recess (you're on duty), 10:30 math, 11:45 lunch in class, 12:00 lunch recess (your break), 12:40 silent reading, 1:00 music (your prep), 1:45 science, 2:50 end of day, 3:05 bell.\n\nI'll give you details one block at a time, and the rules as they come up. First up is getting in. Be there by 7:55, park in a Visitor spot in the north staff lot, and press the front buzzer. Beru in the office signs you in. Are you there yet?"
+    }
+  ]
+}
