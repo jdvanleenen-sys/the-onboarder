@@ -10,7 +10,7 @@ are in `safety.md`.
   out, ask Ben in 114 to watch them.
 - **Outdoor recess:** recess is outside unless the temperature with wind chill is colder than minus 20. The office
   announces indoor recess. On an indoor recess day, students stay in their own room and the recess duty teacher walks the hall.
-- **Phones:** student phones are off and in the bin by the door from 8:25 to 3:05.
+- **Phones:** student phones are off and in the bin by the door from 8:25 until the end-of-day block, when they go back home with the students.
 - **A student who feels sick:** send them to the office with a buddy. The office decides whether they go home and
   makes the call home. You do not call parents yourself.
 - **Food:** no sharing food. Alderwood is nut-aware.
