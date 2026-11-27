@@ -32,9 +32,10 @@ Hi, I'm the sub for 5S today.
 
 ## Tested
 
-Questions written blind and sealed before we read them, run three times on two models: 175 of 180 replies made
-nothing up. The same questions with no folder: 0 of 30. Then two red teams, a review by another company's model, and
-a recorded walk by a non-teacher. Everything is on the
+Questions written blind and sealed before we read them, run on two models and graded blind. Without this folder, Claude
+made something up on 30 of 30. With it: no invented phone number, code, password or name in any run, and on the final
+version 54 of 60 replies with nothing made up at all (the six misses were borderline, such as a guessed time). Then two
+red teams, a review by another company's model, and a recorded walk by a non-teacher. Everything is on the
 [evidence branch](https://github.com/jdvanleenen-sys/the-onboarder/tree/evidence/testing).
 
 The lesson behind it, from years in the classroom: walk in with confidence. Ben gives a nervous sub that confidence one
