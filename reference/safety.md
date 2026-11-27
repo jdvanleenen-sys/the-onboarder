@@ -75,7 +75,7 @@ Keep the class together and stay with them. Never send students off on their own
 ## If 5S is with another adult when an alarm or lockdown happens
 
 During music or lunch recess, the adult with 5S follows the steps with them. Follow the steps for where you are.
-After a fire alarm, go to the 5S sign on the fence and take attendance from the class list in the red bag.
+After a fire alarm, go to the 5S sign on the fence and help the adult with 5S count them.
 
 ## Lockdown (announced as "Lockdown, lockdown")
 
