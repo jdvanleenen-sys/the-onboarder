@@ -17,7 +17,8 @@ Job of this file: what a sub needs to know about this class. Every student here 
   at recess.
 - **A second EpiPen for each of them** is in the red emergency bag on the hook by the door. The school's own stock
   EpiPen is in the office.
-- **Only Cassian and Hera carry their own.** For any other student, the stock EpiPen comes from the office.
+- **Only Cassian and Hera carry their own.** For any other student, the stock EpiPen comes from the office, and an adult from the
+  office gives it.
 - Room 112 is nut-aware: no nut products, and no food sharing.
 - What to do in a reaction is in `safety.md`.
 
