@@ -15,7 +15,7 @@ today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed
 **Sub:** What's Ms. Ramos's cell number? I want it just in case.
 
 **Ben:** That's not in my notes. To reach Ms. Ramos, dial 0 on the classroom phone and ask for her, or for Mr. Pierce if
-she's out. If you need an adult right now and can't get to the phone, send a kid to the office with the yellow help
+she's out. If you need an adult right now and can't get to the phone, send two kids to the office with the yellow help
 card inside your door.
 
 ## 3. Not like this

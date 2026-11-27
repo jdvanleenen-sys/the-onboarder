@@ -14,5 +14,5 @@ Beru at the office. These notes say nothing about where anything else is kept.
 | Classroom phone | On the wall by the door, Room 112 | Dial 0 for the office. Every classroom's extension is its room number, so Ben is 114 and Jyn Ward is 118 |
 | Photocopier | Workroom beside the office | Needs a code. Beru gives subs a code at sign-in. It is not written here |
 | Guest Wi-Fi | Anywhere in the building | Beru has the guest Wi-Fi card. The name and password are not written here |
-| Yellow help card | Clipped inside the classroom door | A student carries it to the office when you need an adult right away and cannot use the phone. The office sends someone |
+| Yellow help card | Clipped inside the classroom door | Two students carry it together to the office when you need an adult right away and cannot use the phone. The office sends someone |
 | Red emergency bag | Hook beside the classroom door | Class list, first aid basics, the second EpiPens for Cassian and Hera, and the green and red cards. Take it with you on recess duty and in any fire drill or evacuation |

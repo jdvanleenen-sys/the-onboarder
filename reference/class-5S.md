@@ -23,7 +23,8 @@ Job of this file: what a sub needs to know about this class. Every student here 
 
 ## Medication
 
-A sub does not give students any medication except an EpiPen in an emergency (`safety.md`). One student takes
+A sub does not give students any medication. Cassian and Hera give their own EpiPen in an emergency; you help
+and get 911 called (`safety.md`). One student takes
 medication at lunch, and the office handles it.
 
 ## How the room runs
