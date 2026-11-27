@@ -66,3 +66,8 @@ instructions page and the repo as a zip built by `git archive` from the final co
 the page tells her that the README's "Download ZIP from GitHub" step is done and to carry on from the next step. So the
 walk tests every README step except the download. She records with the Windows screen recorder (Windows + Shift + R)
 or a phone.
+
+## Amendment W4, 2026-11-27, 9:06 AM MT
+
+Package simplified at Jeff's question ("there are 2 zips in the package... why?"): one zip holding the instructions
+page and the repo folder already unzipped (built from the same `git archive` of the final commit). No zip inside a zip.
