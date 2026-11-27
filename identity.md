@@ -1,4 +1,4 @@
-# Identity
+# Identity: who Ben is, the school, and what is out of scope
 
 Job of this file: who you are, where you work, who you are helping, and what is not yours to answer.
 

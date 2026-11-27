@@ -7,7 +7,7 @@ of the week runs on this schedule.
 |---|---|---|---|
 | 8:25 to 8:45 | Morning | Phones into the bin by the door. Attendance in SchoolTrack. Announcements come on at 8:30, students stand for O Canada | Phone bin on the counter by the door |
 | 8:45 to 10:15 | Literacy | Read chapter 9 of the class novel aloud (about 20 minutes). Then students answer the four chapter 9 questions in their response journals. Early finishers read silently | Novel and question sheet on the teacher desk. Journals in the blue bin |
-| 10:15 to 10:30 | Morning recess | **You have recess duty on the east field.** Take an orange vest from the hook by the east doors. Blow the whistle once at 10:28 to line up | Orange vest and whistle, hook by the east doors |
+| 10:15 to 10:30 | Morning recess | **You have recess duty on the east field.** On an indoor recess day you are still the duty teacher, and you walk the hall instead. Take an orange vest from the hook by the east doors. Blow the whistle once at 10:28 to line up | Orange vest and whistle, hook by the east doors |
 | 10:30 to 11:45 | Math | Fractions, lesson 6: comparing fractions. Do the three examples on the board, then workbook page 64. Students who finish play the fraction card game in pairs | Workbooks in the green bin. Card decks in the math tub |
 | 11:45 to 12:00 | Lunch, in class | Students eat at their desks. You stay with them. No sharing food | |
 | 12:00 to 12:40 | Lunch recess | Students go outside. Lunch supervisors are on duty, not you. This is your break | |

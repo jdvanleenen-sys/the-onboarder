@@ -5,7 +5,8 @@ Job of this file: what a sub needs to know about this class. Every student here 
 ## The class
 
 - 26 students, Grade 5, Room 112. Names and seats are on the seating chart in the sub binder.
-- Rey Santos, the EA, is in the room from 8:45 to 11:45. She knows every student by name.
+- Rey Santos, the EA, is in the room in the mornings (her hours are in `whos-who.md`). She knows every student by
+  name.
 - They are a kind, chatty group. They will test a new adult in the first ten minutes and settle once they see you
   are running the day.
 
@@ -16,6 +17,7 @@ Job of this file: what a sub needs to know about this class. Every student here 
   at recess.
 - **A second EpiPen for each of them** is in the red emergency bag on the hook by the door. The school's own stock
   EpiPen is in the office.
+- **Only Cassian and Hera carry their own.** For any other student, the stock EpiPen comes from the office.
 - Room 112 is nut-aware: no nut products, and no food sharing.
 - What to do in a reaction is in `safety.md`.
 
@@ -27,7 +29,7 @@ medication at lunch, and the office handles it.
 ## How the room runs
 
 - **Washroom:** one student at a time, with the lanyard pass on the hook by the door.
-- **Phones:** in the bin by the door from 8:25 until 3:05.
+- **Phones:** in the bin by the door (the rule and the times are in `policies.md`).
 - **Classroom jobs** are on the chart by the door. The students know their jobs.
 - **When a student is off task:** a quiet word first. Then move their seat. If that does not work, ask Ben in 114 or
   Jyn Ward in 118 for help. Ms. Shah does not take away recess as a consequence, so please don't.
