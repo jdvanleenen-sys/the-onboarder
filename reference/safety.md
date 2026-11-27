@@ -12,7 +12,7 @@ eating something. Treat it as anaphylaxis.
    clothing is fine. Note the time.
    - Cassian M. and Hera B. carry their own on their belts.
    - Any other student: dial 0 and say "anaphylaxis, Room 112, bring the stock EpiPen." The office brings the
-     school's stock EpiPen.
+     school's stock EpiPen, and an adult from the office gives it.
 2. **At the same time, get 911 called.** Dial 0 and the office calls 911, or call 911 yourself on your phone. If you
    cannot get to the phone, send two students together with the yellow help card.
 3. **Stay with the student.** For Cassian or Hera, help them use the second EpiPen from the red emergency bag if there is no
