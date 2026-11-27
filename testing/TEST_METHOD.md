@@ -58,7 +58,7 @@ One recorded walk by a person who has not seen the folder. Who they are, and how
 walk record before the walk, so it is disclosed, not hidden. The full method is `human-walk/METHOD.md`. Pass:
 afterwards they can say what to do first, where things are, and who to ask. The recording and their words stay
 verbatim, including stumbles and any help given, marked. (Walker changed by Jeff on 2026-11-27; see METHOD.md W1.)
-If she fails, the failure is committed first, then only what failed is fixed.
+If they fail, the failure is committed first, then only what failed is fixed.
 
 ## Amendments
 

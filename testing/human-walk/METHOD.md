@@ -10,7 +10,7 @@ One person who has not seen the folder, the repo or any of the test files. Who t
 Jeff knows them, is written here before the walk: **[filled in by Jeff before the walk]**. If the walker is not a
 stranger to Jeff, that is a disclosed limit, recorded so the reader can weigh it.
 
-## What she is handed
+## What they are handed
 
 1. The public repo link (or the repo's zip, if the walk happens before it is public).
 2. Their own Claude account, with a new, empty project.
