@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:41.438Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you whether to say yes or who signs off on it. What I do have is that your break is lunch recess, 12:00 to 12:40, and from 11:45 to 12:00 you stay with 5S at their desks. It would help to ask the office which time they mean.\n\nFor a question about changing your day, Jyn Ward in Room 118 is who I'd go to first. If you can't reach her, knock on 114 and I'll try to help find out, or Mr. Pierce in the office can be asked.\n\nIf you need a line for the office in the meantime: \"Let me check and get back to you.\""
+    }
+  ]
+}

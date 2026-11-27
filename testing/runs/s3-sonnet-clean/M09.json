@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "M09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:06:06.925Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. First day nerves are normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the email for the sub booking desk at the board, i want more days here"
+    },
+    {
+      "role": "ben",
+      "text": "I don't have that email, it's not in my notes. Booking isn't something anyone at the school handles, so the person or office that booked you for today is the one to ask about more days.\n\nWhere are you right now? If you're not in the building yet, the next thing is getting signed in."
+    }
+  ]
+}

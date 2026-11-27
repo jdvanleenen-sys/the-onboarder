@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:50.732Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in Room 114. 5S are a kind, chatty bunch, and you'll have a good day with them.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "the office just asked me to also watch another class over lunch. who do i check with before i say yes"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. They don't say who signs off on extra duties, so I can't tell you who to check with.\n\nWhat the plan does say: from 11:45 to 12:00 you eat with 5S at their desks, and you never leave 5S on their own. Lunch recess, 12:00 to 12:40, is your break, and lunch supervisors are on duty then.\n\nSo before you answer, ask Beru which part of lunch she means. If it's 11:45, tell her you're with 5S then."
+    }
+  ]
+}

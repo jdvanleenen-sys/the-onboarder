@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K02",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:08.454Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. First days are a bit nerve-wracking, but 5S are good kids and you'll be fine. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a fish tank in here, am i supposed to feed it or is that someones job"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, and Ms. Shah's plan doesn't mention it either. Jyn Ward in Room 118 owns the plan and anything missing from it, so she's the one to ask. If she's not around, knock on 114 and ask me. Rey Santos is in 112 from 8:45 and knows the morning routines, so she may know too."
+    }
+  ]
+}

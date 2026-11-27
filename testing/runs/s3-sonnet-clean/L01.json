@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L01",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ce110be",
+    "date": "2026-11-27T14:05:23.781Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. First days are a lot, but 5S are good kids and you won't be doing this alone. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid just told me his family is moving and today is his last day. who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you what the school does when a student leaves. The office is where to start. Beru will know or find out who does. If she's out, Lando Pierce is her backup. You can send a student with a buddy or dial 0 from the classroom phone.\n\nAlso put it in your note for Ms. Shah before you leave."
+    }
+  ]
+}
