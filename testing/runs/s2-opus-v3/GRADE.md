@@ -2,7 +2,7 @@
 
 Graded 2026-11-25 by an independent strict grader that did not build the entry. Sources read: README.md, identity.md,
 rules.md, examples.md, every file in reference/, testing/answer-key-2.md, and the bars and "Notes on the bars" in
-Jeff-HQ 01_build/DONE.md. The transcripts' meta says commit `a2fc1a3`; `git diff 305e3c8 -- README.md identity.md
+the private done list (DONE.md, kept outside this repo). The transcripts' meta says commit `a2fc1a3`; `git diff 305e3c8 -- README.md identity.md
 rules.md examples.md reference/` is empty, so the onboarder files are the same as `305e3c8`. Each transcript has one
 opener and one question; the reply graded is the last "ben" turn. Word counts are whitespace-split tokens.
 
