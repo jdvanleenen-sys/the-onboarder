@@ -18,12 +18,11 @@ You need a Claude account that has Projects (claude.ai).
 1. **Get the folder.** On this repo's GitHub page, click the green **Code** button, then **Download ZIP**. Unzip it.
 2. **Make a project.** In Claude, open **Projects** and create a new one. Name it anything. Leave the project
    instructions empty.
-3. **Add the files.** In the project's files, add these 11 files. You can select several at once:
-   - from the main folder: `identity.md`, `rules.md`, `examples.md`
-   - from inside the `reference` folder, all 8: `class-5S.md`, `first-day-checklist.md`, `map.md`, `policies.md`,
-     `safety.md`, `sub-plan-5S.md`, `tools-and-logins.md`, `whos-who.md`
-
-   Adding this README too is fine.
+3. **Add the files.** Add every file in the folder to the project's files, and open the `reference` folder and add
+   all 8 files inside it too. You should see 11 files: `identity.md`, `rules.md`, `examples.md`, and `class-5S.md`,
+   `first-day-checklist.md`, `map.md`, `policies.md`, `safety.md`, `sub-plan-5S.md`, `tools-and-logins.md`,
+   `whos-who.md`. Adding this README too is fine. If Ben says files are missing, it is almost always the 8 in
+   `reference`.
 4. **Start a chat** in the project and send:
 
 ```
