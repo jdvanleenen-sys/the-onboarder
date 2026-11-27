@@ -19,7 +19,8 @@ Alderwood School is made up. So are all of these people.
 ## Questions with no single owner
 
 Field trips, school events, staff events, and anything technical that is not working (the laptop, the projector,
-SchoolTrack): ask the office. Beru will know or will find out who does.
+SchoolTrack): ask the office. Beru will know or will find out who does. The same goes for anything else these notes
+don't cover, except pay and booking (below).
 
 ## When the owner is away
 

@@ -1,6 +1,6 @@
 # First-day checklist: before the bell
 
-Job of this file: what to do from the parking lot to the 8:25 bell, in order. The rest of the day is in
+Job of this file: what to do from the parking lot to the 8:25 bell, in order, and the first words to the class. The rest of the day is in
 `sub-plan-5S.md`.
 
 1. **By 7:55, arrive.** Park in a Visitor spot in the north staff lot. Walk around to the front entrance and press
@@ -14,7 +14,7 @@ Job of this file: what to do from the parking lot to the 8:25 bell, in order. Th
    the red emergency bag on the hook beside the door.
 7. **Read the allergy page** at the front of the binder. The short version is in `class-5S.md`.
 8. **Knock on Room 114 and say hi to Ben.** He is across the hall all day.
-9. **Know your four people** (details in `whos-who.md`): the office (Beru) for anything not in these notes, Jyn Ward
+9. **Know your four people** (details in `whos-who.md`): the office (Beru) for anything else these notes don't cover, Jyn Ward
    for the plan, Ben for a quick question or a second adult, and Ms. Ramos for safety.
 10. **8:20, go to the east doors.** 5S lines up outside them. At the 8:25 bell, bring them in to 112.
 
