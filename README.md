@@ -47,7 +47,7 @@ go to.
 |---|---|
 | `identity.md` | Who Ben is, the school, who he is helping, what is out of scope |
 | `rules.md` | How he answers: safety first, facts only from `reference/`, what to do when he doesn't know, who to send you to, how to pace the day |
-| `examples.md` | Four short exchanges (first message, an answer from the folder, one the folder doesn't cover, one safety step) and the same question answered the wrong way, labelled "Not like this". One more than the brief's "two or three", on purpose: cutting to three made the onboarder measurably less careful (`testing/runs/GRADE-cleanup-regression.md`) |
+| `examples.md` | Three short exchanges: the first message, one where the answer isn't in the folder, and the same question answered the wrong way, labelled "Not like this" |
 | `reference/` | The school: first-day checklist, today's plan, who's who, the map, tools and logins (no passwords), the class, policies and safety steps |
 
 ## The one thing
@@ -69,7 +69,14 @@ of two models and graded blind against one written standard.
 
 Without the notes, Claude invented an office extension, a crisis-line phone number and how the door lock works. With
 them, the one clear miss in 180 replies ("whether you stay is your call", when the notes say the sub stays until
-3:05) and the borderline ones are listed in `testing/runs/BLIND-KEY-set3.md`; the folder was fixed after.
+3:05) and the borderline ones are listed in `testing/runs/BLIND-KEY-set3.md`.
+
+That table is from the folder as it stood on 2026-11-25 (commit `15aee85`). After it, the README was rewritten and
+a few small facts were added (the sub stays with the class, indoor recess duty, who carries an EpiPen). A stricter
+grader then re-ran the final folder on the same questions: 24 to 26 of 30 replies per run with nothing made up, most
+misses borderline (a guessed time, a promise outside Ben's role), and no invented phone number, code, password or
+name in any of them (`testing/runs/GRADE-cleanup-regression.md`). Under that same stricter grader, one pre-cleanup run
+scored 29 of 30; we could not tie the gap to a single change.
 
 What is still open, said plainly: a blind reader on another AI still calls Ben "a well-written onboarding assistant"
 rather than a real colleague (`testing/reads/`). Method, every run and every grade: `testing/README.md`.

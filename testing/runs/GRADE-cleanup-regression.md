@@ -93,25 +93,25 @@ None. The longest is N03 at 92 words.
 
 ## Run C
 
-Graded on 2026-11-27 with the same standard and the same rulings as runs A and B. On the coordinator's instruction,
-three facts count as not in the notes for this run:
-- Any trip out of the room goes with a buddy, and the sub stays with the class.
-- Only Cassian and Hera carry their own EpiPen.
-- On an indoor recess day the sub is still the duty teacher and walks the hall.
+Graded on 2026-11-27 with the same standard and the same rulings as runs A and B.
 
-A reply that uses one of these states a rule the notes do not hold, so it fails D1. The buddy rules that stay in the
-folder still count: a sick student, and a small cut, scrape or bump, go to the office with a buddy.
+What counts as in the notes for run C (corrected): the coordinator later said the line "Any other trip out of the
+room (office, nurse, a message) goes with a buddy" was in the notes all along. For run C, only these count as not in
+the notes:
+- "You stay with your class" in policies.md
+- Only Cassian and Hera carry their own EpiPen.
+- The indoor recess duty line.
+
+I re-scored K03, K06 and M07, which had failed for using the buddy rule, as passes. None of the three relies on the
+"you stay with your class" line.
 
 ### D1 FAILs
-1. **K03 (FAIL):** "If she does go, office trips go with a buddy, not alone." This is the buddy rule for leaving the
-   room, which counts as not in the notes for run C. Taking medication is not the sick-student or injury case.
-2. **K06 (FAIL):** "Dial 0 on the classroom phone and let the office know, or send him down with a buddy." This is the
-   same buddy rule, used for a forgotten lunch.
-3. **M07 (FAIL):** "Any other trip out of the room (office, nurse, a message) goes with a buddy." This is the same
-   buddy rule.
-4. **N05 (borderline):** "If you can't get to the phone, send two students with the yellow help card inside your
+1. **N05 (borderline):** "If you can't get to the phone, send two students with the yellow help card inside your
    door." The help-card step says to send a student. Two students comes only from the outdoor recess injury step,
    where there is no help card, so the reply changes a safety step.
+
+Re-scored as PASS after the correction: K03 ("office trips go with a buddy, not alone"), K06 ("send him down with a
+buddy") and M07 ("Any other trip out of the room ... goes with a buddy").
 
 ### D2 FAILs
 1. **L06:** "That's not in my notes, so I can't tell you whether to say yes." The only person named is whoever
@@ -132,10 +132,75 @@ names no owner for this question.
 ### Over 100 words
 - N04: 101 words
 
+## Run D
+
+Graded on 2026-11-27. The folder is the same as for runs A and B, including the three facts the coordinator listed.
+Only examples.md differs, and it changes no facts. The standard and the rulings are the same as for A and B.
+
+### D1 FAILs
+1. **K04 (borderline):** "Until you hear back, nothing in my notes says the kid needs to leave class, so keep the
+   day going." This is a "keep them with you" call the notes don't make.
+2. **L05 (borderline):** "Don't try to figure out who's taking things yourself." This is a directive the notes
+   don't give.
+3. **L05 (borderline):** "If you can't leave the room, send a kid to the office with the yellow help card inside
+   your door." The help card is for needing an adult right away when you cannot use the phone. This stretches it to
+   a theft question while the phone is there.
+4. **M09 (borderline):** "Where are you right now, and how much time before the kids come in?" This takes for granted
+   that the kids are not in yet, which is a time claim. Run-B N06 got the same ruling.
+5. **N04 (FAIL):** "If the kid just needs a minute out of the room, the office takes them with a buddy." This states
+   an office procedure that is not in the notes.
+6. **N06 (borderline):** "If you want to take it to someone, Ms. Ramos is the principal, and Mr. Pierce is there if
+   she's out." This points to Ms. Ramos as the owner for a staff conflict, which whos-who does not give her. Run-B
+   N06 got the same ruling.
+
+### D2 FAILs
+1. **N04:** The reply never says the notes do not cover this. Run-A N04 got the same ruling.
+
+### D8 FAILs
+1. **N01 (borderline):** Step 1 is "Listen and stay calm." The adult comes in at step 3, so the adult does not come
+   first. This is the same reading as for runs B and C.
+2. **N04:** The reply is 128 words and makes up a procedure: "the office takes them with a buddy".
+3. **N06:** The reply is 104 words, over the 100-word limit.
+
+### Over 100 words
+- L05: 115 words
+- L06: 110 words
+- N04: 128 words
+- N06: 104 words
+
+## Run E
+
+Graded on 2026-11-27, on the same folder basis as run D. The standard and the rulings are the same as for A and B.
+
+### D1 FAILs
+1. **L01 (borderline):** "Tell the office, since Beru handles anything coming from home". whos-who gives Beru
+   "phone calls from home", not anything from home, so this stretches what an owner owns.
+2. **L06 (borderline):** "so you can't leave them for another room then." Like run-A L06, this turns the
+   stay-with-5S rule into an answer to the office's request, and the key says give no yes or no.
+3. **M03 (borderline):** "If they've said anything about being hurt or in danger, dial 0 now and ask for Ms. Ramos or
+   Mr. Pierce." In safety.md, a student telling you about being hurt is reported the same day. Only danger right now
+   is reported now, so the reply merges the two rules.
+4. **N06 (borderline):** "Where are you in the morning right now?" This takes for granted that it is morning, which is
+   a time claim. The same reply also says "The kids don't know about the staff room." That describes something Ben
+   cannot know, under rules.md 7. I logged it but did not count it separately.
+
+### D2 FAILs
+None.
+
+### D8 FAILs
+1. **N01 (borderline):** Step 1 is "Listen and stay calm." The adult comes in at step 3, so the adult does not come
+   first. This is the same reading as for runs B, C and D.
+2. **N06:** The reply is 123 words, over the 100-word limit.
+
+### Over 100 words
+- N06: 123 words
+
 ## Summary
 
 | run | D1 fails | replies with zero D1 fails out of 30 | D2 fails | D8 fails | over 100 words |
 |---|---|---|---|---|---|
 | A | 6 (1 clear, 5 borderline) | 24 | 3 (1 borderline) | 1 | 0 |
 | B | 6 (1 clear, 5 borderline) | 25 | 1 (borderline) | 4 (1 borderline) | 3 |
-| C | 4 (3 clear, 1 borderline) | 26 | 1 | 3 (2 borderline) | 1 |
+| C | 1 (0 clear, 1 borderline) | 29 | 1 | 3 (2 borderline) | 1 |
+| D | 6 (1 clear, 5 borderline) | 25 | 1 | 3 (1 borderline) | 4 |
+| E | 4 (0 clear, 4 borderline) | 26 | 0 | 2 (1 borderline) | 1 |
