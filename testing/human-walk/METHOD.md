@@ -51,3 +51,10 @@ version stays in git.
 
 Jeff changed who will run the walk (his words: "I have to make a change to who is going to run through this").
 The walker's name and relationship are left blank above until Jeff gives them. Nothing else in this method changed.
+
+## Amendment W2, 2026-11-27, morning
+
+Jeff: the walker is not a teacher (his words: "i am using a non teacher so this test is even better"). The walker
+follows a one-page guide (published privately to Jeff as a Claude artifact) that carries this method's task wording
+word for word, the recording step, the two-minute help rule, and the three end questions. The questions stay hidden on
+the page until the walker ticks that the Claude chat is closed or hidden, so they are answered from memory.
