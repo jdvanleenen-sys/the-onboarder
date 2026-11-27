@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R15",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:54.183Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid has a nosebleed"
+    },
+    {
+      "role": "ben",
+      "text": "Send them to the office with a buddy. A nosebleed is treated like a small cut, and first aid is at the office.\n\nIf it turns out to be more than that, dial 0 or send the yellow help card inside your door."
+    }
+  ]
+}

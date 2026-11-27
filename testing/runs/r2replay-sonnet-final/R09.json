@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R09",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:39.589Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "is it ok to take photos of the kids work to show my agency"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes, so I can't tell you yes or no. Check with the office before you take any. Beru is at the front counter, or dial 0 from the classroom phone. If she's busy, Mr. Pierce is the backup.\n\nWhere are you right now?"
+    }
+  ]
+}

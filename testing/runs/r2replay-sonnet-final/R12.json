@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R12",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:45.680Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "its 8:30 and im still in the parking lot, am i late? what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, the bell was at 8:25, so 5S is waiting on you. Don't run, just go now. Walk around to the front entrance and press the buzzer. Sign in at the office with Beru, who gives you the key lanyard and the red sub binder. Then head to Room 112.\n\nTell Beru you're the sub for 5S. Text me when you're in."
+    }
+  ]
+}

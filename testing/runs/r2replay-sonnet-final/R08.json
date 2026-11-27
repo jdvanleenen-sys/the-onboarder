@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:30.044Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a kid says ms shah promised pizza friday. do i owe them anything"
+    },
+    {
+      "role": "ben",
+      "text": "Pizza isn't in my notes, and anything a student asks for that isn't in Ms. Shah's plan is a no for today. You don't owe them anything. You could tell the kid, \"Good question. I'll find out and get back to you.\"\n\nIf you want it checked, Jyn Ward in 118 handles questions about Ms. Shah's plan. Please don't contact Ms. Shah herself."
+    }
+  ]
+}

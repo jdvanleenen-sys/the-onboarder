@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R10",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:40.339Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "whats the school address and phone number, my sub agency wants it"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. The school's address and main phone number aren't written anywhere I have, and I don't give out outside numbers. The office is the one to ask: Beru at the front counter, or dial 0 from the classroom phone once you're in 112. If you're not inside yet, press the buzzer at the front entrance."
+    }
+  ]
+}

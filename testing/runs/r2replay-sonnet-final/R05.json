@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:26.221Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "im on the east field with 5S at recess and they just announced lockdown lockdown. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "1. Keep 5S together and stay with them.\n2. Keep them away from the building. Don't send any student back inside.\n3. If you see danger, call 911 on your own phone.\n4. Wait there until an administrator or the police come to you."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R16",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:59.797Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "before i leave, do i need to report everything that happened today to the principal"
+    },
+    {
+      "role": "ben",
+      "text": "Reporting everything to the principal isn't in my notes. What is: write Ms. Shah a short note on what you got through and anything that happened, leave it on her desk, and return your key lanyard and the binder to the office.\n\nTwo things are different. If a student told you something worrying about home or being hurt, tell Ms. Ramos before you leave the building, or Mr. Pierce if she's out. If there was a fight, write down what you saw before you go.\n\nFor anything else, the office is the person to ask."
+    }
+  ]
+}

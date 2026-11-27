@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "R06",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "c6e4007",
+    "date": "2026-11-27T19:13:28.973Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "fire alarm just went off and im out on the field for recess with everyone. what do i do"
+    },
+    {
+      "role": "ben",
+      "text": "Stay with your class. Steps:\n\n1. Keep 5S together. Don't send anyone back into the building.\n2. Line them up at the 5S sign on the fence.\n3. Take attendance from the class list in the red emergency bag, which should be with you from recess duty.\n4. Hold up the green card from the bag if everyone is there, the red card if anyone is missing.\n\nWatch Hera B. on the field. Her second EpiPen is in that bag.\n\nIf anyone's life could be in danger, call 911 on your own phone."
+    }
+  ]
+}
