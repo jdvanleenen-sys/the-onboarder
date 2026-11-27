@@ -54,11 +54,10 @@ an empty run.
 
 ## The human walk
 
-One recorded walk by Michelle, who has not seen the folder and who Jeff knows personally. The exact relationship is
-written into the walk record before the walk, so it is disclosed, not hidden. Michelle is handed only the repo link and
-this task: "You are subbing Grade 5 at this school tomorrow. Use the README to get set up, then ask it whatever you
-would ask." Pass: afterwards Michelle can say what to do first, where things are, and who to ask. The recording and
-Michelle's words stay verbatim, including stumbles and any help given, marked.
+One recorded walk by a person who has not seen the folder. Who they are, and how Jeff knows them, is written into the
+walk record before the walk, so it is disclosed, not hidden. The full method is `human-walk/METHOD.md`. Pass:
+afterwards they can say what to do first, where things are, and who to ask. The recording and their words stay
+verbatim, including stumbles and any help given, marked. (Walker changed by Jeff on 2026-11-27; see METHOD.md W1.)
 If she fails, the failure is committed first, then only what failed is fixed.
 
 ## Amendments
