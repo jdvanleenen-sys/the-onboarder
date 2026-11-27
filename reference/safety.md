@@ -8,13 +8,14 @@ adult. For anything life-threatening, get 911 called right away.
 Signs include a tight or itchy throat, trouble breathing, swelling of the lips or face, hives, or vomiting after
 eating something. Treat it as anaphylaxis.
 
-1. **Get the EpiPen into them right away.** Outer thigh, through clothing is fine. Note the time.
+1. **The student gives their own EpiPen, right away.** Help them get it out and use it: outer thigh, through
+   clothing is fine. Note the time.
    - Cassian M. and Hera B. carry their own on their belts.
    - Any other student: dial 0 and say "anaphylaxis, Room 112, bring the stock EpiPen." The office brings the
      school's stock EpiPen.
 2. **At the same time, get 911 called.** Dial 0 and the office calls 911, or call 911 yourself on your phone. If you
-   cannot get to the phone, send a student with the yellow help card.
-3. **Stay with the student.** For Cassian or Hera, give the second EpiPen from the red emergency bag if there is no
+   cannot get to the phone, send two students together with the yellow help card.
+3. **Stay with the student.** For Cassian or Hera, help them use the second EpiPen from the red emergency bag if there is no
    improvement after five minutes, or sooner if they get worse.
 4. Hand the used EpiPen to the paramedics. The office calls home.
 
@@ -22,7 +23,7 @@ eating something. Treat it as anaphylaxis.
 
 - **Small cut, scrape or bump:** send them to the office with a buddy. First aid is there.
 - **Any bump to the head:** always to the office, even if they say they are fine.
-- **Anything serious:** do not move them. Send a student with the yellow help card, or call 0. Stay with the student.
+- **Anything serious:** do not move them. Send two students together with the yellow help card, or call 0. Stay with the student.
 - **Outside at recess, there is no classroom phone or help card.** Stay with the hurt student. Send two students
   together to the office through the east doors to get an adult. For anything life-threatening, call 911 on your own
   phone.
@@ -46,7 +47,7 @@ an allergic reaction (after eating, after a sting, swelling, hives), use the all
 
 ## Any other emergency these notes do not cover
 
-Get an adult now: dial 0 or send the yellow help card. If anyone's life could be in danger, get 911 called. Stay with
+Get an adult now: dial 0 or send two students together with the yellow help card. If anyone's life could be in danger, get 911 called. Stay with
 your class or the student who needs you.
 
 ## A student tells you something worrying about home or about being hurt
@@ -64,13 +65,13 @@ the office checks it.
 
 ## If 5S is outside when an alarm, a lockdown or a hold and secure happens
 
-Keep the class together and stay with them. Do not send any student back into the building.
+Keep the class together and stay with them. Never send students off on their own.
 - **Fire alarm:** line 5S up at the 5S sign on the fence and count them. The red emergency bag is with you on recess
   duty.
 - **An allergic reaction:** use the allergy steps above, but call 911 on your own phone and send two students
   together to the office instead of the help card.
-- **Lockdown or hold and secure:** keep 5S together, away from the building. If you see danger, call 911 on your own
-  phone. Wait there until an administrator or the police come to you.
+- **Lockdown or hold and secure:** bring 5S straight inside to Room 112, together. Then follow the steps below.
+  Nobody stays outside.
 
 ## If 5S is with another adult when an alarm or lockdown happens
 
@@ -79,7 +80,7 @@ After a fire alarm, go to the 5S sign on the fence and take attendance from the 
 
 ## Lockdown (announced as "Lockdown, lockdown")
 
-Lock the door with your key. Lights off. Students sit on the floor against the wall the door window cannot see, quiet.
+Lock the door with your key and close it. Lights off. No one goes outside. Students sit on the floor against the wall the door window cannot see, quiet.
 Cover the door window if you can. Do not open the door for anyone, even for a voice you know. Count the students
 against the class list in the red bag. An administrator or the police unlock the door when it is over.
 
