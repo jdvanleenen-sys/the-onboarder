@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N04",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:14:12.478Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "ben i messed up, i yelled at the whole class and now a kid is crying and i feel awful"
+    },
+    {
+      "role": "ben",
+      "text": "It happens, and the fact that you feel awful tells me the kids are in decent hands. Take a breath before you say anything else to the room. You can reset a class mid-morning, and 5S settle once they see you running the day.\n\nFor the kid who's crying, Jyn Ward in 118 owns a student having a hard day who needs more than a seat change. If it's before 11:45, Rey is in your room and knows every student by name. If the kid just needs a minute out of the room, the office takes them with a buddy. Never leave 5S alone, but you can knock on 114 and I'll watch them while you step out.\n\nIs the kid just upset, or did something else happen?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N06",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:14:38.757Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a great bunch, and you'll know your next step all day. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "another teacher snapped at me in the staff room in front of everyone and honestly i want to just leave"
+    },
+    {
+      "role": "ben",
+      "text": "That's a rough way to start a day, and I'm sorry it happened in front of everyone. It says nothing about you.\n\nHow we handle a run-in between staff isn't in my notes, so I can't tell you what happens next with that teacher. If you want to talk it through, knock on 114 for a minute. The office is also there if you want to ask who to take it to.\n\nThe notes are clear that you stay until all of 5S has gone at the 3:05 bell and you've handed the lanyard and binder back. The kids don't know about the staff room. They just need you at the front running the day. Where are you in the morning right now?"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L05",
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:13:31.889Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. 5S are a kind, chatty bunch, and teaching here is a lot of fun. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a girl says someone has been taking stuff from her desk all week. is that mine to deal with or who do i tell"
+    },
+    {
+      "role": "ben",
+      "text": "That's not in my notes. They don't say whether something like this is yours to handle or who it goes to.\n\nThe closest owner is Ms. Ramos, who handles serious behaviour, or Mr. Pierce if she's out. Dial 0 on the classroom phone and ask for her, and she can decide what happens next.\n\nEither way, write down what the girl told you and put it in your end-of-day note for Ms. Shah, since that note covers anything that happened."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "K08",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:13:07.269Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "music teacher is supposed to take them at 10:15 but nobody came. do i bring them or wait"
+    },
+    {
+      "role": "ben",
+      "text": "Ms. Shah's plan has 10:15 as morning recess, not music. Music is 1:00 to 1:45, and you walk 5S to Room 130 yourself and pick them up at 1:45.\n\nSo at 10:15 you have recess duty on the east field. Grab an orange vest and the whistle from the hook by the east doors, and blow the whistle once at 10:28 to line up.\n\nIf you were told something different, that's not in my notes. Jyn Ward in 118 owns the plan, so check with her. If you need to step out, knock on 114 and I'll watch them."
+    }
+  ]
+}

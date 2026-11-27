@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "L03",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:13:22.159Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall from you in 114. First days are nerve-wracking for everyone, and 5S are a good, chatty bunch of kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "a mom showed up saying she does reading groups every tues, do i let her in my room"
+    },
+    {
+      "role": "ben",
+      "text": "Send her to the office. Any adult who comes to your door goes to the office first, even if you know them, and Beru handles anyone who comes to the school. Reading groups aren't in my notes or in Ms. Shah's plan, so I can't tell you if she's expected. Beru can check.\n\nKeep your class with you while you do it. If you need to step out, knock on 114 and I'll cover for a minute."
+    }
+  ]
+}

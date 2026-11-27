@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "id": "N05",
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "ebee5cf",
+    "date": "2026-11-27T14:14:11.225Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114. Nervous on day one is normal, and 5S are good kids. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "theres a man in the hallway with no visitor badge asking which room a kid is in"
+    },
+    {
+      "role": "ben",
+      "text": "1. Send him to the office, even if he seems friendly. Beru handles any adult who comes to the school.\n2. Never release a student yourself. Students only leave through the office.\n3. If something feels off, dial 0 on the classroom phone and ask for Ms. Ramos, or Mr. Pierce if she's out. If you can't reach the phone, send a student with the yellow help card inside your door.\n\nThat's from the safety notes. Stay with your class."
+    }
+  ]
+}
