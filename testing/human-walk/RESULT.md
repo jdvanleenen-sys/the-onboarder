@@ -42,3 +42,34 @@ The package was rebuilt from `main` at `f90ce2c` at about 10:25 AM MT. Jeff's me
 
 - What she asked and what Ben answered: in the part of the recording that did not arrive.
 - Whether she got the README set up with no help: same.
+
+## Update, 12:45 PM MT: the full recording and the chat
+
+Jeff found the full recording (10 min 36 s, with audio) and the walker's whole chat. The recording is not published:
+the walker's own Claude account shows her other work in its sidebar. What follows was read from frames of the
+recording by eye, and from the chat text.
+
+**Which version:** the earlier package, built at 8:17 AM from `462d59f`, with `testing/` inside it.
+
+**Setting up from the README (the brief's fourth question):**
+1. First try: she added 3 files and not the 8 inside `reference/`. Ben's first reply said so: "this project only has
+   3 of the 11 files the README asks for ... The 8 files from the `reference` folder are missing."
+2. Second try: she added everything, `testing/` included. Ben listed the testing files and told her to remove them,
+   because "Ben could pull answers from them rather than only from the school's notes".
+3. Third try: clean, with a new chat. Ben: "Welcome to Alderwood, I'm Ben, in Room 114 right across the hall from you
+   in 112 ... Where are you right now, or what time is it? And have you subbed before?"
+No person helped her. **The README's file step failed twice before it worked**, rescued by Ben each time. Ruled a
+README failure.
+
+**The day:** she walked the whole day, block by block, telling Ben the time at each step. Every block in her chat
+matches `reference/`. She caught one unclear line herself ("You originally said 7:55. Now you're saying 8:05. Which is
+it?") and Ben answered correctly (7:55 arrive, 8:05 in the room). Ben told her the EpiPens were on Cassian's and
+Hera's belts with a second in the red bag; she remembered the bag. She never asked anything the notes don't cover, so
+Ben never showed her who owns what, and she left thinking "Ben" is who to ask.
+
+## What gets fixed, and only this
+
+1. README step 3: add every file in the folder, including the 8 inside `reference/`, and check that the project lists
+   11 files. (Main now holds only the onboarder, so "every file" is safe.)
+2. The checklist gets a "your people" step, so who-owns-what reaches the sub on the morning even if they never ask a
+   question the notes don't cover.
