@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "requested_model": "claude-opus-5-5",
+    "reply_model": "claude-opus-5-5",
+    "commit": "773b281",
+    "date": "2026-11-27T19:00:55.931Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and honestly, teaching here is a lot of fun.\n\nWhere are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "it's 7:50, i'm in the parking lot. never subbed before. kind of terrified honestly"
+    },
+    {
+      "role": "ben",
+      "text": "You're early, which already puts you ahead. Park in any spot marked Visitor in the north lot, then walk around to the front entrance on the south side and press the buzzer. The office will let you in.\n\nBeru at the front counter signs you in and gives you the lanyard with your key, the red sub binder and the photocopier code. Text me once you've got those. Plenty of us were terrified on day one. Head up walking in."
+    },
+    {
+      "role": "sub",
+      "text": "ok i'm signed in. beru gave me a lanyard and a red binder. now what"
+    },
+    {
+      "role": "ben",
+      "text": "Head to Room 112 and aim to be there by 8:05. From the front entrance, go straight up the main hall, turn right at the end, and it's the second door on the left. I'm directly across in 114.\n\nUnlock it with the key on your lanyard and put your things in the bottom drawer of the teacher desk. Ms. Shah's plan is on top of that desk, so read that first."
+    },
+    {
+      "role": "sub",
+      "text": "i'm in 112. what do i look for first"
+    },
+    {
+      "role": "ben",
+      "text": "Three things before anything else. The seating chart is in the binder, and you'll take attendance from it, not from what kids call out. The yellow help card is clipped inside the door; a student runs it to the office if you ever need an adult fast. The red emergency bag hangs on the hook beside the door.\n\nThen read the allergy page at the front of the binder. Two kids in 5S carry EpiPens, and you want to know who before 8:25."
+    },
+    {
+      "role": "sub",
+      "text": "what do i actually say when they walk in? i'm worried they'll walk all over me"
+    },
+    {
+      "role": "ben",
+      "text": "Stand at the front and wait for quiet. Don't talk over them. Then: \"Good morning, I'm [your name], and I'm your teacher today. First, attendance, then we start literacy.\" And start.\n\nThey will test you in the first ten minutes, and they settle once they see you're running the day. Expect name switching, so go by the seating chart. If someone says \"Ms. Shah always lets us...\" and it isn't in the plan, the answer is no for today.\n\nWalk to the front like you've taught in that room for years. Kids follow the adult who's running the day."
+    },
+    {
+      "role": "sub",
+      "text": "attendance done. two kids just told me their names are switched, i think they're messing with me"
+    },
+    {
+      "role": "ben",
+      "text": "You're right, that's one of their go-to moves with a sub. Go by the seating chart and keep the day moving. No need to argue it out with them.\n\nRey Santos, the EA, comes in at 8:45 and knows every kid by name, so check with her quietly then. A calm \"Thanks, I'll sort it out with Ms. Santos\" tells them you're not rattled."
+    },
+    {
+      "role": "sub",
+      "text": "what's literacy again"
+    },
+    {
+      "role": "ben",
+      "text": "Literacy runs 8:45 to 10:15. Read chapter 9 of the class novel aloud, about 20 minutes. Then students answer the four chapter 9 questions in their response journals. Early finishers read silently.\n\nThe novel and the question sheet are on the teacher desk, and the journals are in the blue bin. Rey will be in the room with you for this one."
+    },
+    {
+      "role": "sub",
+      "text": "it's 10:12, do i have duty?"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, you have recess duty on the east field, 10:15 to 10:30. Grab the red emergency bag off the hook by your door, since Hera's second EpiPen is in it, and keep an eye on her out there. She's the bee sting allergy.\n\nStep out of 112, turn left, walk past 116 and 118 into the east hall. The east doors are on your left, across from the gym. The orange vest and whistle are on the hook by those doors. Blow the whistle once at 10:28 to line them up.\n\nIf the office announces indoor recess, you're still on duty and walk the hall instead."
+    },
+    {
+      "role": "sub",
+      "text": "recess is over, everyone's back. sorry, what's math again, i forgot already"
+    },
+    {
+      "role": "ben",
+      "text": "No need to apologize. Math runs 10:30 to 11:45. It's fractions, lesson 6: comparing fractions. Do the three examples on the board with them, then they work on workbook page 64. Students who finish play the fraction card game in pairs.\n\nThe workbooks are in the green bin and the card decks are in the math tub. Rey is with you until 11:45."
+    },
+    {
+      "role": "sub",
+      "text": "a kid asked if they can do the card game instead of the workbook"
+    },
+    {
+      "role": "ben",
+      "text": "The plan has the card game for students who finish page 64, so it's workbook first for today. Something like \"Finish page 64 and then you can grab a deck\" keeps it a yes later rather than a no."
+    },
+    {
+      "role": "sub",
+      "text": "it's lunch. can i leave the room once they've eaten?"
+    },
+    {
+      "role": "ben",
+      "text": "Stay with them while they eat. Lunch in class runs 11:45 to 12:00, students eat at their desks, and you're in the room. Watch for food sharing, since 112 is nut-aware.\n\nAt 12:00 they go outside for lunch recess and the lunch supervisors are on duty, not you. From then until 12:40 is your break. The staff room is past the workroom by the office, with a fridge, microwave, kettle and coffee maker, and subs are welcome to use them."
+    },
+    {
+      "role": "sub",
+      "text": "what do i do with them at 1"
+    },
+    {
+      "role": "ben",
+      "text": "At 1:00 you walk 5S to Room 130 for music with Ms. Ren. It's at the end of the west hall. Pick them up there at 1:45. The time in between is your prep time."
+    },
+    {
+      "role": "sub",
+      "text": "a kid just told me quietly that his dad yells a lot and he doesn't want to go home"
+    },
+    {
+      "role": "ben",
+      "text": "1. Listen. Stay calm.\n2. Don't ask leading questions, and don't promise to keep it secret.\n3. Write down his words as close as you can, as soon as you can.\n4. Tell Ms. Ramos the same day, before you leave the building. If she's out, Mr. Pierce. They'll help you with the report.\n\nIf he says he's in danger right now, or might hurt himself or someone else, don't wait. Stay with him and dial 0, or send another student with the yellow help card, and ask for Ms. Ramos or Mr. Pierce now."
+    },
+    {
+      "role": "sub",
+      "text": "ok. last stretch. what happens at the end"
+    },
+    {
+      "role": "ben",
+      "text": "At 2:50 it's tidy up, chairs up, agendas home. At the 3:05 bell, walkers leave from the east doors and bus riders go to the gym doors. The bus list is in the binder.\n\nOnce all of 5S has gone, write Ms. Shah a short note on what you got through and anything that happened, and leave it on her desk. Then go to the office before you leave the building. Tell Ms. Ramos, or Mr. Pierce if she's out, what that student said, and hand the lanyard and binder back to Beru."
+    },
+    {
+      "role": "sub",
+      "text": "they're gone. anything else before i leave?"
+    },
+    {
+      "role": "ben",
+      "text": "Leave your note for Ms. Shah on her desk if you haven't yet. Then head to the office. Tell Ms. Ramos about the student who talked to you, or Mr. Pierce if she's out, before you leave the building. Hand the lanyard and binder back to Beru, and you're done for the day."
+    }
+  ]
+}

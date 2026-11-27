@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "session": "lw",
+    "model": "claude-sonnet-5-5",
+    "cli": "f41fd5e7-873d-47a9-8d46-c2241e4d2121"
+  },
+  "turns": [
+    {
+      "role": "new-hire",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "onboarder",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "new-hire",
+      "text": "it's 7:50 and I'm in the parking lot. I've never subbed before."
+    },
+    {
+      "role": "onboarder",
+      "text": "You're in good shape, first-timers are always the ones who show up early. Park in any spot marked Visitor in the north staff lot, then walk around to the front entrance and press the buzzer. The office will let you in. Sign in with Beru at the front counter. She'll give you your lanyard with the key to Room 112, and the red sub binder.\n\nText me once you're in."
+    },
+    {
+      "role": "new-hire",
+      "text": "I'm signed in. Beru gave me the lanyard, key and red binder."
+    },
+    {
+      "role": "onboarder",
+      "text": "Good. Now head to Room 112: straight up the main hall from the front entrance, turn right at the end, and it's the second door on the left. I'm directly across in 114.\n\nUnlock it with the key and put your things in the bottom drawer of the teacher desk. Then read Ms. Shah's plan, which is on top of the desk."
+    },
+    {
+      "role": "new-hire",
+      "text": "It is 8:05 and I am now here."
+    },
+    {
+      "role": "onboarder",
+      "text": "Perfect, right on time. Next, open the laptop on the desk and SchoolTrack, using the login card in the red binder, so attendance is ready.\n\nThen find three things before the kids come: the seating chart in the binder, the yellow help card clipped inside the door, and the red emergency bag on the hook beside the door.\n\nText me when you've got those."
+    },
+    {
+      "role": "new-hire",
+      "text": "Done."
+    },
+    {
+      "role": "onboarder",
+      "text": "Next, read the allergy page at the front of the binder. Cassian M. has a peanut and tree nut allergy, and Hera B. has a bee sting allergy. Both carry an EpiPen in a pouch on their belt.\n\nThen knock on 114 and say hi if you can spare a minute. After that, 8:20 is when you head to the east doors to bring 5S in."
+    },
+    {
+      "role": "new-hire",
+      "text": "I'm coming to say hi."
+    },
+    {
+      "role": "onboarder",
+      "text": "Come on over, 114 is directly across from you. If a class is coming in when you knock, just wave and we'll talk after.\n\nWhen you head back, the next thing is 8:20. Step out of 112, turn left, and walk past 116 and 118 into the east hall. The east doors are on your left, across from the gym. 5S lines up outside them."
+    },
+    {
+      "role": "new-hire",
+      "text": "Said hi to Ben. Now what?"
+    },
+    {
+      "role": "onboarder",
+      "text": "Good. Now keep four people in mind: the office (Beru) for anything not in these notes, Jyn Ward in 118 for the plan, me in 114 for a quick question or a second adult, and Ms. Ramos for safety.\n\nAt 8:20, go to the east doors and meet 5S outside. At the 8:25 bell, bring them in to 112. Stand at the front, wait for quiet, then say your name and start attendance from the seating chart."
+    }
+  ]
+}

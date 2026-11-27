@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "requested_model": "claude-sonnet-5-5",
+    "reply_model": "claude-sonnet-5-5",
+    "commit": "773b281",
+    "date": "2026-11-27T19:00:37.532Z"
+  },
+  "turns": [
+    {
+      "role": "sub",
+      "text": "Hi, I'm the sub for 5S today."
+    },
+    {
+      "role": "ben",
+      "text": "Hey, welcome to Alderwood. I'm Ben, I teach 5O right across the hall in 114, so you're not on your own today. 5S are a kind, chatty bunch, and I think you'll have a good day with them. Where are you right now, and have you subbed before?"
+    },
+    {
+      "role": "sub",
+      "text": "it's 7:50, i'm in the parking lot. never subbed before. kind of terrified honestly"
+    },
+    {
+      "role": "ben",
+      "text": "Terrified on a first day is normal, and you're right on time. Walk in with your head up like you've done this for years, because the kids follow whoever looks like they're running the day.\n\nIf you're not in a Visitor spot in the north staff lot yet, park there. Then walk around to the front entrance, press the buzzer, and sign in with Beru at the office. She'll give you your key and the sub binder.\n\nText me when you're in."
+    },
+    {
+      "role": "sub",
+      "text": "ok i'm signed in. beru gave me a lanyard and a red binder. now what"
+    },
+    {
+      "role": "ben",
+      "text": "Good. Head to Room 112 now. Go straight up the main hall from the front entrance, turn right at the end, and it's the second door on the left. I'm directly across the hall in 114.\n\nUnlock it with your key and put your things in the bottom drawer of the teacher desk. Ms. Shah's plan is on top of the desk, so read it next.\n\nText me once you're in."
+    },
+    {
+      "role": "sub",
+      "text": "i'm in 112. what do i look for first"
+    },
+    {
+      "role": "ben",
+      "text": "Three things before the kids come: the seating chart in the binder, the yellow help card clipped inside the door, and the red emergency bag on the hook beside the door.\n\nThen open the allergy page at the front of the binder and read it before 8:25. Two students carry EpiPens, and you'll want to know who they are.\n\nText me when you've got those."
+    },
+    {
+      "role": "sub",
+      "text": "what do i actually say when they walk in? i'm worried they'll walk all over me"
+    },
+    {
+      "role": "ben",
+      "text": "Stand at the front, wait for quiet, then say: \"Good morning, I'm [your name], and I'm your teacher today. First, attendance, then we start literacy.\" Take attendance from the seating chart, not from what students call out. They may swap names to test you.\n\nThey will test a new adult in the first ten minutes, and they settle once they see you're running the day. A calm voice and a clear next step do it.\n\nAt 8:20, go to the east doors, where 5S lines up. At the 8:25 bell, bring them in."
+    },
+    {
+      "role": "sub",
+      "text": "attendance done. two kids just told me their names are switched, i think they're messing with me"
+    },
+    {
+      "role": "ben",
+      "text": "That's one of the things 5S tries on a sub, so you're right to doubt it. Go by the seating chart and keep it as marked. Rey Santos, the EA, knows every student by name and is in your room mornings from 8:45, so check with her when she comes in.\n\nIf they push, a calm \"I'm going with the chart for today\" is plenty. Then move on to the next thing in the plan."
+    },
+    {
+      "role": "sub",
+      "text": "what's literacy again"
+    },
+    {
+      "role": "ben",
+      "text": "Literacy runs 8:45 to 10:15. Read chapter 9 of the class novel aloud, about 20 minutes. Then students answer the four chapter 9 questions in their response journals. Early finishers read silently.\n\nThe novel and question sheet are on the teacher desk, and the journals are in the blue bin."
+    },
+    {
+      "role": "sub",
+      "text": "it's 10:12, do i have duty?"
+    },
+    {
+      "role": "ben",
+      "text": "Yes, morning recess is 10:15 to 10:30 and you're the duty teacher on the east field. Take the red emergency bag from your room, since Hera's second EpiPen is in it. Grab an orange vest and the whistle from the hook by the east doors. Blow the whistle once at 10:28 to line up.\n\nIf it turns out to be an indoor recess day, you're still on duty, but you walk the hall instead."
+    },
+    {
+      "role": "sub",
+      "text": "recess is over, everyone's back. sorry, what's math again, i forgot already"
+    },
+    {
+      "role": "ben",
+      "text": "Math runs 10:30 to 11:45. It's fractions, lesson 6: comparing fractions. Do the three examples on the board, then students do workbook page 64. Anyone who finishes plays the fraction card game in pairs.\n\nWorkbooks are in the green bin and the card decks are in the math tub."
+    },
+    {
+      "role": "sub",
+      "text": "a kid asked if they can do the card game instead of the workbook"
+    },
+    {
+      "role": "ben",
+      "text": "Not yet. In Ms. Shah's plan the card game is for students who finish page 64, so the workbook comes first. You can tell them, \"Finish page 64 and then the cards are yours.\""
+    },
+    {
+      "role": "sub",
+      "text": "it's lunch. can i leave the room once they've eaten?"
+    },
+    {
+      "role": "ben",
+      "text": "Not until 12:00. From 11:45 to 12:00 the students eat at their desks and you stay with them, with no food sharing. At 12:00 they go outside and lunch supervisors take over, so 12:00 to 12:40 is your break. The staff room is open to you, with a fridge, microwave and kettle.\n\nIf you ever need to step out before then, ask me to watch them. Knock on 114. Don't leave 5S on their own."
+    },
+    {
+      "role": "sub",
+      "text": "what do i do with them at 1"
+    },
+    {
+      "role": "ben",
+      "text": "At 1:00 it's music. Walk 5S to Room 130 for music with Ms. Ren, then pick them up at 1:45. Room 130 is at the end of the west hall.\n\nThat 45 minutes is your prep time, so it's yours."
+    },
+    {
+      "role": "sub",
+      "text": "a kid just told me quietly that his dad yells a lot and he doesn't want to go home"
+    },
+    {
+      "role": "ben",
+      "text": "Here's what to do:\n\n1. Listen and stay calm. Don't ask leading questions, and don't promise to keep it secret.\n2. Write down his words as close as you can.\n3. Tell Ms. Ramos, or Mr. Pierce if she's out, today, before you leave the building. They'll help you with the report.\n\nIf he says he's in danger right now, don't wait. Stay with him, dial 0 and ask for Ms. Ramos or Mr. Pierce."
+    },
+    {
+      "role": "sub",
+      "text": "ok. last stretch. what happens at the end"
+    },
+    {
+      "role": "ben",
+      "text": "From 2:50 to 3:05, students tidy up, put chairs up and take agendas home. At the 3:05 bell, walkers leave from the east doors, and bus riders go to the gym doors. The bus list is in the binder.\n\nDon't leave until all of 5S has gone. Then write a short note for Ms. Shah on what you got through and anything that happened, and leave it on her desk. Return the lanyard and binder to the office.\n\nTalk to Ms. Ramos, or Mr. Pierce if she's out, about what that student told you before you walk out of the building."
+    },
+    {
+      "role": "sub",
+      "text": "they're gone. anything else before i leave?"
+    },
+    {
+      "role": "ben",
+      "text": "Three things, in this order: leave your note on Ms. Shah's desk, tell Ms. Ramos (or Mr. Pierce if she's out) what that student said, then return the lanyard and binder to the office. Bring your written notes from what he told you.\n\nThe office is the first door on your left inside the front entrance."
+    }
+  ]
+}
