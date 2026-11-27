@@ -58,3 +58,11 @@ Jeff: the walker is not a teacher (his words: "i am using a non teacher so this 
 follows a one-page guide (published privately to Jeff as a Claude artifact) that carries this method's task wording
 word for word, the recording step, the two-minute help rule, and the three end questions. The questions stay hidden on
 the page until the walker ticks that the Claude chat is closed or hidden, so they are answered from memory.
+
+## Amendment W3, 2026-11-27, morning
+
+The walker runs the test on her own computer with her own Claude account, from a package Jeff sends her: the
+instructions page and the repo as a zip built by `git archive` from the final commit. Because she already has the zip,
+the page tells her that the README's "Download ZIP from GitHub" step is done and to carry on from the next step. So the
+walk tests every README step except the download. She records with the Windows screen recorder (Windows + Shift + R)
+or a phone.
